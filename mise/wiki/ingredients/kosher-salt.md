@@ -7,6 +7,9 @@ availability: common
 staple: true
 cuisines: []
 used_in:
+  - "[[tofu-shawarma]]"
+  - "[[shawarma-spiced-grilled-chicken]]"
+  - "[[eggplant-lasagna]]"
   - "[[chana-masala]]"
   - "[[pasta-aglio-e-olio]]"
   - "[[black-bean-tacos]]"
@@ -69,4 +72,7 @@ Coarse salt that's easy to pinch. **Brands differ in density:** Diamond Crystal 
 - [[quinoa-salad]]
 - [[pasta-salad]]
 - [[almond-flour-cake]]
+- [[tofu-shawarma]]
+- [[shawarma-spiced-grilled-chicken]]
+- [[eggplant-lasagna]]
 

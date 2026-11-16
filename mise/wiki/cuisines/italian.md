@@ -4,8 +4,12 @@ title: Italian
 region: Southern Europe
 parent:
 spice_profile:
+  - "[[dried-oregano]]"
   - "[[red-pepper-flakes]]"
 common_ingredients:
+  - "[[eggplant]]"
+  - "[[ricotta]]"
+  - "[[low-moisture-mozzarella]]"
   - "[[olive-oil]]"
   - "[[garlic]]"
   - "[[parsley]]"
@@ -24,6 +28,7 @@ common_ingredients:
   - "[[ciabatta]]"
   - "[[pesto]]"
 recipes:
+  - "[[eggplant-lasagna]]"
   - "[[pasta-aglio-e-olio]]"
   - "[[veggie-pasta]]"
   - "[[tomato-mozzarella-panini]]"
@@ -45,12 +50,14 @@ Strongly regional and ingredient-first: few components, high quality, handled si
 | Spice | Form | How it's used |
 |---|---|---|
 | [[red-pepper-flakes]] | crushed | bloomed in oil (Southern Italy) |
-| black pepper, fennel seed, oregano, basil, rosemary, sage | — | *no pages yet* |
+| [[dried-oregano]] | dried leaf | rubbed onto vegetables before roasting, and into tomato sauces |
+| black pepper, fennel seed, rosemary, sage | — | *no pages yet* |
 
 ## Common ingredients
 - **Aromatics:** [[garlic]], onion, celery, carrot
+- **Vegetables:** [[eggplant]], [[zucchini]], [[mushroom]] - roasted eggplant stands in for pasta sheets in [[eggplant-lasagna]]
 - **Herbs:** [[parsley]], basil, rosemary, sage
-- **Dairy:** [[parmesan]], pecorino, mozzarella
+- **Dairy:** [[parmesan]], [[ricotta]], [[low-moisture-mozzarella]] and [[fresh-mozzarella]] (different cheeses, different jobs), pecorino
 - **Starches:** dried pasta ([[spaghetti]]), risotto rice, bread
 - **Fats & acids:** [[olive-oil]], butter, lemon, wine
 
@@ -61,4 +68,5 @@ Good olive oil, dried pasta, canned whole tomatoes, a wedge of parmesan, garlic,
 - [[pasta-aglio-e-olio]]
 - [[veggie-pasta]]
 - [[tomato-mozzarella-panini]]
+- [[eggplant-lasagna]]
 

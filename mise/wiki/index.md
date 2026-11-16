@@ -26,6 +26,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[borscht]] - Beet and cabbage soup built on caramelized onions and tomato paste, finished with red wine vinegar, sour cream and dill. · russian-ukrainian · 75 min · vegetarian
 - [[chana-masala]] - Traditional Punjabi chole, tea-darkened chickpeas, chana masala blend · indian · 9 h incl. soak · vegetarian
 - [[creamy-udon-noodles]] - Udon in silken-tofu chili crisp sauce, glazed tofu crumbles · japanese · 35 min · vegan
+- [[eggplant-lasagna]] - Roasted eggplant planks in place of pasta sheets, layered with spinach-ricotta, marinara and two cheeses. · italian · 95 min · vegetarian, gluten-free
 - [[instant-pot-chana-masala]] - One-pot IP chole, cumin tadka · indian · 5 min PC with canned, 35 with dried · vegetarian
 - [[instant-pot-mexican-rice]] - Toasted long grain rice with tomato bouillon, carrot, peas · mexican · 23 min · side
 - [[killu-bonda]] - Deep-fried vegetable fritters on a four-flour batter bound with idli batter. · indian · 40 min · vegan
@@ -36,10 +37,12 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[pasta-salad]] - A two-stage pasta salad: an oil-and-lemon base made ahead, with mayonnaise and raw onion folded in only at serving. · american · 30 min · vegetarian
 - [[quinoa-salad]] - A fridge-clearing chopped salad where quinoa is a minor component, dressed with a honey-mustard vinaigrette shaken in a bottle. · american · 35 min · vegetarian
 - [[shakshuka]] - Eggs poached in spiced tomato-pepper sauce, one skillet · mediterranean, middle-eastern · 40 min · vegetarian
+- [[shawarma-spiced-grilled-chicken]] - Chicken pounded even, marinated in spiced yogurt and grilled, with a tahini-yogurt sauce. · middle-eastern · 4 h incl. marinade · gluten-free
 - [[tex-mex-salad]] - A quinoa, black bean and corn bowl dressed with a lime-and-spice marinade, with avocado folded in at the last moment. · mexican · 35 min · vegan
 - [[thai-coconut-butternut-squash-soup]] - Blended butternut squash soup built on fried red curry paste, finished off the heat with coconut milk and lime. · thai · 45 min · vegetarian
 - [[thai-curry]] - A loose family template: fry the aromatics in order, fry the curry paste, then vegetables, tofu and coconut. · thai · 40 min · vegetarian
 - [[thai-tofu-salad]] - Thai beef salad with seared tofu, lime/soy dressing · thai · 30 min · vegan
+- [[tofu-shawarma]] - Shaved super-firm tofu crisped in cornstarch and tossed with shawarma spice, served as a rice bowl with sumac onions and tahini. · middle-eastern · 50 min · vegan
 - [[tomato-mozzarella-panini]] - A pressed caprese-style sandwich with the household twist: green chutney instead of pesto, and pickled jalapeños. · italian · 20 min · vegetarian
 - [[tomato-soup]] - Tomato soup thickened with dry-roasted yellow moong dal instead of cream — made in batch and bottled. · indian · 45 min · vegetarian
 - [[veggie-pasta]] - Amma's pasta gravy: sauteed veg plus jarred sauce. Template recipe · italian · 30 min · vegetarian
@@ -71,10 +74,12 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[butternut-squash]] - Dense orange winter squash, sweet and slightly nutty, which is why it carries coconut and chilli so well. · american
 - [[carrot]] - Sweetness and colour; slowest vegetable in a mixed saute · staple
 - [[cauliflower]] - A brassica grown for its unopened flower head: mild, faintly sweet, and sulphurous the moment it is overcooked.
+- [[cayenne-pepper]] - Ground dried cayenne and nothing else: plain heat, almost no flavour of its own.
 - [[celery]] - Crunchy and saline with a bitter, faintly aniseed edge.
 - [[chana-dal]] - Split, skinned brown chickpeas. · indian · specialty · staple
 - [[chana-masala-powder]] - Tangy Punjabi chickpea blend · indian · specialty
 - [[cherry-tomatoes]] - Sweet small tomatoes, by the pint
+- [[chicken-breast]] - Boneless, skinless breast: lean, mild, and quick to dry out.
 - [[chickpeas]] - Nutty, firm legume (canned) · staple
 - [[chili-crisp]] - Chinese chili-in-oil condiment with crunch
 - [[chili-lime-seasoning]] - A powder of mild chilli, dehydrated lime and a good deal of salt; Tajín is the reference brand. · mexican · specialty · staple
@@ -85,6 +90,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[coconut-milk]] - Full-fat coconut milk from a can: sweet, rich and faintly grassy, and the thing that gives a Thai curry its body as well as its fat. · thai · staple
 - [[coriander-cumin-powder]] - Dhana jeera: a pre-mixed blend of ground coriander seed and ground cumin, usually around two parts coriander to one of cumin. · indian · specialty · staple
 - [[corn-tortillas]] - Nixtamalized masa flatbreads
+- [[cornstarch]] - A thickener whisked into cold liquid, and a crisp shell when dusted on a dry surface. · staple
 - [[crushed-tomatoes]] - Canned tomato purée · staple
 - [[cucumber]] - Deseed for salads
 - [[cumin-seeds]] - Whole cumin. Bloomed in fat for tadka · indian · staple
@@ -93,26 +99,33 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[dill]] - Feathery fresh fronds, grassy and faintly aniseed, with a sharpness that cuts fat and sweetness. · russian-ukrainian
 - [[dried-chickpeas]] - Bagged chickpeas. Soak, pressure cook 35 min · indian · staple
 - [[dried-cranberries]] - Cranberries dried and sweetened — tart underneath, sweet enough to read as candy, chewy like a raisin. · staple
+- [[dried-oregano]] - Genuinely better dried than fresh: resinous and peppery, and it wants heat and time. · italian, mediterranean · staple
 - [[dried-red-chili]] - Whole dried red chilies, usually a long thin Indian variety. · indian, mexican · staple
 - [[edamame]] - Young green soybeans, sold shelled and frozen. · staple
 - [[egg]] - Large by default. Freshness shows when it's the centre of the dish · staple
+- [[eggplant]] - Mostly water and air, so it has to lose the water before it is layered or stewed. · italian, mediterranean, middle-eastern
 - [[extra-firm-tofu]] - Block tofu for searing and crumbling
 - [[fenugreek-leaves]] - Fresh methi: small clover-shaped leaves, deeply savoury and frankly bitter, with the maple-ish aroma fenugreek is known for. · indian · specialty
 - [[feta]] - Brined white cheese, traditionally sheep's or sheep-and-goat's milk: salty, sharply tangy and crumbly, slightly chalky.
 - [[fish-sauce]] - Salty-savory pillar of Thai dressings · thai
 - [[fresh-mozzarella]] - Soft white mozzarella sold in balls in whey or brine: milky, mild, barely salty and wet. · italian
+- [[frozen-chopped-spinach]] - Blanched, chopped and frozen; a 10 oz box does the work of a pound of fresh leaves. · frozen
 - [[frozen-peas]] - Better than fresh; add off the heat · staple
 - [[garam-masala]] - North Indian warm-spice finishing blend
-- [[garlic-powder]] - Mellow dried garlic for glazes and rubs · staple
 - [[garlic]] - Allium. The finer the cut, the sharper the flavor · staple
+- [[garlic-powder]] - Mellow dried garlic for glazes and rubs · staple
 - [[ghee]] - Clarified butter. Default fat for tadka · indian
-- [[ginger-peanut-dressing]] - A pourable peanut-and-ginger salad dressing: peanut butter, grated ginger, soy sauce and something acidic, loosened with water or oil and... · specialty
 - [[ginger]] - Fresh rhizome. Grate it frozen
+- [[ginger-peanut-dressing]] - A pourable peanut-and-ginger salad dressing: peanut butter, grated ginger, soy sauce and something acidic, loosened with water or oil and... · specialty
 - [[green-cabbage]] - The dense, pale-green head cabbage. · russian-ukrainian
 - [[green-chili]] - Indian green chili, serrano-like · indian
 - [[green-chutney]] - A fresh, uncooked chutney of cilantro and mint ground with green-chili, ginger, lemon and salt. · indian · specialty
+- [[ground-allspice]] - One berry, not a blend: clove, cinnamon and nutmeg at once, with a peppery edge. · middle-eastern
+- [[ground-cinnamon]] - Usually cassia, hot and sweet; a quarter-teaspoon spice in savoury food. · middle-eastern · staple
+- [[ground-cloves]] - The most concentrated spice in an ordinary cupboard. Measure it, never pour it. · middle-eastern
 - [[ground-coriander]] - Citrusy bulk masala spice · indian · staple
 - [[ground-cumin]] - Pre-ground cumin. Stales fast, burns fast · indian, mexican · staple
+- [[ground-ginger]] - Dried ginger: drier, dustier and warmer than fresh, and not a swap for it. · middle-eastern
 - [[ground-turmeric]] - Earthy yellow, a pinch per pot · indian · staple
 - [[honey-mustard]] - Bottled mustard sweetened with honey: thick, mild and sweet-sharp, far gentler than plain mustard. · staple
 - [[idli-batter]] - Fermented batter of ground rice and urad-dal, sold in tubs and normally steamed into idlis. · indian · specialty
@@ -123,6 +136,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[lemon]] - The standard sour citrus: sharp and rounded, and much less perfumed than lime.
 - [[lime]] - About 2 tbsp juice each
 - [[long-grain-white-rice]] - Rinse, drain, toast. 1:1 water under pressure · staple
+- [[low-moisture-mozzarella]] - The block-and-shred mozzarella: melts in sheets and browns evenly. A different cheese from fresh. · italian
 - [[mayonnaise]] - An emulsion of oil, egg yolk and acid: rich, mild and faintly tangy, and what makes a dressed salad creamy rather than oily. · american · staple
 - [[milk]] - Whole dairy milk. · staple
 - [[mint]] - Fresh herb, paired with cilantro · thai
@@ -137,8 +151,8 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[paratha]] - Layered unleavened flatbread: fat is folded through the dough so it cooks up flaky and comes apart in sheets, where naan is leavened, soft and chewy. · indian · specialty
 - [[parmesan]] - Aged hard cheese. Grate fresh
 - [[parsley]] - Flat-leaf herb
-- [[pasta-sauce]] - Seasoned jarred sauce. Pesto and creamy reds contain cheese · staple
 - [[pasta]] - Short dried shapes; ridges hold chunky sauce · italian · staple
+- [[pasta-sauce]] - Seasoned jarred sauce. Pesto and creamy reds contain cheese · staple
 - [[peanuts]] - Roasted, unsalted, for crunch · thai
 - [[pesto]] - Basil pounded with pine nuts, garlic, hard cheese and olive oil. · italian · staple
 - [[pickled-jalapenos]] - Milder than fresh; the jar vinegar is an ingredient · mexican · staple
@@ -154,11 +168,13 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[red-wine-vinegar]] - Red wine soured into vinegar. · russian-ukrainian · staple
 - [[rice-flour]] - Raw white rice milled fine. · staple
 - [[rice-vinegar]] - Mild vinegar; buy unseasoned
+- [[ricotta]] - Soft fresh curds, bland by design: body and moisture in a bake, seasoned by everything around it. · italian
 - [[roma-tomato]] - Plum tomato, cooks down fast
 - [[russet-potato]] - The big brown-skinned baking potato, high in starch and floury rather than waxy. · staple
 - [[rye-bread]] - A dense dark loaf, sour and earthy, covering everything from a seeded deli rye to black bread and pumpernickel. · russian-ukrainian
 - [[scallion]] - Green onion garnish · japanese
 - [[sesame-seeds]] - Toast for garnish · japanese
+- [[shawarma-spice-blend]] - Cumin-coriander-turmeric-paprika base with a warm or hot accent; two formulations recorded. · middle-eastern
 - [[silken-tofu]] - Custardy tofu that blends to a cream sauce
 - [[smoked-paprika]] - Smoky ground pepper
 - [[sour-cream]] - Cream soured with cultures, around 18 to 20% fat: thick, rich and gently tangy. · russian-ukrainian
@@ -167,17 +183,20 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[spinach]] - A soft green leaf, mild and faintly mineral, that wilts to almost nothing: a large bag collapses to a couple of spoonfuls.
 - [[sriracha]] - Smooth chili-garlic sauce, vinegar and sugar forward · staple
 - [[sugar]] - White granulated · staple
+- [[sumac]] - Ground sumac berries: sour, brick-red, used raw as a souring agent rather than a spice. · middle-eastern, mediterranean · specialty
+- [[super-firm-tofu]] - Vacuum-packed tofu, dense and dry enough to shave into 1/8 inch slices without pressing.
 - [[sweet-chutney]] - Thick, dark, sweet-sour chutney made from tamarind or dates with jaggery and warm spices, almost syrupy and glossy. · indian · specialty
 - [[sweet-corn]] - Sweet yellow corn kernels, bought fresh on the cob, frozen or canned.
 - [[sweet-paprika]] - Mild ground red pepper, for colour. Not smoked paprika
 - [[taco-seasoning]] - Tex-Mex pre-mix, salt-heavy. Taste before committing · mexican
+- [[tahini]] - Ground hulled sesame: seizes with water, then loosens into a pourable sauce. · middle-eastern
 - [[tamarind]] - The pulp of the tamarind pod, sold as a sticky dark block of seedless pulp, as a smooth jarred concentrate, or as whole pods. · indian · specialty · staple
 - [[thai-chili]] - Bird's eye chili, very hot · thai · specialty
 - [[thai-red-curry-paste]] - A pounded paste of dried red chillies, lemongrass, galangal, garlic, shallot, coriander root and usually shrimp paste. · thai · staple
+- [[tomato]] - Everyday slicing tomato. Lots of water, needs reducing
 - [[tomato-bouillon]] - Caldo de tomate. Flavour and colour of Mexican rice; usually contains chicken · mexican · specialty
 - [[tomato-paste]] - Concentrated tomato, burns in glazes
 - [[tomato-sauce]] - Plain unseasoned canned tomato (passata). Not jarred pasta sauce · staple
-- [[tomato]] - Everyday slicing tomato. Lots of water, needs reducing
 - [[udon-noodles]] - Thick wheat noodles; precooked frozen is best · japanese
 - [[urad-dal]] - Split and skinned black gram: small, flat, ivory-coloured. · indian · specialty · staple
 - [[vanilla-extract]] - Vanilla beans extracted into alcohol. · staple
@@ -194,10 +213,12 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[chefs-knife]] - All-purpose 8–10" blade
 - [[dutch-oven]] - Heavy lidded pot for braises and curries
 - [[electric-mixer]] - A hand mixer, or a stand mixer with a whisk attachment. · owned
+- [[grill-pan]] - A heavy ridged stovetop pan: char stripes and fat drainage, but no smoke.
 - [[instant-pot]] - Electric pressure cooker · owned
 - [[mortar-and-pestle]] - Pounding aromatic pastes · not owned
 - [[panini-press]] - A hinged double-sided grill: two heated plates, usually ridged, that toast both faces of a sandwich at once while the weight of the upper plate... · owned
 - [[saucepan]] - A deep, straight-sided pan with a lid, 2-4 quarts. · owned
+- [[sheet-pan]] - Flat, shallow-rimmed tray for single-layer roasting; the low walls let steam escape.
 - [[skillet]] - 10–12" pan. Doubles as a comal
 - [[slow-cooker]] - A countertop crock that holds a low, steady heat for hours, so a pot can be left alone all day. · not owned
 
@@ -216,6 +237,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[searing]] - High-heat browning in a smoking pan
 - [[toasting-nuts]] - Browning nuts in a dry pan until they smell nutty and turn crisp.
 - [[toasting-rice]] - Frying dry rice to golden before liquid, for flavour and separate grains
+- [[yogurt-marinade]] - Yogurt as tenderiser, spice carrier and heat shield before high-heat cooking.
 
 ## Stores
 - [[indian-grocery]] - Placeholder specialty grocer for South Asian items
@@ -240,9 +262,13 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[ammas-tomato-soup]] - Tomato soup thickened with dry-roasted yellow moong dal rather than cream, made in batch for bottling.
 - [[ammas-yellow-moong-khichdi]] - Two-page illustrated Instant Pot khichdi: equal parts rice and yellow moong dal, a full staged tadka, and a 1:2 water ratio.
 - [[creamy-udon-noodles-with-tofu-high-protein]] - Dr. Vegan: creamy udon with two tofu textures
+- [[crispy-tofu-shawarma-nyt-cooking]] - NYT Cooking: Nisha Vora's plant-based shawarma rice bowl; the recipe's own tips are missing from the clip.
+- [[eggplant-lasagna-nyt-cooking]] - NYT Cooking: gluten-free lasagna with roasted eggplant planks in place of pasta.
 - [[instant-pot-authentic-mexican-rice]] - Tastes Better From Scratch: Instant Pot Mexican rice
 - [[instant-pot-chana-masala-punjabi-chole]] - Ministry of Curry: Instant Pot chole
 - [[shakshuka-recipe-mediterranean-dish]] - The Mediterranean Dish: shakshuka
+- [[shawarma-spice-blend-mediterranean-dish]] - The Mediterranean Dish: a seven-spice dry shawarma blend, five equal parts plus two accents.
+- [[shawarma-spiced-grilled-chicken-nyt-cooking]] - NYT Cooking: yogurt-marinated grilled chicken with shawarma spicing and a tahini-yogurt sauce.
 - [[thai-beef-salad]] - RecipeTin Eats: Thai beef salad
 - [[traditional-chana-masala-recipe-chole]] - Ministry of Curry: traditional stovetop chole
 

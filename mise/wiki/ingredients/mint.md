@@ -10,6 +10,8 @@ cuisines:
   - "[[mediterranean]]"
   - "[[middle-eastern]]"
 used_in:
+  - "[[tofu-shawarma]]"
+  - "[[shawarma-spiced-grilled-chicken]]"
   - "[[thai-tofu-salad]]"
   - "[[shakshuka]]"
   - "[[thai-curry]]"
@@ -29,4 +31,6 @@ Fresh spearmint leaves. Paired with cilantro in Thai salads. Store like cilantro
 - [[thai-tofu-salad]]
 - [[shakshuka]]
 - [[thai-curry]]
+- [[tofu-shawarma]]
+- [[shawarma-spiced-grilled-chicken]]
 

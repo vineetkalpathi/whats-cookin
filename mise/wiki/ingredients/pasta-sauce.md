@@ -8,6 +8,7 @@ staple: true
 cuisines:
   - "[[italian]]"
 used_in:
+  - "[[eggplant-lasagna]]"
   - "[[veggie-pasta]]"
 find_at: []
 substitutes:
@@ -33,3 +34,4 @@ Read the label for sugar. Pesto and many creamy or "alla vodka" red sauces conta
 
 ## Used in
 - [[veggie-pasta]]
+- [[eggplant-lasagna]]

@@ -7,6 +7,9 @@ availability: common
 staple: true
 cuisines: []
 used_in:
+  - "[[tofu-shawarma]]"
+  - "[[shawarma-spiced-grilled-chicken]]"
+  - "[[eggplant-lasagna]]"
   - "[[thai-tofu-salad]]"
   - "[[creamy-udon-noodles]]"
   - "[[shakshuka]]"
@@ -40,4 +43,7 @@ Ground black pepper (or freshly ground from a mill).
 - [[tomato-mozzarella-panini]]
 - [[quinoa-salad]]
 - [[pasta-salad]]
+- [[tofu-shawarma]]
+- [[shawarma-spiced-grilled-chicken]]
+- [[eggplant-lasagna]]
 

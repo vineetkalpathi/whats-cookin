@@ -7,6 +7,9 @@ availability: common
 staple: false
 cuisines: []
 used_in:
+  - "[[tofu-shawarma]]"
+  - "[[shawarma-spiced-grilled-chicken]]"
+  - "[[eggplant-lasagna]]"
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
 find_at: []
@@ -45,3 +48,6 @@ acid.
 ## Used in
 - [[quinoa-salad]]
 - [[pasta-salad]]
+- [[tofu-shawarma]]
+- [[shawarma-spiced-grilled-chicken]]
+- [[eggplant-lasagna]]

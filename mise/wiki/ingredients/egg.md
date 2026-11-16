@@ -9,6 +9,7 @@ cuisines:
   - "[[mediterranean]]"
   - "[[middle-eastern]]"
 used_in:
+  - "[[eggplant-lasagna]]"
   - "[[shakshuka]]"
   - "[[almond-flour-cake]]"
 find_at: []
@@ -33,4 +34,5 @@ For [[poaching-eggs-in-sauce]], crack each egg into a cup first if you are not c
 ## Used in
 - [[shakshuka]]
 - [[almond-flour-cake]]
+- [[eggplant-lasagna]]
 

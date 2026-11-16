@@ -8,6 +8,7 @@ staple: true
 cuisines:
   - "[[mexican]]"
 used_in:
+  - "[[tofu-shawarma]]"
   - "[[instant-pot-mexican-rice]]"
   - "[[yellow-moong-khichdi]]"
 find_at: []
@@ -40,4 +41,5 @@ Under pressure, use about 1:1 rice to water, far less than stovetop, because not
 ## Used in
 - [[instant-pot-mexican-rice]]
 - [[yellow-moong-khichdi]]
+- [[tofu-shawarma]]
 

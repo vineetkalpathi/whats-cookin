@@ -34,6 +34,7 @@ equipment:
   - "[[skillet]]"
   - "[[chefs-knife]]"
 techniques:
+  - "[[yogurt-marinade]]"
   - "[[saute-to-bite]]"
 tags: [family, weeknight]
 sources:
@@ -76,7 +77,7 @@ Paneer and peppers in a yogurt-and-spice marinade, cooked fast and rolled into f
 6. Spread chutney on a paratha, lay 2-3 spoonfuls of filling down the middle, top with raw sliced onion and cilantro, and roll.
 
 ## Notes
-- **The yogurt carries the whole masala.** Everything is mixed into 1/4 cup of yogurt, which coats the paneer and keeps the spices from catching in the pan.
+- **The yogurt carries the whole masala.** Everything is mixed into 1/4 cup of yogurt, which coats the paneer and keeps the spices from catching in the pan ([[yogurt-marinade]]).
 - [[amchur]] (dried mango powder) is the sourness here, working with the yogurt.
 - **Keep the pan time short.** 3-4 minutes for the vegetables, 3-4 more with the paneer — long enough to set the marinade, not long enough to toughen the cheese.
 - Hold back some of the sliced red onion raw; the assembly step calls for it in the roll.

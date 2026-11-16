@@ -6,8 +6,10 @@ category: dairy-eggs
 availability: common
 staple: true
 cuisines:
+  - "[[middle-eastern]]"
   - "[[indian]]"
 used_in:
+  - "[[shawarma-spiced-grilled-chicken]]"
   - "[[paneer-kathi-rolls]]"
 find_at: []
 substitutes:
@@ -35,3 +37,4 @@ Buy whole-milk plain yogurt; the low-fat tubs are thickened with gums and taste 
 - [[sour-cream]]: 1:1, richer and less tangy, splits more easily
 ## Used in
 - [[paneer-kathi-rolls]]
+- [[shawarma-spiced-grilled-chicken]]

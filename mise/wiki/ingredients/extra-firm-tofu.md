@@ -12,6 +12,7 @@ used_in:
   - "[[thai-curry]]"
 find_at: []
 substitutes:
+  - "[[super-firm-tofu]]: 1:1 by weight, drier and denser, no pressing needed; the better choice for thin slices"
   - "[[silken-tofu]]: not interchangeable, it won't hold shape"
 tags: []
 sources:
@@ -28,6 +29,7 @@ Pressed block tofu, usually in the refrigerated case near produce. Holds its sha
 - **Slabs:** sear in a very hot pan; see [[searing]].
 
 ## Substitutes
+- [[super-firm-tofu]]: 1:1 by weight, vacuum-packed and drier, so it needs no pressing and holds a thin slice
 - [[silken-tofu]]: not interchangeable, it won't hold shape
 
 ## Used in

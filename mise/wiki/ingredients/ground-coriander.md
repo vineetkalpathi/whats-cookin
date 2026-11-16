@@ -10,6 +10,7 @@ cuisines:
   - "[[mediterranean]]"
   - "[[middle-eastern]]"
 used_in:
+  - "[[shawarma-spiced-grilled-chicken]]"
   - "[[instant-pot-chana-masala]]"
   - "[[shakshuka]]"
   - "[[yellow-moong-khichdi]]"
@@ -32,4 +33,5 @@ Ground coriander seed: citrusy, nutty, mild. Used generously (a tablespoon per p
 - [[shakshuka]]
 - [[yellow-moong-khichdi]]
 - [[paneer-kathi-rolls]]
+- [[shawarma-spiced-grilled-chicken]]
 

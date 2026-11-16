@@ -15,6 +15,7 @@ techniques:
 substitutes:
   - "[[dutch-oven]]: for anything saucy. Worse for tossing pasta"
 used_in:
+  - "[[tofu-shawarma]]"
   - "[[pasta-aglio-e-olio]]"
   - "[[black-bean-tacos]]"
   - "[[chana-masala]]"
@@ -47,4 +48,5 @@ A 10–12" flared pan (stainless, cast iron, or carbon steel). A dry cast-iron s
 - [[onion-tomato-chutney]]
 - [[tomato-soup]]
 - [[asian-cabbage-salad]]
+- [[tofu-shawarma]]
 

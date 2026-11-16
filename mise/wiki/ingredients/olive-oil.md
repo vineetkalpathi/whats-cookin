@@ -10,6 +10,9 @@ cuisines:
   - "[[mediterranean]]"
   - "[[middle-eastern]]"
 used_in:
+  - "[[tofu-shawarma]]"
+  - "[[shawarma-spiced-grilled-chicken]]"
+  - "[[eggplant-lasagna]]"
   - "[[pasta-aglio-e-olio]]"
   - "[[shakshuka]]"
   - "[[borscht]]"
@@ -40,4 +43,7 @@ Extra-virgin for flavor and finishing. In [[pasta-aglio-e-olio]] it's the sauce,
 - [[tex-mex-salad]]
 - [[quinoa-salad]]
 - [[pasta-salad]]
+- [[tofu-shawarma]]
+- [[shawarma-spiced-grilled-chicken]]
+- [[eggplant-lasagna]]
 

@@ -11,6 +11,7 @@ cuisines:
   - "[[mediterranean]]"
   - "[[middle-eastern]]"
 used_in:
+  - "[[shawarma-spiced-grilled-chicken]]"
   - "[[black-bean-tacos]]"
   - "[[shakshuka]]"
   - "[[bean-filling]]"
@@ -44,4 +45,5 @@ Pre-ground cumin. It's convenient, but it goes stale within months, so buy small
 - [[tomato-soup]]
 - [[thai-curry]]
 - [[quinoa-salad]]
+- [[shawarma-spiced-grilled-chicken]]
 

@@ -3,6 +3,7 @@ type: equipment
 title: Baking Dish
 techniques: []
 used_in:
+  - "[[eggplant-lasagna]]"
   - "[[methi-lagaan]]"
 substitutes: []
 owned: true
@@ -36,3 +37,4 @@ poured in greased, levelled off, and scattered with roasted [[sesame-seeds]]
 
 ## Used in
 - [[methi-lagaan]]
+- [[eggplant-lasagna]]

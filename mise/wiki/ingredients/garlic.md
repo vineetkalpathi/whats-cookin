@@ -12,6 +12,7 @@ cuisines:
   - "[[mediterranean]]"
   - "[[middle-eastern]]"
 used_in:
+  - "[[shawarma-spiced-grilled-chicken]]"
   - "[[chana-masala]]"
   - "[[pasta-aglio-e-olio]]"
   - "[[black-bean-tacos]]"
@@ -65,4 +66,5 @@ The more finely garlic is cut, the sharper it gets: slices stay sweet, a micropl
 - [[asparagus-soup]]
 - [[borscht]]
 - [[tex-mex-salad]]
+- [[shawarma-spiced-grilled-chicken]]
 

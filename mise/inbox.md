@@ -10,6 +10,8 @@ When an item is done, check it off and point to the result: `- [x] ... → [[slu
 Sources the capture fallback order couldn't get. Each needs the user to clip, paste, or hand over a file.
 Line format: `- [ ] YYYY-MM-DD · <proposed-slug> · <url or location> · <what failed> · needs: <what the user should do>`
 
+- [ ] 2026-11-15 · crispy-tofu-shawarma · https://cooking.nytimes.com/recipes/759520233-crispy-tofu-shawarma · clipped, but **the Tips block did not come through** · needs: a re-clip with the tips (expand "Tips" before clipping), or a note of what they say. The ingredient list points at them three times, including for the author's own shawarma spice blend; [[shawarma-spice-blend]] uses The Mediterranean Dish's proportions instead
+- [ ] 2026-11-15 · crispy-tofu-shawarma-video · https://www.youtube.com/watch?v=qEu2VHpTt58 · not attempted (no yt-dlp run this session) · needs: nothing urgent - the written recipe is authoritative. Worth capturing only if the slicing and frying are clearer on video
 - [ ] 2026-11-15 · asian-cabbage-salad · original blog post (URL unknown) · the captured PDF is an excerpt · needs: a re-capture of the full post. **The Ginger Peanut Dressing recipe is missing** — it is listed as an ingredient and called for in step 3 of [[asian-cabbage-salad]], but appears nowhere on the page, and the cabbage bullet's "see below for tips" points at tips that are also absent. The salad is not cookable as captured
 - [x] 2026-11-14 · shakshuka · https://www.themediterraneandish.com/shakshuka-recipe/ · HTTP 403 (capture.py + web fetch) · clipped with Web Clipper → [[shakshuka]] (2026-11-15). **Still open:** the user adapts this recipe; their changes aren't recorded yet
 - [x] 2026-11-14 · instant-pot-mexican-rice · https://tastesbetterfromscratch.com/instant-pot-mexican-rice/ · HTTP 403 (capture.py + web fetch) · clipped with Web Clipper → [[instant-pot-mexican-rice]] (2026-11-15)
@@ -35,4 +37,4 @@ Line format: `- [ ] YYYY-MM-DD · <proposed-slug> · <what the user said about i
 - [x] 2026-11-14 · bean-filling · used for quesadillas, tacos, enchiladas · answered by Amma's PDF rather than a draft → [[bean-filling]] (2026-11-15)
 - [ ] 2026-11-14 · kimchi-fried-rice · with a marinated soft-boiled egg
 - [x] 2026-11-14 · veggie-pasta · varies the pasta type, sauce, and veggies · answered by Amma's "Pasta Gravy" PDF rather than a draft → [[veggie-pasta]] (2026-11-15)
-- [ ] 2026-11-14 · shawarma-tofu · with red/white sauce, served as a gyro, Greek/Mediterranean salad, or rice bowl
+- [x] 2026-11-14 · shawarma-tofu · with red/white sauce, served as a gyro, Greek/Mediterranean salad, or rice bowl · answered by a clipped NYT recipe rather than a draft → [[tofu-shawarma]] (2026-11-15). **Still open:** that recipe is the rice-bowl form with a single lemon-tahini sauce. The user's own version - a red and a white sauce, and the gyro and Greek-salad services - is not recorded anywhere yet, and only they can write it

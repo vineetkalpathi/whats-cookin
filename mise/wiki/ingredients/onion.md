@@ -12,6 +12,7 @@ cuisines:
   - "[[middle-eastern]]"
   - "[[italian]]"
 used_in:
+  - "[[shawarma-spiced-grilled-chicken]]"
   - "[[chana-masala]]"
   - "[[black-bean-tacos]]"
   - "[[instant-pot-chana-masala]]"
@@ -63,4 +64,5 @@ Yellow onions are the all-purpose default. White onions are crisper and sharper,
 - [[borscht]]
 - [[quinoa-salad]]
 - [[pasta-salad]]
+- [[shawarma-spiced-grilled-chicken]]
 

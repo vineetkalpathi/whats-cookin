@@ -5,6 +5,8 @@ owned: true
 techniques: []
 substitutes: []
 used_in:
+  - "[[tofu-shawarma]]"
+  - "[[shawarma-spiced-grilled-chicken]]"
   - "[[pasta-aglio-e-olio]]"
   - "[[thai-tofu-salad]]"
   - "[[yellow-moong-khichdi]]"
@@ -46,3 +48,5 @@ The all-purpose 8–10" blade. A sharp knife is safer than a dull one because it
 - [[tex-mex-salad]]
 - [[quinoa-salad]]
 - [[pasta-salad]]
+- [[tofu-shawarma]]
+- [[shawarma-spiced-grilled-chicken]]
