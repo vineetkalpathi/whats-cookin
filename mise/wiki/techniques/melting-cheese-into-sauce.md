@@ -89,3 +89,5 @@ Three things make it more likely:
 
 ## Related
 - [[making-a-roux]] — the base this technique goes on top of
+- [[setting-a-custard]] - the no-sauce alternative, where the cheese constraints above don't
+  apply. [[roux-vs-custard-mac-and-cheese]] works the difference through.

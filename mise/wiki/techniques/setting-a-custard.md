@@ -75,3 +75,5 @@ reheated hard afterwards.
 ## Related
 - [[making-a-roux]] — the other way to hold a baked pasta dish together, and the far more common
   one
+- [[melting-cheese-into-sauce]] - why a custard can carry an aged cheese that a sauce can't; the
+  two methods are compared in [[roux-vs-custard-mac-and-cheese]]

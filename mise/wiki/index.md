@@ -290,4 +290,4 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[traditional-chana-masala-recipe-chole]] - Ministry of Curry: traditional stovetop chole
 
 ## Analyses
-*(none yet)*
+- [[roux-vs-custard-mac-and-cheese]] - Why the wiki's two mac and cheeses are different dishes rather than variations, and which to cook.

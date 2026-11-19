@@ -137,3 +137,5 @@ broiled for a crust. A party dish, not a weeknight one.
   here; both are new to the wiki with this recipe.
 - [[eggplant-lasagna]] is the other layered, cheese-topped bake, and the other 9x13 dish.
 - [[veggie-pasta]] and [[pasta-salad]] are the wiki's other uses of short [[pasta]].
+- [[roux-vs-custard-mac-and-cheese]] - the two side by side: binder, cheese bill, where each one
+  can fail, and which to cook when.

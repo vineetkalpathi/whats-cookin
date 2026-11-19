@@ -70,3 +70,5 @@ because 2 1/2 lb of cheese does most of the thickening afterwards.
 
 ## Related
 - [[melting-cheese-into-sauce]] — what happens next, and the step where the heat has to come down
+- [[setting-a-custard]] - the other way to bind a baked pasta dish, compared against this one in
+  [[roux-vs-custard-mac-and-cheese]]

@@ -15,6 +15,7 @@ informs:
   - "[[melting-cheese-into-sauce]]"
   - "[[milk]]"
   - "[[pasta]]"
+  - "[[roux-vs-custard-mac-and-cheese]]"
   - "[[setting-a-custard]]"
   - "[[sharp-cheddar]]"
 tags: [recipe]
