@@ -7,6 +7,7 @@ availability: common
 staple: false
 cuisines:
   - "[[american]]"
+  - "[[southern]]"
 used_in:
   - "[[tinis-mac-and-cheese]]"
   - "[[southern-macaroni-and-cheese]]"

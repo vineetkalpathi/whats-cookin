@@ -187,3 +187,19 @@ A second mac and cheese, clipped from NYT Cooking and handed over by the user mi
 - **No prep or total time.** The source gives only its stages (4-minute boil, 30 minutes covered, 3-5 minute broil, 10-15 minute rest); the times on the recipe are the wiki's and the page says so.
 - Whether to grease the baking dish is not stated.
 - The scaling advice on the recipe is the wiki's reasoning about how custards set, not the source's - the source says nothing about halving or doubling. The page does not claim otherwise.
+
+## [2026-11-19] edit | split [[american]]: new [[southern]] cuisine page
+The user approved splitting [[american]], which both that page and [[overview]] had flagged as two unrelated things sharing one page. Done as proposed, with one deliberate difference from the proposal.
+
+- **Cuisine created: [[southern]]**, `region: American South`, `parent: "[[american]]"`. The American South and specifically the Black Southern / soul food tradition. The wiki's first cuisine page defined by whose kitchen a dish came from rather than which country.
+- **Only [[southern-macaroni-and-cheese]] moved.** Its `cuisine` is now `[[southern]]` alone - the `parent` edge carries the rest, following the schema's own punjabi -> indian example. [[southern-macaroni-and-cheese-nyt-cooking]] now informs [[southern]] instead of [[american]].
+- **[[tinis-mac-and-cheese]] stayed on [[american]]**, which is the difference from the proposal. The proposed line was "salads here, casseroles there", but Tini's is not Southern by any reading: it is a food blogger's version of a TikTok video with no regional lineage at all. Moving it would have made [[southern]] mean "baked cheese dish", which is a dish category, not a cuisine. Both recipe pages now say which page they are on and why.
+- [[sharp-cheddar]] and [[colby-jack]] are on both cuisines (both recipes use them), so both pages carry them in `common_ingredients`. [[evaporated-milk]], [[heavy-cream]] and the allium-powder trio stayed on [[american]] - they come from Tini's only.
+- **[[american]] rewritten rather than trimmed.** It is now explicitly the catch-all for Western food with *no region behind it*, which is a better definition than the apologetic one it had: food-blog salads plus one viral casserole, described as the opposites they are (cold, improvised, vegetable-led against hot, measured, dairy-led). It also names the **viral internet recipe** as a source category to watch, since the original is usually unpublished and there is nothing to check an adaptation against. Its `## Related` points at [[southern]].
+- Index and [[overview]] updated: 10 cuisines, and the "should be split" gap replaced with the real one - [[southern]] is now the thinnest page in the wiki.
+
+### Honesty notes on [[southern]]
+- The page says outright that it is one recipe deep, that recipe is a side dish, and a tradition this large should not be characterised from one macaroni and cheese. Expect revision, not extension.
+- General background (pork fat, long-cooked greens, cornmeal, cane syrup, vinegar hot sauce, frying) is **marked inline as general background, not synthesis from sources here**, so it cannot be mistaken for something a source taught. Not tagged `seed`, since that tag means "written at repo setup" and this page does have a real source for its one recipe.
+- `spice_profile` is deliberately left empty: the one recipe seasons with salt and black pepper and nothing else. One recipe is not a profile.
+- Named gaps for the next Southern source: cornmeal, buttermilk, collard or mustard greens, black-eyed peas, sweet potato, smoked pork, hot sauce - and a main or a vegetable rather than another casserole.

@@ -130,8 +130,9 @@ broiled for a crust. A party dish, not a weeknight one.
   of cream gives a thin sauce, because the cheese is doing most of the thickening.
 
 ## Related
-- Cuisine: [[american]] — this is the page's first dish in the baked-casserole register rather
-  than the cold-salad one.
+- Cuisine: [[american]] — the catch-all, and the right home for it: unlike
+  [[southern-macaroni-and-cheese]], which has its own regional page (`southern`), this one has no
+  lineage beyond a TikTok video.
 - [[making-a-roux]] and [[melting-cheese-into-sauce]] are the two things worth getting right
   here; both are new to the wiki with this recipe.
 - [[eggplant-lasagna]] is the other layered, cheese-topped bake, and the other 9x13 dish.

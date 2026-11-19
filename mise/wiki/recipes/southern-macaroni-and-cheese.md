@@ -2,7 +2,7 @@
 type: recipe
 title: Southern Macaroni and Cheese
 cuisine:
-  - "[[american]]"
+  - "[[southern]]"
 course: side
 servings: 8
 active_time: 20
@@ -115,5 +115,7 @@ cheese it takes.
   and egg; 2 1/2 lb of three cheeses against 1 1/2 lb of two; 45 minutes of fussing against about
   20. Worth cooking both before deciding which mac and cheese this kitchen makes.
 - [[setting-a-custard]] and [[broiling]] are the two techniques here, and both are new to the wiki.
-- Cuisine: [[american]] — Southern and soul food specifically, by way of a Bronx restaurant and
-  one family's holiday table.
+- Cuisine: [[southern]] — Black Southern and soul food specifically, by way of a Bronx restaurant
+  and one family's holiday table. That page was split off from the `american`
+  catch-all on the strength of this recipe, and it says plainly that one side dish is not a
+  cuisine.

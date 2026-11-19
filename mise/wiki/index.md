@@ -7,7 +7,7 @@ updated: 2026-11-19
 Every wiki page, by type. Maintained by the agent: one line per page, alphabetical. Start at [[overview]], and see [[log]] for history.
 
 ## Cuisines
-- [[american]] - This page is a catch-all, and worth being honest about: it covers the Western home-cooking register that several of Amma's recipes are written in...
+- [[american]] - Deliberately the catch-all for Western food with no region behind it: food-blog salads plus one viral TikTok casserole...
 - [[indian]] - South Asian family of cuisines. Tadka, masala base, layered spicing
 - [[italian]] - Ingredient-first, regional. Soffritto, aglio-olio, pasta-water sauces
 - [[japanese]] - Umami-led, soy/dashi/sesame. Stub (one fusion recipe)
@@ -15,6 +15,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[mexican]] - Corn, beans, chiles. Charred salsas, fresh onion/cilantro/lime finish
 - [[middle-eastern]] - Warm spice, sesame, pulses, sour notes. Overlaps mediterranean
 - [[russian-ukrainian]] - The cooking of Russia and Ukraine, represented here by one deeply-specified family recipe.
+- [[southern]] - The American South, and the Black Southern / soul food tradition. Split from [[american]]; one recipe deep so far · parent: american
 - [[thai]] - Salty-sour-sweet-hot balance, fresh herbs
 
 ## Recipes
@@ -38,7 +39,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[quinoa-salad]] - A fridge-clearing chopped salad where quinoa is a minor component, dressed with a honey-mustard vinaigrette shaken in a bottle. · american · 35 min · vegetarian
 - [[shakshuka]] - Eggs poached in spiced tomato-pepper sauce, one skillet · mediterranean, middle-eastern · 40 min · vegetarian
 - [[shawarma-spiced-grilled-chicken]] - Chicken pounded even, marinated in spiced yogurt and grilled, with a tahini-yogurt sauce. · middle-eastern · 4 h incl. marinade · gluten-free
-- [[southern-macaroni-and-cheese]] - Millie Peartree's family mac and cheese: no roux and no sauce, pasta set in a milk-and-egg custard under a broiled Cheddar top. · american · 75 min · vegetarian · side · 8-10 servings
+- [[southern-macaroni-and-cheese]] - Millie Peartree's family mac and cheese: no roux and no sauce, pasta set in a milk-and-egg custard under a broiled Cheddar top. · southern · 75 min · vegetarian · side · 8-10 servings
 - [[tex-mex-salad]] - A quinoa, black bean and corn bowl dressed with a lime-and-spice marinade, with avocado folded in at the last moment. · mexican · 35 min · vegan
 - [[thai-coconut-butternut-squash-soup]] - Blended butternut squash soup built on fried red curry paste, finished off the heat with coconut milk and lime. · thai · 45 min · vegetarian
 - [[thai-curry]] - A loose family template: fry the aromatics in order, fry the curry paste, then vegetables, tofu and coconut. · thai · 40 min · vegetarian

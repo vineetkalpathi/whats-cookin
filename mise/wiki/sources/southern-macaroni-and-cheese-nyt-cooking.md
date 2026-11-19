@@ -8,7 +8,7 @@ url: https://cooking.nytimes.com/recipes/1020515-southern-macaroni-and-cheese
 author: Kiera Wright-Ruiz
 informs:
   - "[[southern-macaroni-and-cheese]]"
-  - "[[american]]"
+  - "[[southern]]"
   - "[[broiling]]"
   - "[[colby-jack]]"
   - "[[egg]]"
