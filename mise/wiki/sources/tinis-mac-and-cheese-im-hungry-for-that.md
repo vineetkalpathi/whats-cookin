@@ -7,9 +7,9 @@ raw_sha256: ed787dfff1fda98b61fd7fe51cd4af0ce26d9d4694694a51d5637a206e78dff3
 url: https://imhungryforthat.com/tinis-mac-and-cheese/
 author: Brendan Cunningham
 informs:
-  - "[[tinis-mac-and-cheese]]"
   - "[[american]]"
   - "[[box-grater]]"
+  - "[[broiling]]"
   - "[[chives]]"
   - "[[colby-jack]]"
   - "[[dijon-mustard]]"
@@ -21,6 +21,7 @@ informs:
   - "[[onion-powder]]"
   - "[[pasta]]"
   - "[[sharp-cheddar]]"
+  - "[[tinis-mac-and-cheese]]"
 tags: [recipe, viral]
 updated: 2026-11-19
 ---

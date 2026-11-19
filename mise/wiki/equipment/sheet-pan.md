@@ -1,7 +1,8 @@
 ---
 type: equipment
 title: Sheet Pan
-techniques: []
+techniques:
+  - "[[broiling]]"
 used_in:
   - "[[eggplant-lasagna]]"
   - "[[tofu-shawarma]]"
@@ -10,7 +11,7 @@ substitutes:
 tags: []
 sources:
   - "[[eggplant-lasagna-nyt-cooking]]"
-updated: 2026-11-15
+updated: 2026-11-19
 ---
 # Sheet Pan
 

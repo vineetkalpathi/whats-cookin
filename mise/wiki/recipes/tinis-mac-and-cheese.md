@@ -32,6 +32,7 @@ equipment:
 techniques:
   - "[[making-a-roux]]"
   - "[[melting-cheese-into-sauce]]"
+  - "[[broiling]]"
 tags: [make-ahead, potluck, viral]
 sources:
   - "[[tinis-mac-and-cheese-im-hungry-for-that]]"
@@ -79,7 +80,7 @@ broiled for a crust. A party dish, not a weeknight one.
 6. **Layer it.** Grease a 9x13 inch [[baking-dish]]. Spread in half the pasta, scatter over half
    of the remaining cheese, add the rest of the pasta, and top with the last of the cheese.
 7. **Bake uncovered** 25–30 minutes, until the top has fully melted. For a crisp golden crust,
-   broil 2 minutes more — stay at the oven door, it goes from brown to burnt fast.
+   broil 2 minutes more ([[broiling]]) — stay at the oven door, it goes from brown to burnt fast.
 8. **Rest 5–10 minutes** so the sauce sets, scatter with chives, and serve warm.
 
 ## Notes

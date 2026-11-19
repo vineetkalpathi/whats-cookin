@@ -46,3 +46,6 @@ nothing at all. Chive blossoms are edible and mildly oniony.
   parts are a different ingredient and want cooking
 - [[parsley]]: 1:1 for colour only. It looks the part and tastes grassy rather than oniony
 - Dried chives: not worth it. They give colour and no flavour (no page yet)
+
+## Used in
+- [[tinis-mac-and-cheese]]

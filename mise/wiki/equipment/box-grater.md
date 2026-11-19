@@ -8,6 +8,7 @@ substitutes:
   - "[[chefs-knife]]: workable for slicing a soft cheese thin, but it will not shred, and it is slower than it sounds"
 used_in:
   - "[[tinis-mac-and-cheese]]"
+  - "[[southern-macaroni-and-cheese]]"
 tags: []
 sources:
   - "[[tinis-mac-and-cheese-im-hungry-for-that]]"
@@ -53,3 +54,4 @@ question.
 
 ## Used in
 - [[tinis-mac-and-cheese]]
+- [[southern-macaroni-and-cheese]]

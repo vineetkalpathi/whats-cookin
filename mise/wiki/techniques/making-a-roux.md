@@ -6,6 +6,7 @@ equipment:
   - "[[dutch-oven]]"
 related:
   - "[[melting-cheese-into-sauce]]"
+  - "[[setting-a-custard]]"
 used_in:
   - "[[tinis-mac-and-cheese]]"
 tags: []

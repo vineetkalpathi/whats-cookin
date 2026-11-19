@@ -38,6 +38,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[quinoa-salad]] - A fridge-clearing chopped salad where quinoa is a minor component, dressed with a honey-mustard vinaigrette shaken in a bottle. · american · 35 min · vegetarian
 - [[shakshuka]] - Eggs poached in spiced tomato-pepper sauce, one skillet · mediterranean, middle-eastern · 40 min · vegetarian
 - [[shawarma-spiced-grilled-chicken]] - Chicken pounded even, marinated in spiced yogurt and grilled, with a tahini-yogurt sauce. · middle-eastern · 4 h incl. marinade · gluten-free
+- [[southern-macaroni-and-cheese]] - Millie Peartree's family mac and cheese: no roux and no sauce, pasta set in a milk-and-egg custard under a broiled Cheddar top. · american · 75 min · vegetarian · side · 8-10 servings
 - [[tex-mex-salad]] - A quinoa, black bean and corn bowl dressed with a lime-and-spice marinade, with avocado folded in at the last moment. · mexican · 35 min · vegan
 - [[thai-coconut-butternut-squash-soup]] - Blended butternut squash soup built on fried red curry paste, finished off the heat with coconut milk and lime. · thai · 45 min · vegetarian
 - [[thai-curry]] - A loose family template: fry the aromatics in order, fry the curry paste, then vegetables, tofu and coconut. · thai · 40 min · vegetarian
@@ -233,6 +234,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 
 ## Techniques
 - [[blooming-spices]] - Frying spices in fat to extract aroma (tadka)
+- [[broiling]] - Radiant heat from above: a browning tool, not a cooking one, with no margin between golden and burnt
 - [[caramelizing-onions]] - Cooking onions past translucent and on into brown, slowly, until they turn sweet.
 - [[charring-tortillas]] - High-heat toasting for pliable, flavorful tortillas
 - [[deep-frying]] - Cooking food fully submerged in hot oil, around 350°F, until it is crisp outside and cooked through.
@@ -246,6 +248,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[pressure-cooking]] - High-pressure steam for beans; timings table
 - [[saute-to-bite]] - Heat and lid as the levers for crunchy vs soft vegetables
 - [[searing]] - High-heat browning in a smoking pan
+- [[setting-a-custard]] - Whole egg in dairy as the binder: why it sets, why it curdles, and why it must rest
 - [[toasting-nuts]] - Browning nuts in a dry pan until they smell nutty and turn crisp.
 - [[toasting-rice]] - Frying dry rice to golden before liquid, for flavour and separate grains
 - [[yogurt-marinade]] - Yogurt as tenderiser, spice carrier and heat shield before high-heat cooking.
@@ -280,6 +283,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[shakshuka-recipe-mediterranean-dish]] - The Mediterranean Dish: shakshuka
 - [[shawarma-spice-blend-mediterranean-dish]] - The Mediterranean Dish: a seven-spice dry shawarma blend, five equal parts plus two accents.
 - [[shawarma-spiced-grilled-chicken-nyt-cooking]] - NYT Cooking: yogurt-marinated grilled chicken with shawarma spicing and a tahini-yogurt sauce.
+- [[southern-macaroni-and-cheese-nyt-cooking]] - NYT Cooking: Millie Peartree's Southern macaroni and cheese, built on a milk-and-egg custard rather than a roux.
 - [[thai-beef-salad]] - RecipeTin Eats: Thai beef salad
 - [[tinis-mac-and-cheese-im-hungry-for-that]] - I'm Hungry For That: a blogger's version of the viral TikTok three-cheese baked mac and cheese.
 - [[traditional-chana-masala-recipe-chole]] - Ministry of Curry: traditional stovetop chole

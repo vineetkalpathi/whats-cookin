@@ -48,3 +48,6 @@ same mustard with seeds left whole and is not interchangeable where smoothness m
   cheese sauce, flat in a dressing (no page yet)
 - Mustard powder: 1/2 tsp per tsp of prepared Dijon, slaked with a little water or vinegar first.
   Sharper, and without the wine note (no page yet)
+
+## Used in
+- [[tinis-mac-and-cheese]]

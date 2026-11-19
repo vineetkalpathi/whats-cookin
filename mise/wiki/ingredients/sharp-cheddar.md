@@ -1,7 +1,7 @@
 ---
 type: ingredient
 title: Sharp Cheddar
-aliases: ["cheddar", "mature cheddar"]
+aliases: ["cheddar", "extra-sharp cheddar", "mature cheddar"]
 category: dairy-eggs
 availability: common
 staple: false
@@ -9,6 +9,7 @@ cuisines:
   - "[[american]]"
 used_in:
   - "[[tinis-mac-and-cheese]]"
+  - "[[southern-macaroni-and-cheese]]"
 find_at: []
 substitutes:
   - "[[colby-jack]]: 1:1, melts more smoothly but tastes of almost nothing; the dish loses its edge"
@@ -16,6 +17,7 @@ substitutes:
 tags: []
 sources:
   - "[[tinis-mac-and-cheese-im-hungry-for-that]]"
+  - "[[southern-macaroni-and-cheese-nyt-cooking]]"
 updated: 2026-11-19
 ---
 # Sharp Cheddar
@@ -30,6 +32,13 @@ Age cuts both ways. The same protein breakdown that gives it flavour also makes 
 to melt: aged cheddar alone tends to break, going oily and stringy in a sauce, which is why a
 good mac and cheese blends it with a younger, wetter cheese rather than leaning on it.
 Extra-sharp is more flavour and more risk again.
+
+The risk is specific to sauces, though, and it is worth knowing where it stops.
+[[southern-macaroni-and-cheese]] uses a **full pound of extra-sharp Cheddar** with nothing young
+alongside it, and gets away with it because there is no sauce in the dish: the cheese is stirred
+into a raw egg custard and scattered on top, so there is no emulsion to break
+([[southern-macaroni-and-cheese-nyt-cooking]]). Aged cheddar is only a liability where it has to
+hold fat and water together - see [[melting-cheese-into-sauce]] and [[setting-a-custard]].
 
 **Cuisines:** [[american]]
 
@@ -51,3 +60,7 @@ rest is fine. White specks in a well-aged piece are calcium lactate crystals, no
 - [[parmesan]]: half the weight for flavour only. Salty and savoury rather than tangy, and it
   seasons a sauce rather than melting into one
 - Gruyère or aged Gouda, 1:1, both melt better than cheddar and taste nuttier (no pages yet)
+
+## Used in
+- [[tinis-mac-and-cheese]]
+- [[southern-macaroni-and-cheese]]

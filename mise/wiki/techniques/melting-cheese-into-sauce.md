@@ -6,11 +6,13 @@ equipment:
   - "[[dutch-oven]]"
 related:
   - "[[making-a-roux]]"
+  - "[[setting-a-custard]]"
 used_in:
   - "[[tinis-mac-and-cheese]]"
 tags: []
 sources:
   - "[[tinis-mac-and-cheese-im-hungry-for-that]]"
+  - "[[southern-macaroni-and-cheese-nyt-cooking]]"
 updated: 2026-11-19
 ---
 # Melting Cheese into Sauce
@@ -65,6 +67,22 @@ Three things make it more likely:
 - **Adding cheese to a thin, unthickened liquid.** Thicken first; the cheese is seasoning and
   richness, not the thickener.
 - **Reheating hard.** Covered and low, with a splash of milk, is the only way back.
+
+> [!warning] Conflict
+> The two mac and cheese sources here disagree about how fixed a cheese blend is.
+> [[tinis-mac-and-cheese-im-hungry-for-that]] treats its three-cheese combination as the one thing
+> not to change, and offers no cheese substitutions at all.
+> [[southern-macaroni-and-cheese-nyt-cooking]] says that if a Colby Jack blend isn't available,
+> shredded mozzarella or a Mexican-style blend will work in its place - and builds the dish on
+> 16 oz of extra-sharp Cheddar with nothing young alongside it, which everything above says is
+> asking for a split sauce.
+>
+> Both are right, because only one of them is making a sauce. Everything on this page applies to
+> cheese melted into a hot liquid, where the blend governs whether the emulsion holds. In
+> [[southern-macaroni-and-cheese]] the cheese is stirred into a raw egg custard and scattered
+> between layers; the egg does the emulsifying, there is no sauce to break, and the choice of
+> cheese is then purely about flavour and pull. Read the constraints here as belonging to the
+> method, not to mac and cheese as a dish. See [[setting-a-custard]].
 
 ## Used in
 - [[tinis-mac-and-cheese]]

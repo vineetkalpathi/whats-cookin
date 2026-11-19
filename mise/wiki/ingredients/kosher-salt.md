@@ -34,6 +34,7 @@ used_in:
   - "[[pasta-salad]]"
   - "[[almond-flour-cake]]"
   - "[[tinis-mac-and-cheese]]"
+  - "[[southern-macaroni-and-cheese]]"
 find_at: []
 substitutes:
   - "table salt: about half the volume (Diamond Crystal) or 3/4 (Morton), it's denser"
@@ -77,3 +78,4 @@ Coarse salt that's easy to pinch. **Brands differ in density:** Diamond Crystal 
 - [[shawarma-spiced-grilled-chicken]]
 - [[eggplant-lasagna]]
 - [[tinis-mac-and-cheese]]
+- [[southern-macaroni-and-cheese]]

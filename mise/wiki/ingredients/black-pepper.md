@@ -22,6 +22,7 @@ used_in:
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
   - "[[tinis-mac-and-cheese]]"
+  - "[[southern-macaroni-and-cheese]]"
 find_at: []
 substitutes: []
 tags: []
@@ -48,3 +49,4 @@ Ground black pepper (or freshly ground from a mill).
 - [[shawarma-spiced-grilled-chicken]]
 - [[eggplant-lasagna]]
 - [[tinis-mac-and-cheese]]
+- [[southern-macaroni-and-cheese]]

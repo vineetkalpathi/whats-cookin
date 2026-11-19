@@ -53,3 +53,6 @@ cakes less; measure it as a straight swap. Flavour fades in about a year.
   herbs, garlic and salt along with it, so drop the salt elsewhere
 - [[garlic-powder]]: not interchangeable, but the two almost always appear together and a dish
   missing one is usually better with a little more of the other than with neither
+
+## Used in
+- [[tinis-mac-and-cheese]]

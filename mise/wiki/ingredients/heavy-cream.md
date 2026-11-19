@@ -58,3 +58,6 @@ disappears into the sauce.
   sauce it will not hold
 - Half-and-half: 1:1. The author of [[tinis-mac-and-cheese-im-hungry-for-that]] told a reader
   this works; expect less richness, and it will not whip (no page yet)
+
+## Used in
+- [[tinis-mac-and-cheese]]

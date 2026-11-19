@@ -11,6 +11,7 @@ used_in:
   - "[[tomato-mozzarella-panini]]"
   - "[[almond-flour-cake]]"
   - "[[tinis-mac-and-cheese]]"
+  - "[[southern-macaroni-and-cheese]]"
 find_at: []
 substitutes:
   - "[[ghee]]: about 7/8 the weight as a cooking fat, nuttier and far more heat-tolerant; not a straight swap in baking, where the water in butter matters"
@@ -42,3 +43,4 @@ Unsalted for baking; salted is fine for pressing a sandwich or finishing [[borsc
 - [[tomato-mozzarella-panini]]
 - [[almond-flour-cake]]
 - [[tinis-mac-and-cheese]]
+- [[southern-macaroni-and-cheese]]

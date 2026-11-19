@@ -10,6 +10,7 @@ used_in:
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
   - "[[tinis-mac-and-cheese]]"
+  - "[[southern-macaroni-and-cheese]]"
 substitutes: []
 owned: true
 tags: []
@@ -50,3 +51,4 @@ base ([[frying-curry-paste]]), then the coconut milk poured straight in on top.
 - [[quinoa-salad]]
 - [[pasta-salad]]
 - [[tinis-mac-and-cheese]]
+- [[southern-macaroni-and-cheese]]

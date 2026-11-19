@@ -11,6 +11,7 @@ used_in:
   - "[[veggie-pasta]]"
   - "[[pasta-salad]]"
   - "[[tinis-mac-and-cheese]]"
+  - "[[southern-macaroni-and-cheese]]"
 find_at: []
 substitutes:
   - "[[spaghetti]]: 1:1 by weight, but long strands suit smooth sauces more than chunky vegetable ones"
@@ -18,6 +19,7 @@ tags: []
 sources:
   - "[[ammas-pasta-gravy]]"
   - "[[tinis-mac-and-cheese-im-hungry-for-that]]"
+  - "[[southern-macaroni-and-cheese-nyt-cooking]]"
 updated: 2026-11-19
 ---
 # Pasta
@@ -36,7 +38,9 @@ Bronze-die pasta has a rougher, paler surface that sauce clings to. Keeps indefi
 ## Prep notes
 Salt the water heavily. Cook to just under the box time if it will sit in a hot pan of sauce afterwards.
 
-For anything that goes on to be **baked**, go a full minute short of al dente and no further: the pasta keeps absorbing liquid in the oven, and box time means a soft, swollen dish an hour later ([[tinis-mac-and-cheese-im-hungry-for-that]]).
+For anything that goes on to be **baked**, go a full minute short of al dente and no further: the pasta keeps absorbing liquid in the oven, and box time means a soft, swollen dish an hour later ([[tinis-mac-and-cheese-im-hungry-for-that]]). Into a *custard* bake, shorter still - [[southern-macaroni-and-cheese]] boils elbows for about 4 minutes, chalky in the middle, because they have 30 minutes in liquid ahead of them.
+
+**The one case for rinsing pasta.** Normally you never rinse it: the surface starch is what makes sauce cling. But where there is no sauce to cling to and the pasta will be sitting in liquid in the oven, a cold rinse to stop it cooking is right, and [[southern-macaroni-and-cheese]] calls for exactly that ([[southern-macaroni-and-cheese-nyt-cooking]]).
 
 ## Substitutes
 - [[spaghetti]]: 1:1 by weight, but long strands suit smooth sauces more than chunky vegetable ones
@@ -45,3 +49,4 @@ For anything that goes on to be **baked**, go a full minute short of al dente an
 - [[veggie-pasta]]
 - [[pasta-salad]]
 - [[tinis-mac-and-cheese]]
+- [[southern-macaroni-and-cheese]]

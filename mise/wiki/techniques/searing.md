@@ -4,14 +4,15 @@ title: Searing
 equipment:
   - "[[grill-pan]]"
   - "[[skillet]]"
-related: []
+related:
+  - "[[broiling]]"
 used_in:
   - "[[tofu-shawarma]]"
   - "[[thai-tofu-salad]]"
 tags: []
 sources:
   - "[[thai-beef-salad]]"
-updated: 2026-11-15
+updated: 2026-11-19
 ---
 # Searing
 

@@ -9,6 +9,7 @@ cuisines:
   - "[[american]]"
 used_in:
   - "[[tinis-mac-and-cheese]]"
+  - "[[southern-macaroni-and-cheese]]"
 find_at: []
 substitutes:
   - "[[low-moisture-mozzarella]]: 1:1, stretchier and blander; loses the orange marbling and the faint tang"
@@ -16,6 +17,7 @@ substitutes:
 tags: []
 sources:
   - "[[tinis-mac-and-cheese-im-hungry-for-that]]"
+  - "[[southern-macaroni-and-cheese-nyt-cooking]]"
 updated: 2026-11-19
 ---
 # Colby Jack
@@ -29,6 +31,14 @@ into oil and strings.
 That is the job it does in [[tinis-mac-and-cheese]], where it is the single largest cheese by
 weight: it carries the melt while the cheddar carries the flavour and the mozzarella the stretch.
 It is a cheese worth having in a blend and not worth eating on its own.
+
+It has a second use that does not involve a sauce at all. In
+[[southern-macaroni-and-cheese]] 1 1/2 cups of it go in as a **single middle layer** of dry
+shreds, between two layers of a milk-and-egg custard, where it melts into what that source calls
+a gooey, molten centre - the one place in that dish where the cheese is stretchy rather than set.
+The same source is relaxed about replacing it: shredded mozzarella or a Mexican-style blend will
+do in its place ([[southern-macaroni-and-cheese-nyt-cooking]]). That is sound advice *for a
+layer*; in a sauce the substitution matters more.
 
 **Cuisines:** [[american]]
 
@@ -53,3 +63,7 @@ the Colby does. It freezes acceptably if it is destined to be melted.
   the quantity, not all of it
 - Plain Monterey Jack or mild cheddar separately, 1:1, which is all Colby Jack really is
   (no pages yet)
+
+## Used in
+- [[tinis-mac-and-cheese]]
+- [[southern-macaroni-and-cheese]]

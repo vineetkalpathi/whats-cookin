@@ -55,3 +55,6 @@ normal; separation in the can is not a fault, so shake it.
   of cheese. Closer: simmer 2 1/2 cups of whole milk down to 1 1/2 cups and use that
 - [[heavy-cream]]: 1:1 for body, but far richer and less stable — it brings fat where evaporated
   milk brings concentrated solids
+
+## Used in
+- [[tinis-mac-and-cheese]]
