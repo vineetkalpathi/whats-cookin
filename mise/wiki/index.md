@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-11-15
+updated: 2026-11-19
 ---
 # Kitchen Wiki Index
 
@@ -42,6 +42,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[thai-coconut-butternut-squash-soup]] - Blended butternut squash soup built on fried red curry paste, finished off the heat with coconut milk and lime. · thai · 45 min · vegetarian
 - [[thai-curry]] - A loose family template: fry the aromatics in order, fry the curry paste, then vegetables, tofu and coconut. · thai · 40 min · vegetarian
 - [[thai-tofu-salad]] - Thai beef salad with seared tofu, lime/soy dressing · thai · 30 min · vegan
+- [[tinis-mac-and-cheese]] - The TikTok-viral baked mac and cheese: three cheeses melted into an evaporated-milk bechamel, layered with cavatappi, baked and broiled. · american · 45 min · vegetarian · 12 servings
 - [[tofu-shawarma]] - Shaved super-firm tofu crisped in cornstarch and tossed with shawarma spice, served as a rice bowl with sumac onions and tahini. · middle-eastern · 50 min · vegan
 - [[tomato-mozzarella-panini]] - A pressed caprese-style sandwich with the household twist: green chutney instead of pesto, and pickled jalapeños. · italian · 20 min · vegetarian
 - [[tomato-soup]] - Tomato soup thickened with dry-roasted yellow moong dal instead of cream — made in batch and bottled. · indian · 45 min · vegetarian
@@ -83,11 +84,13 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[chickpeas]] - Nutty, firm legume (canned) · staple
 - [[chili-crisp]] - Chinese chili-in-oil condiment with crunch
 - [[chili-lime-seasoning]] - A powder of mild chilli, dehydrated lime and a good deal of salt; Tajín is the reference brand. · mexican · specialty · staple
+- [[chives]] - Fine hollow allium stems, mild and sweet; a finishing herb and nothing else.
 - [[chocolate-chips]] - Chips are formulated to hold their shape: less cocoa butter than a bar, often with added stabilisers, so they soften in the oven without really... · staple
 - [[ciabatta]] - An open-crumbed Italian loaf with a thin, crisp crust and a chewy, holey interior. · italian
 - [[cilantro]] - Citrusy herb, stems included
 - [[coconut-cream]] - The thick fraction of coconut milk: the same ingredient with less water, around 20 to 25% fat against roughly 10% for coconut-milk. · thai · specialty · staple
 - [[coconut-milk]] - Full-fat coconut milk from a can: sweet, rich and faintly grassy, and the thing that gives a Thai curry its body as well as its fat. · thai · staple
+- [[colby-jack]] - Mild Colby marbled with Monterey Jack: the smooth-melting bulk of a cheese-sauce blend. · american
 - [[coriander-cumin-powder]] - Dhana jeera: a pre-mixed blend of ground coriander seed and ground cumin, usually around two parts coriander to one of cumin. · indian · specialty · staple
 - [[corn-tortillas]] - Nixtamalized masa flatbreads
 - [[cornstarch]] - A thickener whisked into cold liquid, and a crisp shell when dusted on a dry surface. · staple
@@ -96,6 +99,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[cumin-seeds]] - Whole cumin. Bloomed in fat for tadka · indian · staple
 - [[curry-leaves]] - Small glossy leaves on a thin stem, with a citrus-and-savoury smell that only really comes out when they hit hot fat. · indian · specialty
 - [[dark-soy-sauce]] - Thick, sweet soy for color · specialty
+- [[dijon-mustard]] - Brown mustard seed ground with wine: an emulsifier, and a seasoning that sharpens dairy without tasting of mustard. · staple
 - [[dill]] - Feathery fresh fronds, grassy and faintly aniseed, with a sharpness that cuts fat and sweetness. · russian-ukrainian
 - [[dried-chickpeas]] - Bagged chickpeas. Soak, pressure cook 35 min · indian · staple
 - [[dried-cranberries]] - Cranberries dried and sweetened — tart underneath, sweet enough to read as candy, chewy like a raisin. · staple
@@ -104,6 +108,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[edamame]] - Young green soybeans, sold shelled and frozen. · staple
 - [[egg]] - Large by default. Freshness shows when it's the centre of the dish · staple
 - [[eggplant]] - Mostly water and air, so it has to lose the water before it is layered or stewed. · italian, mediterranean, middle-eastern
+- [[evaporated-milk]] - Milk with 60% of its water boiled off and canned; the milk solids are what let a cheese sauce carry pounds of cheese. · american
 - [[extra-firm-tofu]] - Block tofu for searing and crumbling
 - [[fenugreek-leaves]] - Fresh methi: small clover-shaped leaves, deeply savoury and frankly bitter, with the maple-ish aroma fenugreek is known for. · indian · specialty
 - [[feta]] - Brined white cheese, traditionally sheep's or sheep-and-goat's milk: salty, sharply tangy and crumbly, slightly chalky.
@@ -127,6 +132,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[ground-cumin]] - Pre-ground cumin. Stales fast, burns fast · indian, mexican · staple
 - [[ground-ginger]] - Dried ginger: drier, dustier and warmer than fresh, and not a swap for it. · middle-eastern
 - [[ground-turmeric]] - Earthy yellow, a pinch per pot · indian · staple
+- [[heavy-cream]] - 36%-fat cream: richness and body, boilable, and no substitute for milk where it is the sauce. · american
 - [[honey-mustard]] - Bottled mustard sweetened with honey: thick, mild and sweet-sharp, far gentler than plain mustard. · staple
 - [[idli-batter]] - Fermented batter of ground rice and urad-dal, sold in tubs and normally steamed into idlis. · indian · specialty
 - [[jalapeno]] - The fresh green chili: firm, thick-walled and bright, with a grassy, vegetal heat that is moderate and genuinely unpredictable — some are nearly... · mexican
@@ -147,6 +153,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[nutritional-yeast]] - Cheesy vegan umami flakes
 - [[olive-oil]] - EVOO. Flavor fat · staple
 - [[onion]] - Yellow by default, white for raw garnish · staple
+- [[onion-powder]] - Dehydrated onion, sweeter and more cooked-tasting than fresh; half of the American allium-powder base. · american · staple
 - [[paneer]] - Fresh unaged cheese, made by curdling milk with acid and pressing it: mild, milky, faintly squeaky, and it does not melt. · indian · specialty
 - [[paratha]] - Layered unleavened flatbread: fat is folded through the dough so it cooks up flaky and comes apart in sheets, where naan is leavened, soft and chewy. · indian · specialty
 - [[parmesan]] - Aged hard cheese. Grate fresh
@@ -174,6 +181,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[rye-bread]] - A dense dark loaf, sour and earthy, covering everything from a seeded deli rye to black bread and pumpernickel. · russian-ukrainian
 - [[scallion]] - Green onion garnish · japanese
 - [[sesame-seeds]] - Toast for garnish · japanese
+- [[sharp-cheddar]] - Cheddar aged to tang and nuttiness; the flavour in a cheese blend, and the member most likely to split. · american
 - [[shawarma-spice-blend]] - Cumin-coriander-turmeric-paprika base with a warm or hot accent; two formulations recorded. · middle-eastern
 - [[silken-tofu]] - Custardy tofu that blends to a cream sauce
 - [[smoked-paprika]] - Smoky ground pepper
@@ -209,6 +217,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 ## Equipment
 - [[baking-dish]] - An oven-safe rectangular or square dish - glass, ceramic or metal - for anything baked in a layer rather than in a tin: gratins, traybakes, and... · owned
 - [[blender]] - Smooth sauces · owned
+- [[box-grater]] - Four-sided stand-up grater; the reason to own one is shredding cheese from blocks rather than buying it bagged.
 - [[cake-pan]] - A round tin, 8 or 9 inches, for cakes that are turned out rather than served from the dish. · owned
 - [[chefs-knife]] - All-purpose 8–10" blade
 - [[dutch-oven]] - Heavy lidded pot for braises and curries
@@ -231,6 +240,8 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[emulsifying-pasta-water]] - Starch-stabilized fat-and-water sauce
 - [[folding-egg-whites]] - Combining whipped egg whites into a heavy batter without knocking the air out of them.
 - [[frying-curry-paste]] - Frying curry paste in hot fat before any liquid goes into the pot.
+- [[making-a-roux]] - Fat and flour cooked together, then let down with liquid: why it thickens and why it must not be lumpy
+- [[melting-cheese-into-sauce]] - Getting shredded cheese into hot liquid without splitting it into oil and curds
 - [[poaching-eggs-in-sauce]] - Eggs set in a thick simmering sauce; the sauce must hold a well
 - [[pressure-cooking]] - High-pressure steam for beans; timings table
 - [[saute-to-bite]] - Heat and lid as the levers for crunchy vs soft vegetables
@@ -270,6 +281,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[shawarma-spice-blend-mediterranean-dish]] - The Mediterranean Dish: a seven-spice dry shawarma blend, five equal parts plus two accents.
 - [[shawarma-spiced-grilled-chicken-nyt-cooking]] - NYT Cooking: yogurt-marinated grilled chicken with shawarma spicing and a tahini-yogurt sauce.
 - [[thai-beef-salad]] - RecipeTin Eats: Thai beef salad
+- [[tinis-mac-and-cheese-im-hungry-for-that]] - I'm Hungry For That: a blogger's version of the viral TikTok three-cheese baked mac and cheese.
 - [[traditional-chana-masala-recipe-chole]] - Ministry of Curry: traditional stovetop chole
 
 ## Analyses

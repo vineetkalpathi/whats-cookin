@@ -10,6 +10,7 @@ used_in:
   - "[[borscht]]"
   - "[[tomato-mozzarella-panini]]"
   - "[[almond-flour-cake]]"
+  - "[[tinis-mac-and-cheese]]"
 find_at: []
 substitutes:
   - "[[ghee]]: about 7/8 the weight as a cooking fat, nuttier and far more heat-tolerant; not a straight swap in baking, where the water in butter matters"
@@ -20,7 +21,7 @@ sources:
   - "[[ammas-almond-flour-cake]]"
   - "[[ammas-borscht]]"
   - "[[ammas-tomato-mozzarella-panini]]"
-updated: 2026-11-15
+updated: 2026-11-19
 ---
 # Butter
 
@@ -40,3 +41,4 @@ Unsalted for baking; salted is fine for pressing a sandwich or finishing [[borsc
 - [[borscht]]
 - [[tomato-mozzarella-panini]]
 - [[almond-flour-cake]]
+- [[tinis-mac-and-cheese]]

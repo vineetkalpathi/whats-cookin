@@ -9,13 +9,15 @@ cuisines:
   - "[[italian]]"
 used_in:
   - "[[eggplant-lasagna]]"
+  - "[[tinis-mac-and-cheese]]"
 find_at: []
 substitutes:
   - "[[fresh-mozzarella]]: same weight but much wetter, so tear it, blot it and expect a looser bake; it browns in patches rather than evenly"
 tags: []
 sources:
   - "[[eggplant-lasagna-nyt-cooking]]"
-updated: 2026-11-15
+  - "[[tinis-mac-and-cheese-im-hungry-for-that]]"
+updated: 2026-11-19
 ---
 # Low-Moisture Mozzarella
 
@@ -26,6 +28,13 @@ the cheese on pizza and in a layered bake like [[eggplant-lasagna]], where [[fre
 would release water into the dish.
 
 **Cuisines:** [[italian]]
+
+It also has a second job, distinct from topping a bake: as the young, high-moisture member of a
+**cheese-sauce blend**. Its protein is barely aged, so it disperses into a sauce without splitting
+and contributes the stretch, while a sharper cheese contributes flavour it has none of. In
+[[tinis-mac-and-cheese]] it is one pound of a 2 1/2 lb blend with [[colby-jack]] and
+[[sharp-cheddar]], and it is there for stability and pull rather than for taste
+([[tinis-mac-and-cheese-im-hungry-for-that]]).
 
 ## Choosing & storing
 A block grated at home melts better than bagged shreds, which are dusted with starch or cellulose
@@ -42,3 +51,7 @@ and freezes acceptably if it is going to be melted anyway.
 ## Substitutes
 - [[fresh-mozzarella]]: same weight, far wetter. Tear and blot it, and expect a looser bake
 - Provolone or a mild white cheddar, 1:1, for a sharper, less stretchy melt (no pages yet)
+
+## Used in
+- [[eggplant-lasagna]]
+- [[tinis-mac-and-cheese]]

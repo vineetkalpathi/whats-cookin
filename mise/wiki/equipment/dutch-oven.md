@@ -7,15 +7,18 @@ techniques:
   - "[[deep-frying]]"
   - "[[frying-curry-paste]]"
   - "[[caramelizing-onions]]"
+  - "[[making-a-roux]]"
+  - "[[melting-cheese-into-sauce]]"
 substitutes:
   - "[[skillet]]: deep, heavy, lidded skillet for smaller batches"
 used_in:
   - "[[killu-bonda]]"
   - "[[thai-coconut-butternut-squash-soup]]"
   - "[[borscht]]"
+  - "[[tinis-mac-and-cheese]]"
 tags: [seed]
 sources: []
-updated: 2026-11-15
+updated: 2026-11-19
 ---
 # Dutch Oven
 
@@ -29,3 +32,4 @@ A heavy, lidded pot (usually enameled cast iron). It holds steady heat for brown
 - [[killu-bonda]]
 - [[thai-coconut-butternut-squash-soup]]
 - [[borscht]]
+- [[tinis-mac-and-cheese]]

@@ -33,12 +33,13 @@ used_in:
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
   - "[[almond-flour-cake]]"
+  - "[[tinis-mac-and-cheese]]"
 find_at: []
 substitutes:
   - "table salt: about half the volume (Diamond Crystal) or 3/4 (Morton), it's denser"
 tags: [seed]
 sources: []
-updated: 2026-11-15
+updated: 2026-11-19
 ---
 # Kosher Salt
 
@@ -75,4 +76,4 @@ Coarse salt that's easy to pinch. **Brands differ in density:** Diamond Crystal 
 - [[tofu-shawarma]]
 - [[shawarma-spiced-grilled-chicken]]
 - [[eggplant-lasagna]]
-
+- [[tinis-mac-and-cheese]]
