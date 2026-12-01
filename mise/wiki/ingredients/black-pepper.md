@@ -23,11 +23,12 @@ used_in:
   - "[[pasta-salad]]"
   - "[[tinis-mac-and-cheese]]"
   - "[[southern-macaroni-and-cheese]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes: []
 tags: []
 sources: []
-updated: 2026-11-19
+updated: 2026-11-30
 ---
 # Black Pepper
 
@@ -50,3 +51,4 @@ Ground black pepper (or freshly ground from a mill).
 - [[eggplant-lasagna]]
 - [[tinis-mac-and-cheese]]
 - [[southern-macaroni-and-cheese]]
+- [[vegetarian-chili]]

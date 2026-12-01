@@ -36,6 +36,7 @@ used_in:
   - "[[tinis-mac-and-cheese]]"
   - "[[southern-macaroni-and-cheese]]"
   - "[[harissa-roasted-cauliflower]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes:
   - "table salt: about half the volume (Diamond Crystal) or 3/4 (Morton), it's denser"
@@ -81,3 +82,4 @@ Coarse salt that's easy to pinch. **Brands differ in density:** Diamond Crystal 
 - [[tinis-mac-and-cheese]]
 - [[southern-macaroni-and-cheese]]
 - [[harissa-roasted-cauliflower]]
+- [[vegetarian-chili]]

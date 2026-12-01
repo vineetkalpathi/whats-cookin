@@ -7,7 +7,7 @@ updated: 2026-11-30
 Every wiki page, by type. Maintained by the agent: one line per page, alphabetical. Start at [[overview]], and see [[log]] for history.
 
 ## Cuisines
-- [[american]] - Deliberately the catch-all for Western food with no region behind it: food-blog salads plus one viral TikTok casserole...
+- [[american]] - Deliberately the catch-all for Western food with no region behind it: food-blog salads, one viral TikTok casserole and a bean chili
 - [[indian]] - South Asian family of cuisines. Tadka, masala base, layered spicing
 - [[italian]] - Ingredient-first, regional. Soffritto, aglio-olio, pasta-water sauces
 - [[japanese]] - Umami-led, soy/dashi/sesame. Stub (one fusion recipe)
@@ -49,6 +49,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[tofu-shawarma]] - Shaved super-firm tofu crisped in cornstarch and tossed with shawarma spice, served as a rice bowl with sumac onions and tahini. · middle-eastern · 50 min · vegan
 - [[tomato-mozzarella-panini]] - A pressed caprese-style sandwich with the household twist: green chutney instead of pesto, and pickled jalapeños. · italian · 20 min · vegetarian
 - [[tomato-soup]] - Tomato soup thickened with dry-roasted yellow moong dal instead of cream — made in batch and bottled. · indian · 45 min · vegetarian
+- [[vegetarian-chili]] - Smoky two-bean chili with chipotles in adobo; the household adds soy chorizo. Keeps and freezes well. · american · 45 min · vegetarian
 - [[veggie-pasta]] - Amma's pasta gravy: sauteed veg plus jarred sauce. Template recipe · italian · 30 min · vegetarian
 - [[yellow-moong-khichdi]] - One-pot rice and yellow moong dal with a full tadka, cooked on the Instant Pot's Rice program. · indian · 45 min · vegetarian
 
@@ -87,6 +88,8 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[chickpeas]] - Nutty, firm legume (canned) · staple
 - [[chili-crisp]] - Chinese chili-in-oil condiment with crunch
 - [[chili-lime-seasoning]] - A powder of mild chilli, dehydrated lime and a good deal of salt; Tajín is the reference brand. · mexican · specialty · staple
+- [[chili-powder]] - The mild American blend, not pure red chili powder. · american · staple
+- [[chipotles-in-adobo]] - Canned smoked jalapeños in a tangy sauce; both the peppers and the sauce are used. · american, mexican
 - [[chives]] - Fine hollow allium stems, mild and sweet; a finishing herb and nothing else.
 - [[chocolate-chips]] - Chips are formulated to hold their shape: less cocoa butter than a bar, often with added stabilisers, so they soften in the oven without really... · staple
 - [[ciabatta]] - An open-crumbed Italian loaf with a thin, crisp crust and a chewy, holey interior. · italian
@@ -115,6 +118,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[extra-firm-tofu]] - Block tofu for searing and crumbling
 - [[fenugreek-leaves]] - Fresh methi: small clover-shaped leaves, deeply savoury and frankly bitter, with the maple-ish aroma fenugreek is known for. · indian · specialty
 - [[feta]] - Brined white cheese, traditionally sheep's or sheep-and-goat's milk: salty, sharply tangy and crumbly, slightly chalky.
+- [[fire-roasted-diced-tomatoes]] - Canned diced tomatoes charred for a smoky flavour.
 - [[fish-sauce]] - Salty-savory pillar of Thai dressings · thai
 - [[fresh-mozzarella]] - Soft white mozzarella sold in balls in whey or brine: milky, mild, barely salty and wet. · italian
 - [[frozen-chopped-spinach]] - Blanched, chopped and frozen; a 10 oz box does the work of a pound of fresh leaves. · frozen
@@ -143,6 +147,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[jalapeno]] - The fresh green chili: firm, thick-walled and bright, with a grassy, vegetal heat that is moderate and genuinely unpredictable — some are nearly... · mexican
 - [[kashmiri-chili-powder]] - Red color, mild heat · indian · specialty
 - [[kasoori-methi]] - Dried fenugreek leaves, finishing · indian · specialty
+- [[kidney-beans]] - Firm canned red beans; dried ones must be boiled first to be safe. · american · staple
 - [[kosher-salt]] - Coarse salt. Brand density varies · staple
 - [[lemon]] - The standard sour citrus: sharp and rounded, and much less perfumed than lime.
 - [[lime]] - About 2 tbsp juice each
@@ -168,6 +173,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[peanuts]] - Roasted, unsalted, for crunch · thai
 - [[pesto]] - Basil pounded with pine nuts, garlic, hard cheese and olive oil. · italian · staple
 - [[pickled-jalapenos]] - Milder than fresh; the jar vinegar is an ingredient · mexican · staple
+- [[pickled-red-onions]] - Tangy, crunchy topping, bought or homemade.
 - [[pinto-beans]] - Softer, creamier alternative to black beans · mexican · staple
 - [[plain-yogurt]] - Whole-milk yogurt with nothing added, sold as dahi or curd. · indian · staple
 - [[queso-fresco]] - Fresh crumbly cheese
@@ -191,6 +197,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[silken-tofu]] - Custardy tofu that blends to a cream sauce
 - [[smoked-paprika]] - Smoky ground pepper
 - [[sour-cream]] - Cream soured with cultures, around 18 to 20% fat: thick, rich and gently tangy. · russian-ukrainian
+- [[soy-chorizo]] - Crumbly, seasoned soy sausage; a household addition to the chili.
 - [[soy-sauce]] - Regular ("light") soy sauce · japanese · staple
 - [[spaghetti]] - Bronze-die for better sauces · staple
 - [[spinach]] - A soft green leaf, mild and faintly mineral, that wilts to almost nothing: a large bag collapses to a couple of spoonfuls.
@@ -293,6 +300,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[thai-beef-salad]] - RecipeTin Eats: Thai beef salad
 - [[tinis-mac-and-cheese-im-hungry-for-that]] - I'm Hungry For That: a blogger's version of the viral TikTok three-cheese baked mac and cheese.
 - [[traditional-chana-masala-recipe-chole]] - Ministry of Curry: traditional stovetop chole
+- [[vegetarian-chili-love-and-lemons]] - Love and Lemons: two-bean chili with chipotles in adobo and fire-roasted tomatoes.
 
 ## Analyses
 - [[roux-vs-custard-mac-and-cheese]] - Why the wiki's two mac and cheeses are different dishes rather than variations, and which to cook.

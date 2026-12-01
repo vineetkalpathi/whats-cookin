@@ -32,6 +32,7 @@ used_in:
   - "[[borscht]]"
   - "[[tex-mex-salad]]"
   - "[[harissa-roasted-cauliflower]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes:
   - "[[garlic-powder]]: 1/8 tsp per clove, for long-cooked dishes only"
@@ -69,4 +70,5 @@ The more finely garlic is cut, the sharper it gets: slices stay sweet, a micropl
 - [[tex-mex-salad]]
 - [[shawarma-spiced-grilled-chicken]]
 - [[harissa-roasted-cauliflower]]
+- [[vegetarian-chili]]
 

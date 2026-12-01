@@ -16,9 +16,10 @@ used_in:
   - "[[thai-coconut-butternut-squash-soup]]"
   - "[[borscht]]"
   - "[[tinis-mac-and-cheese]]"
+  - "[[vegetarian-chili]]"
 tags: [seed]
 sources: []
-updated: 2026-11-19
+updated: 2026-11-30
 ---
 # Dutch Oven
 
@@ -33,3 +34,4 @@ A heavy, lidded pot (usually enameled cast iron). It holds steady heat for brown
 - [[thai-coconut-butternut-squash-soup]]
 - [[borscht]]
 - [[tinis-mac-and-cheese]]
+- [[vegetarian-chili]]

@@ -13,12 +13,13 @@ used_in:
   - "[[thai-tofu-salad]]"
   - "[[thai-coconut-butternut-squash-soup]]"
   - "[[tex-mex-salad]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes:
   - "lemon: 1:1 juice, less floral (no page yet)"
 tags: [seed]
 sources: []
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Lime
 
@@ -34,4 +35,5 @@ Pick limes that are heavy for their size with a little give. A lime yields about
 - [[thai-tofu-salad]]
 - [[thai-coconut-butternut-squash-soup]]
 - [[tex-mex-salad]]
+- [[vegetarian-chili]]
 

@@ -10,6 +10,7 @@ used_in:
   - "[[thai-coconut-butternut-squash-soup]]"
   - "[[asparagus-soup]]"
   - "[[borscht]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes:
   - "[[vegetable-bouillon-paste]]: 1 tsp in 1 cup hot water per cup of broth, usually saltier, so hold back on salt"
@@ -20,7 +21,7 @@ sources:
   - "[[ammas-asparagus-soup]]"
   - "[[ammas-borscht]]"
   - "[[ammas-thai-coconut-butternut-squash-soup]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Vegetable Broth
 
@@ -37,3 +38,4 @@ Taste a sip straight from the carton. If you would not drink it, boiling it will
 - [[thai-coconut-butternut-squash-soup]]
 - [[asparagus-soup]]
 - [[borscht]]
+- [[vegetarian-chili]]

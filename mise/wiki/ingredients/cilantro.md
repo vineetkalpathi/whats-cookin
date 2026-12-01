@@ -23,6 +23,7 @@ used_in:
   - "[[asian-cabbage-salad]]"
   - "[[tex-mex-salad]]"
   - "[[harissa-roasted-cauliflower]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes:
   - "[[parsley]]: 1:1 for color and freshness, but none of the citrusy flavor"
@@ -53,4 +54,5 @@ Bright, citrusy herb. The tender stems are flavorful, so chop them in. Some peop
 - [[asian-cabbage-salad]]
 - [[tex-mex-salad]]
 - [[harissa-roasted-cauliflower]]
+- [[vegetarian-chili]]
 

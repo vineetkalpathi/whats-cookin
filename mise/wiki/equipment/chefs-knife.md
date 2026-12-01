@@ -23,6 +23,7 @@ used_in:
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
   - "[[harissa-roasted-cauliflower]]"
+  - "[[vegetarian-chili]]"
 tags: [seed]
 sources: []
 updated: 2026-11-30
@@ -52,3 +53,4 @@ The all-purpose 8–10" blade. A sharp knife is safer than a dull one because it
 - [[tofu-shawarma]]
 - [[shawarma-spiced-grilled-chicken]]
 - [[harissa-roasted-cauliflower]]
+- [[vegetarian-chili]]

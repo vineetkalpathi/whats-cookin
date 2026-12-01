@@ -11,6 +11,7 @@ cuisines:
 used_in:
   - "[[tinis-mac-and-cheese]]"
   - "[[southern-macaroni-and-cheese]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes:
   - "[[colby-jack]]: 1:1, melts more smoothly but tastes of almost nothing; the dish loses its edge"
@@ -19,7 +20,7 @@ tags: []
 sources:
   - "[[tinis-mac-and-cheese-im-hungry-for-that]]"
   - "[[southern-macaroni-and-cheese-nyt-cooking]]"
-updated: 2026-11-19
+updated: 2026-11-30
 ---
 # Sharp Cheddar
 
@@ -65,3 +66,4 @@ rest is fine. White specks in a well-aged piece are calcium lactate crystals, no
 ## Used in
 - [[tinis-mac-and-cheese]]
 - [[southern-macaroni-and-cheese]]
+- [[vegetarian-chili]]

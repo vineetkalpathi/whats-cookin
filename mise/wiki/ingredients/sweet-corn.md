@@ -10,6 +10,7 @@ used_in:
   - "[[methi-lagaan]]"
   - "[[tex-mex-salad]]"
   - "[[pasta-salad]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes: []
 tags: []
@@ -17,7 +18,7 @@ sources:
   - "[[ammas-methi-lagaan]]"
   - "[[ammas-pasta-salad]]"
   - "[[ammas-tex-mex-salad]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Sweet Corn
 
@@ -34,3 +35,4 @@ Frozen is the sensible default: it is picked and frozen quickly and beats a tire
 - [[methi-lagaan]]
 - [[tex-mex-salad]]
 - [[pasta-salad]]
+- [[vegetarian-chili]]

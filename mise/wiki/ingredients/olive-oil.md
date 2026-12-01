@@ -20,6 +20,7 @@ used_in:
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
   - "[[harissa-roasted-cauliflower]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes:
   - "[[neutral-oil]]: 1:1 for cooking, loses the fruity, peppery flavor"
@@ -48,4 +49,5 @@ Extra-virgin for flavor and finishing. In [[pasta-aglio-e-olio]] it's the sauce,
 - [[shawarma-spiced-grilled-chicken]]
 - [[eggplant-lasagna]]
 - [[harissa-roasted-cauliflower]]
+- [[vegetarian-chili]]
 

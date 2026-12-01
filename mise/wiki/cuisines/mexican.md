@@ -26,6 +26,7 @@ common_ingredients:
   - "[[taco-seasoning]]"
   - "[[avocado]]"
   - "[[jalapeno]]"
+  - "[[chipotles-in-adobo]]"
 recipes:
   - "[[black-bean-tacos]]"
   - "[[instant-pot-mexican-rice]]"
@@ -35,7 +36,7 @@ tags: [seed]
 sources:
   - "[[instant-pot-authentic-mexican-rice]]"
   - "[[ammas-bean-filling]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Mexican
 
@@ -55,6 +56,7 @@ Built on corn (nixtamalized masa), beans, and chiles, with strong regional diffe
 ## Common ingredients
 - **Starches:** [[corn-tortillas]], masa, rice
 - **Legumes:** [[black-beans]], pinto beans
+- **Canned:** [[chipotles-in-adobo]]
 - **Produce:** tomatoes, tomatillos, white onion, fresh chiles, avocado
 - **Dairy:** [[queso-fresco]], cotija, crema
 
