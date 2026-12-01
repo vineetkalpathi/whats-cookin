@@ -102,6 +102,11 @@ Transcription was fanned out to five subagents, each owning a disjoint set of `r
 - Quantities on [[thai-curry]] and [[asian-cabbage-salad]] were inferred at ingest; both pages carry a warning callout saying so.
 - Updated [[overview]] and the index.
 
+## [2026-11-15] edit | schema: one [[link]] per frontmatter value
+- Obsidian reads a frontmatter link from the first `[[` to the last `]]`, so a value holding two links became one junk unresolved node in the graph (`spinach]]: ... in [[methi-lagaan`). Spotted by the user in the graph view.
+- Fixed 10 `substitutes` lines: kept the leading substitute link, unbracketed the second cross-reference ([[dill]], [[fenugreek-leaves]], [[green-chutney]], [[roma-tomato]], [[mortar-and-pestle]], [[all-purpose-seasoning]], [[chili-lime-seasoning]], [[coriander-cumin-powder]], [[idli-batter]], [[taco-seasoning]]). The body `## Substitutes` prose keeps the real links, so no graph edge was lost.
+- Schema: added the one-link rule to "Frontmatter rules" and to the substitute line format. lint.py warns on any frontmatter value with more than one `[[link]]`; covered by tests/test_lint.py.
+
 ## [2026-11-15] ingest | Clippings (tofu shawarma, shawarma spice blend, shawarma-spiced grilled chicken, eggplant lasagna)
 Four new Obsidian Web Clipper files in `mise/Clippings/`, all from sites the capture fallback order can't reach - three NYT Cooking recipes (login) and one Mediterranean Dish page (403, the same site and the same reason as [[shakshuka-recipe-mediterranean-dish]]). The user described three of them; the fourth, the eggplant lasagna, was in the folder too and is ingested on the same footing. Open inbox items were the `shawarma-tofu` draft (cleared by this ingest) and the `asian-cabbage-salad` re-capture (still open).
 

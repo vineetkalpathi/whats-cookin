@@ -11,10 +11,10 @@ used_in:
   - "[[instant-pot-chana-masala]]"
 find_at: []
 substitutes:
-  - "[[crushed-tomatoes]]: about 1 cup canned per 2 tomatoes (per [[instant-pot-chana-masala-punjabi-chole]])"
+  - "[[crushed-tomatoes]]: about 1 cup canned per 2 tomatoes (per instant-pot-chana-masala-punjabi-chole)"
 tags: []
 sources: []
-updated: 2026-11-14
+updated: 2026-11-15
 ---
 # Roma Tomato
 

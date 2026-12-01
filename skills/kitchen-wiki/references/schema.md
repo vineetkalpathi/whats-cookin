@@ -82,6 +82,11 @@ The scripts use only the Python standard library, so frontmatter is limited to:
     - "2 can [[chickpeas]], drained"
   ```
 - **Quote every value that contains `[[links]]`.** Unquoted `[[x]]` is a nested list in YAML.
+- **One `[[link]]` per value.** Obsidian reads a frontmatter link from the first `[[` to the
+  last `]]`, so two links in one string collapse into a single junk graph node
+  (`"[[spinach]]: ... in [[methi-lagaan]]"` becomes one node named
+  `spinach]]: ... in [[methi-lagaan`). Keep the link in the value and write any further
+  cross-reference unbracketed; the body prose carries the real links. `lint.py` warns.
 - **No nested mappings** (no `- item: x` / `qty: 2`). Structured data goes in one string,
   using the formats below. Obsidian's Properties view handles all of this, and the links show up
   in the graph.
@@ -106,7 +111,9 @@ The scripts use only the Python standard library, so frontmatter is limited to:
 ```
 "[[substitute-slug]]: <ratio>, <when it works / what changes>"
 ```
-e.g. `"[[lemon]]: 1:1 juice, brighter, less floral"`.
+e.g. `"[[lemon]]: 1:1 juice, brighter, less floral"`. The slug is the only link in the line (see
+the one-link rule above): name other ingredients or recipes in plain text here, and link them in
+the body's `## Substitutes` section, which carries the same note with links.
 
 ## Page types
 

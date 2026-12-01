@@ -14,7 +14,8 @@ Warnings: missing reciprocal edges (incl. sources <-> informs), stale
 backlinks, body links missing from frontmatter edges, unresolved `[?]`
 transcription marks in raw files, missing or unstamped raw files, other
 links to pages that don't exist yet, orphan pages, pages missing from
-index.md, unknown ingredient categories.
+index.md, unknown ingredient categories, frontmatter values holding more than
+one [[link]].
 """
 from __future__ import annotations
 
@@ -25,7 +26,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from kitchen_vault import (  # noqa: E402
-    FOLDER_TYPES, INGREDIENT_CATEGORIES, REQUIRED_FIELDS, find_vault,
+    FOLDER_TYPES, INGREDIENT_CATEGORIES, REQUIRED_FIELDS, WIKILINK_RE, find_vault,
     links_in, load_vault, parse_ingredient_line, parse_servings, sha256_file,
 )
 
@@ -108,6 +109,16 @@ def lint(vault_root: Path) -> dict:
             if cat and cat not in INGREDIENT_CATEGORIES:
                 warnings.append(f"{rel(p)}: unknown category '{cat}' "
                                 f"(known: {', '.join(INGREDIENT_CATEGORIES)})")
+        for key, val in p.meta.items():
+            for s in (val if isinstance(val, list) else [val]):
+                if isinstance(s, str) and s.count("[[") > 1:
+                    first = WIKILINK_RE.search(s)
+                    warnings.append(
+                        f"{rel(p)}: {key} has {s.count('[[')} [[links]] in one value; "
+                        f"Obsidian reads frontmatter links from the first [[ to the last ]], "
+                        f"so this makes one junk graph node instead "
+                        f"({(first.group(1) + ']]...') if first else ''}). "
+                        f"Keep one link per value and unbracket the rest: {s!r}")
 
     def pages_of(t):
         if t == "*":

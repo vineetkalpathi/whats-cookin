@@ -11,7 +11,7 @@ used_in:
   - "[[tex-mex-salad]]"
 find_at: []
 substitutes:
-  - "[[red-chili-powder]] with [[kosher-salt]] and [[lime]]: roughly one part chilli to one part salt, with lime juice squeezed on separately; close, though without citric acid it never dusts the same way"
+  - "[[red-chili-powder]] with kosher salt and lime: roughly one part chilli to one part salt, with lime juice squeezed on separately; close, though without citric acid it never dusts the same way"
 
 tags: []
 sources:

@@ -4,13 +4,13 @@ title: Mortar and Pestle
 owned: false
 techniques: []
 substitutes:
-  - "[[chefs-knife]]: mince, then smear to a paste with the flat of the blade (per [[thai-beef-salad]])"
+  - "[[chefs-knife]]: mince, then smear to a paste with the flat of the blade (per thai-beef-salad)"
 used_in:
   - "[[thai-tofu-salad]]"
 tags: []
 sources:
   - "[[thai-beef-salad]]"
-updated: 2026-11-14
+updated: 2026-11-15
 ---
 # Mortar and Pestle
 
