@@ -4,6 +4,12 @@ mise/.obsidian/cache
 mise/.obsidian/plugins/
 mise/.obsidian/themes/
 mise/.trash/
+
+# Obsidian Web Clipper drop folder: a staging area, not a source of record.
+# Ingest copies each clipping into mise/raw/ with a provenance header and a
+# raw_sha256 stamp; that copy is the immutable one.
+mise/Clippings/
+
 .DS_Store
 __pycache__/
 *.pyc
