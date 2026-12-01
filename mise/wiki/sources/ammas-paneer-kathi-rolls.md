@@ -6,6 +6,7 @@ raw: "raw/2026-11-15-paneer-kathi-rolls.md"
 raw_sha256: e6413e11541502c26430801c4f62c11dd403586ba9619fa55368e9f0a7358f0c
 author: Amma
 informs:
+  - "[[yogurt-marinade]]"
   - "[[amchur]]"
   - "[[green-chutney]]"
   - "[[paneer]]"

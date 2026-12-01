@@ -10,19 +10,24 @@ cuisines:
   - "[[mediterranean]]"
   - "[[middle-eastern]]"
 used_in:
+  - "[[tofu-shawarma]]"
+  - "[[shawarma-spiced-grilled-chicken]]"
+  - "[[eggplant-lasagna]]"
   - "[[pasta-aglio-e-olio]]"
   - "[[shakshuka]]"
   - "[[borscht]]"
   - "[[tex-mex-salad]]"
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
+  - "[[harissa-roasted-cauliflower]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes:
   - "[[neutral-oil]]: 1:1 for cooking, loses the fruity, peppery flavor"
 tags: [seed]
 sources:
   - "[[shakshuka-recipe-mediterranean-dish]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Olive Oil
 
@@ -40,4 +45,9 @@ Extra-virgin for flavor and finishing. In [[pasta-aglio-e-olio]] it's the sauce,
 - [[tex-mex-salad]]
 - [[quinoa-salad]]
 - [[pasta-salad]]
+- [[tofu-shawarma]]
+- [[shawarma-spiced-grilled-chicken]]
+- [[eggplant-lasagna]]
+- [[harissa-roasted-cauliflower]]
+- [[vegetarian-chili]]
 

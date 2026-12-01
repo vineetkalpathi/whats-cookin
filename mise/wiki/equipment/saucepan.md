@@ -3,11 +3,14 @@ type: equipment
 title: Saucepan
 techniques:
   - "[[frying-curry-paste]]"
+  - "[[making-a-roux]]"
 used_in:
   - "[[thai-curry]]"
   - "[[tex-mex-salad]]"
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
+  - "[[tinis-mac-and-cheese]]"
+  - "[[southern-macaroni-and-cheese]]"
 substitutes: []
 owned: true
 tags: []
@@ -16,7 +19,7 @@ sources:
   - "[[ammas-quinoa-salad]]"
   - "[[ammas-tex-mex-salad]]"
   - "[[ammas-thai-curry]]"
-updated: 2026-11-15
+updated: 2026-11-19
 ---
 # Saucepan
 
@@ -47,3 +50,5 @@ base ([[frying-curry-paste]]), then the coconut milk poured straight in on top.
 - [[tex-mex-salad]]
 - [[quinoa-salad]]
 - [[pasta-salad]]
+- [[tinis-mac-and-cheese]]
+- [[southern-macaroni-and-cheese]]

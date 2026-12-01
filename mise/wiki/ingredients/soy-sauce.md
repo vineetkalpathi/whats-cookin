@@ -8,6 +8,7 @@ staple: true
 cuisines:
   - "[[japanese]]"
 used_in:
+  - "[[tofu-shawarma]]"
   - "[[creamy-udon-noodles]]"
   - "[[thai-tofu-salad]]"
   - "[[thai-curry]]"
@@ -33,4 +34,5 @@ Regular ("light" in Chinese recipes, meaning thin, not low-sodium) soy sauce. Th
 - [[creamy-udon-noodles]]
 - [[thai-tofu-salad]]
 - [[thai-curry]]
+- [[tofu-shawarma]]
 

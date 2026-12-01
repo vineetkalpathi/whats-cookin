@@ -19,11 +19,11 @@ tags: []
 sources:
   - "[[ammas-methi-lagaan]]"
   - "[[ammas-thai-curry]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Red Chili Powder
 
-Plain ground hot red chilli, sold as lal mirch powder. Heat first, flavour second, with none of the cumin, oregano and garlic that American "chili powder" blends carry (see [[taco-seasoning]], which is a different thing entirely). **It is not [[kashmiri-chili-powder]]**, which is mild and used mostly for colour, so swapping one for the other either guts the heat or multiplies it. It gives [[methi-lagaan]] its bite, and in [[thai-curry]] it is the dial for adjusting heat after the paste is in.
+Plain ground hot red chilli, sold as lal mirch powder. Heat first, flavour second, with none of the cumin, oregano and garlic that American "chili powder" blends carry (see [[chili-powder]]; [[taco-seasoning]] is another blend). **It is not [[kashmiri-chili-powder]]**, which is mild and used mostly for colour, so swapping one for the other either guts the heat or multiplies it. It gives [[methi-lagaan]] its bite, and in [[thai-curry]] it is the dial for adjusting heat after the paste is in.
 
 **Cuisines:** [[indian]]
 

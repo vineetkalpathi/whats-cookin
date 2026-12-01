@@ -12,7 +12,7 @@ used_in:
 find_at:
   - "[[indian-grocery]]"
 substitutes:
-  - "[[spinach]]: 1:1 by volume, no bitterness and no fenugreek aroma; palak is the stated alternative in [[methi-lagaan]]"
+  - "[[spinach]]: 1:1 by volume, no bitterness and no fenugreek aroma; palak is the stated alternative in methi-lagaan"
   - "[[kasoori-methi]]: not a volume swap — dried is far more concentrated, so a spoonful adds the aroma but cannot stand in for a cup of greens"
 
 tags: []

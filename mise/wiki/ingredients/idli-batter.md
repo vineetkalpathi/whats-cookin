@@ -12,7 +12,7 @@ used_in:
 find_at:
   - "[[indian-grocery]]"
 substitutes:
-  - "[[all-purpose-flour]]: with [[rice-flour]], 1/3 cup of each in place of two scoops — the source's own fallback for [[killu-bonda]]; no tang and no lift"
+  - "[[all-purpose-flour]]: with rice flour, 1/3 cup of each in place of two scoops — the source's own fallback for killu-bonda; no tang and no lift"
 
 tags: []
 sources:

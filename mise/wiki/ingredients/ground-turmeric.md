@@ -8,6 +8,7 @@ staple: true
 cuisines:
   - "[[indian]]"
 used_in:
+  - "[[shawarma-spiced-grilled-chicken]]"
   - "[[chana-masala]]"
   - "[[instant-pot-chana-masala]]"
   - "[[yellow-moong-khichdi]]"
@@ -29,4 +30,5 @@ Earthy, slightly bitter, intensely yellow. Used in small amounts (¼ tsp per pot
 - [[instant-pot-chana-masala]]
 - [[yellow-moong-khichdi]]
 - [[paneer-kathi-rolls]]
+- [[shawarma-spiced-grilled-chicken]]
 

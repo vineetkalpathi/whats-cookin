@@ -9,6 +9,7 @@ cuisines:
   - "[[italian]]"
   - "[[mediterranean]]"
 used_in:
+  - "[[eggplant-lasagna]]"
   - "[[veggie-pasta]]"
   - "[[pasta-salad]]"
 find_at: []
@@ -39,4 +40,5 @@ Tear rather than chop; a knife bruises the leaves and they darken. Stir it in of
 ## Used in
 - [[veggie-pasta]]
 - [[pasta-salad]]
+- [[eggplant-lasagna]]
 

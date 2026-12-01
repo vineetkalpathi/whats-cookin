@@ -4,11 +4,14 @@ title: Mediterranean
 region: Southern Europe, North Africa, Levant
 parent:
 spice_profile:
+  - "[[sumac]]"
   - "[[ground-coriander]]"
   - "[[sweet-paprika]]"
   - "[[ground-cumin]]"
   - "[[red-pepper-flakes]]"
 common_ingredients:
+  - "[[eggplant]]"
+  - "[[dried-oregano]]"
   - "[[olive-oil]]"
   - "[[tomato]]"
   - "[[bell-pepper]]"
@@ -46,12 +49,14 @@ Overlaps heavily with [[middle-eastern]] and [[italian]]; recipes often belong t
 | [[sweet-paprika]] | ground | colour and mild sweetness; the red in a tomato-pepper sauce |
 | [[ground-cumin]] | ground | earthy base note, used with restraint |
 | [[red-pepper-flakes]] | dried flakes | optional heat, usually added at the end |
-| sumac, za'atar, cinnamon, allspice | — | *no pages yet* |
+| [[sumac]] | ground, raw | sour, brick-red, used as a finishing dust and to macerate raw onion |
+| [[dried-oregano]] | dried leaf | rubbed on before roasting; better dried than fresh |
+| za'atar, cinnamon, allspice | — | *no pages yet* |
 
 ## Common ingredients
 - **Fats:** [[olive-oil]]
-- **Produce:** [[tomato]], [[bell-pepper]], [[onion]], [[garlic]], eggplant, cucumber, lemon
-- **Herbs:** [[parsley]], [[mint]]
+- **Produce:** [[tomato]], [[bell-pepper]], [[onion]], [[garlic]], [[eggplant]], [[cucumber]], [[lemon]]
+- **Herbs:** [[parsley]], [[mint]], [[dried-oregano]]
 - **Protein:** [[egg]], chickpeas, lamb, white fish, yogurt and feta
 
 ## Pantry starter kit

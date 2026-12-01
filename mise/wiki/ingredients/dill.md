@@ -12,7 +12,7 @@ used_in:
   - "[[quinoa-salad]]"
 find_at: []
 substitutes:
-  - "[[parsley]]: 1:1 as the chopped green finish, loses the aniseed note entirely; named as the alternative in [[quinoa-salad]]"
+  - "[[parsley]]: 1:1 as the chopped green finish, loses the aniseed note entirely; named as the alternative in quinoa-salad"
   - "dried dill: 1 tsp per tbsp fresh, fine stirred into a soup, no use as a garnish (no page yet)"
 
 tags: []

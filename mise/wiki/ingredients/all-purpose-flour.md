@@ -10,6 +10,7 @@ used_in:
   - "[[methi-lagaan]]"
   - "[[killu-bonda]]"
   - "[[asparagus-soup]]"
+  - "[[tinis-mac-and-cheese]]"
 find_at: []
 substitutes:
   - "[[whole-wheat-flour]]: 1:1, heavier and nuttier, and it drinks more liquid so slacken the batter"
@@ -20,7 +21,7 @@ sources:
   - "[[ammas-asparagus-soup]]"
   - "[[ammas-killu-bonda]]"
   - "[[ammas-methi-lagaan]]"
-updated: 2026-11-15
+updated: 2026-11-19
 ---
 # All-Purpose Flour
 
@@ -40,3 +41,4 @@ For thickening, either cook the flour in the fat for a minute first or slurry it
 - [[methi-lagaan]]
 - [[killu-bonda]]
 - [[asparagus-soup]]
+- [[tinis-mac-and-cheese]]

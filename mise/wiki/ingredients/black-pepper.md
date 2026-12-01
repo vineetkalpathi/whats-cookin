@@ -7,6 +7,9 @@ availability: common
 staple: true
 cuisines: []
 used_in:
+  - "[[tofu-shawarma]]"
+  - "[[shawarma-spiced-grilled-chicken]]"
+  - "[[eggplant-lasagna]]"
   - "[[thai-tofu-salad]]"
   - "[[creamy-udon-noodles]]"
   - "[[shakshuka]]"
@@ -18,11 +21,14 @@ used_in:
   - "[[tomato-mozzarella-panini]]"
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
+  - "[[tinis-mac-and-cheese]]"
+  - "[[southern-macaroni-and-cheese]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes: []
 tags: []
 sources: []
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Black Pepper
 
@@ -40,4 +46,9 @@ Ground black pepper (or freshly ground from a mill).
 - [[tomato-mozzarella-panini]]
 - [[quinoa-salad]]
 - [[pasta-salad]]
-
+- [[tofu-shawarma]]
+- [[shawarma-spiced-grilled-chicken]]
+- [[eggplant-lasagna]]
+- [[tinis-mac-and-cheese]]
+- [[southern-macaroni-and-cheese]]
+- [[vegetarian-chili]]

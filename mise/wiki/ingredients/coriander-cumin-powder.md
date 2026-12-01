@@ -12,7 +12,7 @@ used_in:
 find_at:
   - "[[indian-grocery]]"
 substitutes:
-  - "[[ground-coriander]]: with [[ground-cumin]], 2 parts coriander to 1 part cumin, same total volume; close enough that the blend is a convenience rather than a necessity"
+  - "[[ground-coriander]]: with ground cumin, 2 parts coriander to 1 part cumin, same total volume; close enough that the blend is a convenience rather than a necessity"
 
 tags: []
 sources:

@@ -15,6 +15,7 @@ techniques:
 substitutes:
   - "[[dutch-oven]]: for anything saucy. Worse for tossing pasta"
 used_in:
+  - "[[tofu-shawarma]]"
   - "[[pasta-aglio-e-olio]]"
   - "[[black-bean-tacos]]"
   - "[[chana-masala]]"
@@ -27,9 +28,10 @@ used_in:
   - "[[onion-tomato-chutney]]"
   - "[[tomato-soup]]"
   - "[[asian-cabbage-salad]]"
+  - "[[harissa-roasted-cauliflower]]"
 tags: [seed]
 sources: []
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Skillet
 
@@ -47,4 +49,6 @@ A 10–12" flared pan (stainless, cast iron, or carbon steel). A dry cast-iron s
 - [[onion-tomato-chutney]]
 - [[tomato-soup]]
 - [[asian-cabbage-salad]]
+- [[tofu-shawarma]]
+- [[harissa-roasted-cauliflower]]
 

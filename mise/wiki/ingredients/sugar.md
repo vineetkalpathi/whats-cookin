@@ -7,6 +7,7 @@ availability: common
 staple: true
 cuisines: []
 used_in:
+  - "[[tofu-shawarma]]"
   - "[[thai-tofu-salad]]"
   - "[[creamy-udon-noodles]]"
   - "[[methi-lagaan]]"
@@ -30,4 +31,5 @@ Plain white granulated sugar. In savory cooking it balances acid and salt (Thai 
 - [[creamy-udon-noodles]]
 - [[methi-lagaan]]
 - [[almond-flour-cake]]
+- [[tofu-shawarma]]
 

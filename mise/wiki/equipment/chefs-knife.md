@@ -5,6 +5,8 @@ owned: true
 techniques: []
 substitutes: []
 used_in:
+  - "[[tofu-shawarma]]"
+  - "[[shawarma-spiced-grilled-chicken]]"
   - "[[pasta-aglio-e-olio]]"
   - "[[thai-tofu-salad]]"
   - "[[yellow-moong-khichdi]]"
@@ -20,9 +22,11 @@ used_in:
   - "[[tex-mex-salad]]"
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
+  - "[[harissa-roasted-cauliflower]]"
+  - "[[vegetarian-chili]]"
 tags: [seed]
 sources: []
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Chef's Knife
 
@@ -46,3 +50,7 @@ The all-purpose 8–10" blade. A sharp knife is safer than a dull one because it
 - [[tex-mex-salad]]
 - [[quinoa-salad]]
 - [[pasta-salad]]
+- [[tofu-shawarma]]
+- [[shawarma-spiced-grilled-chicken]]
+- [[harissa-roasted-cauliflower]]
+- [[vegetarian-chili]]

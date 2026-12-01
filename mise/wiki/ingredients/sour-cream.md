@@ -9,6 +9,7 @@ cuisines:
   - "[[russian-ukrainian]]"
 used_in:
   - "[[borscht]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes:
   - "[[plain-yogurt]]: 1:1, tangier and thinner, whole-milk or Greek is closest"
@@ -17,7 +18,7 @@ substitutes:
 tags: []
 sources:
   - "[[ammas-borscht]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Sour Cream
 
@@ -33,3 +34,4 @@ Full fat, with cream and cultures and little else. The low-fat tubs are mostly s
 - crème fraîche or smetana: 1:1, richer and far less likely to split (no page yet)
 ## Used in
 - [[borscht]]
+- [[vegetarian-chili]]

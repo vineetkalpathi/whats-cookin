@@ -33,7 +33,7 @@ techniques:
 tags: [weeknight, one-pan]
 sources:
   - "[[shakshuka-recipe-mediterranean-dish]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Shakshuka
 
@@ -65,6 +65,7 @@ Eggs poached in a thick, spiced tomato and pepper sauce, cooked and served in on
 - **Make ahead:** the sauce keeps overnight in the fridge. Reheat it in the skillet and pick up at step 3. Leftovers with the eggs in only keep 1-2 days.
 - **With meat:** brown 1/2 lb ground beef or lamb in olive oil, season, set aside, wipe the skillet, make the sauce, and return the meat to simmer with the tomatoes before adding the eggs.
 - The source gives prep 10 min and cook 30 min but states total time as 30; 40 minutes is the honest total.
+- **User note (2026-11-30):** a great one-pot meal, but not the best for weekly meal prep.
 - The source lists servings as "6 people (up to)" - it is 6 eggs, so 6 is the ceiling rather than a firm yield.
 
 ## Related

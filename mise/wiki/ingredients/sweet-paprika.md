@@ -9,6 +9,7 @@ cuisines:
   - "[[mediterranean]]"
   - "[[middle-eastern]]"
 used_in:
+  - "[[shawarma-spiced-grilled-chicken]]"
   - "[[shakshuka]]"
 find_at: []
 substitutes:
@@ -39,3 +40,4 @@ Bloom it in fat with the other ground spices ([[blooming-spices]]), but keep the
 
 ## Used in
 - [[shakshuka]]
+- [[shawarma-spiced-grilled-chicken]]

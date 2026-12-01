@@ -10,7 +10,7 @@ used_in:
   - "[[tex-mex-salad]]"
 find_at: []
 substitutes:
-  - "[[garlic-powder]]: equal parts with onion powder, dried oregano and [[black-pepper]] gets most of the way there (no onion powder page yet)"
+  - "[[garlic-powder]]: equal parts with onion powder, dried oregano and black pepper gets most of the way there (no onion powder page yet)"
 
 tags: []
 sources:

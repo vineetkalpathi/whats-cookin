@@ -7,6 +7,7 @@ availability: common
 staple: false
 cuisines: []
 used_in:
+  - "[[tofu-shawarma]]"
   - "[[thai-tofu-salad]]"
   - "[[paneer-kathi-rolls]]"
 find_at: []
@@ -28,4 +29,5 @@ Milder and sweeter than yellow [[onion]], the usual choice raw. Slice very finel
 ## Used in
 - [[thai-tofu-salad]]
 - [[paneer-kathi-rolls]]
+- [[tofu-shawarma]]
 

@@ -9,6 +9,7 @@ cuisines:
   - "[[mexican]]"
 used_in:
   - "[[tex-mex-salad]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes:
   - "[[green-chili]]: about half to one Indian green chili per jalapeño, thinner-walled and hotter"
@@ -17,7 +18,7 @@ substitutes:
 tags: []
 sources:
   - "[[ammas-tex-mex-salad]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Jalapeño
 
@@ -25,7 +26,7 @@ The fresh green chili: firm, thick-walled and bright, with a grassy, vegetal hea
 and genuinely unpredictable — some are nearly sweet, some are hot. Sliced raw over
 [[tex-mex-salad]] it gives heat and crunch at the same time. Fresh is a different ingredient from
 [[pickled-jalapenos]], which trade the grassiness for vinegar and softness, and different again
-from the dried smoked version sold as chipotle.
+from the dried smoked version sold as chipotle (see [[chipotles-in-adobo]]).
 
 **Cuisines:** [[mexican]]
 
@@ -45,3 +46,4 @@ a whole pepper — the variation between peppers is bigger than the difference b
 - [[pickled-jalapenos]]: 1:1 by volume, vinegary and soft, with none of the raw crunch
 ## Used in
 - [[tex-mex-salad]]
+- [[vegetarian-chili]]

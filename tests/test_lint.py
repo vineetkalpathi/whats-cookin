@@ -172,6 +172,26 @@ class TestDanglingEdges(VaultCase):
         self.assertEqual(r["missing_pages"], {"brioche": ["bread"], "sourdough": ["bread"]})
 
 
+class TestMultiLinkValues(VaultCase):
+    """Obsidian reads a frontmatter value's links from the first [[ to the last ]]."""
+
+    def test_two_links_in_one_value_warns(self):
+        self.page("ingredients/bread", fm(
+            type="ingredient", title="Bread", category="bakery", used_in=["[[toast]]"],
+            substitutes=["[[brioche]]: 1:1, as in [[toast]]"]))
+        r = self.run_lint()
+        self.assertEqual(r["errors"], [])
+        self.assertMentions(r["warnings"], "bread.md", "substitutes", "2 [[links]]")
+
+    def test_one_link_per_value_and_body_prose_are_fine(self):
+        self.page("ingredients/bread", fm(
+            type="ingredient", title="Bread", category="bakery", used_in=["[[toast]]"],
+            substitutes=["[[brioche]]: 1:1", "[[rye]]: 1:1, darker"]),
+            "Swap [[brioche]] or [[rye]] in [[toast]].")
+        r = self.run_lint()
+        self.assertEqual(r["warnings"], [])
+
+
 class TestRawFiles(VaultCase):
     def source(self, raw="raw/2026-01-01-toast.md", **extra):
         self.page("sources/toast-src", fm(type="source", title="Toast src", raw=f'"{raw}"',

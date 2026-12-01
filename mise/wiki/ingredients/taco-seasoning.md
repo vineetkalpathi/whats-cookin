@@ -11,7 +11,7 @@ used_in:
   - "[[bean-filling]]"
 find_at: []
 substitutes:
-  - "[[ground-cumin]] + [[smoked-paprika]] + [[garlic-powder]]: roughly 2:1:1, plus salt and oregano, close enough"
+  - "[[ground-cumin]] + smoked paprika + garlic powder: roughly 2:1:1, plus salt and oregano, close enough"
 tags: []
 sources:
   - "[[ammas-bean-filling]]"

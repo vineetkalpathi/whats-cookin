@@ -7,6 +7,9 @@ availability: common
 staple: true
 cuisines: []
 used_in:
+  - "[[tofu-shawarma]]"
+  - "[[shawarma-spiced-grilled-chicken]]"
+  - "[[eggplant-lasagna]]"
   - "[[chana-masala]]"
   - "[[pasta-aglio-e-olio]]"
   - "[[black-bean-tacos]]"
@@ -30,12 +33,16 @@ used_in:
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
   - "[[almond-flour-cake]]"
+  - "[[tinis-mac-and-cheese]]"
+  - "[[southern-macaroni-and-cheese]]"
+  - "[[harissa-roasted-cauliflower]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes:
   - "table salt: about half the volume (Diamond Crystal) or 3/4 (Morton), it's denser"
 tags: [seed]
 sources: []
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Kosher Salt
 
@@ -69,4 +76,10 @@ Coarse salt that's easy to pinch. **Brands differ in density:** Diamond Crystal 
 - [[quinoa-salad]]
 - [[pasta-salad]]
 - [[almond-flour-cake]]
-
+- [[tofu-shawarma]]
+- [[shawarma-spiced-grilled-chicken]]
+- [[eggplant-lasagna]]
+- [[tinis-mac-and-cheese]]
+- [[southern-macaroni-and-cheese]]
+- [[harissa-roasted-cauliflower]]
+- [[vegetarian-chili]]

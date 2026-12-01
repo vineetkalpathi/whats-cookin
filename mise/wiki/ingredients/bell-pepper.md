@@ -20,6 +20,7 @@ used_in:
   - "[[tex-mex-salad]]"
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes:
   - "poblano: 1:1, mild heat and more flavour than green bell (no page yet)"
@@ -28,7 +29,7 @@ sources:
   - "[[shakshuka-recipe-mediterranean-dish]]"
   - "[[ammas-bean-filling]]"
   - "[[ammas-pasta-gravy]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Bell Pepper
 
@@ -58,4 +59,5 @@ Cut around the core rather than through it. Chop to match the dish - bean size f
 - [[tex-mex-salad]]
 - [[quinoa-salad]]
 - [[pasta-salad]]
+- [[vegetarian-chili]]
 

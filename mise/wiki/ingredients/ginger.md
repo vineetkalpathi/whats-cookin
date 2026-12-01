@@ -16,7 +16,7 @@ used_in:
   - "[[thai-coconut-butternut-squash-soup]]"
 find_at: []
 substitutes:
-  - "ground ginger: 1/4 tsp per 1 tbsp fresh, much less bright"
+  - "[[ground-ginger]]: 1/4 tsp per 1 tbsp fresh, much less bright"
 tags: [seed]
 sources: []
 updated: 2026-11-15

@@ -10,6 +10,7 @@ cuisines:
   - "[[mediterranean]]"
   - "[[middle-eastern]]"
 used_in:
+  - "[[shawarma-spiced-grilled-chicken]]"
   - "[[pasta-aglio-e-olio]]"
   - "[[shakshuka]]"
   - "[[quinoa-salad]]"
@@ -33,4 +34,5 @@ Choose flat-leaf over curly for flavor. Store it like cilantro (stems in water).
 - [[pasta-aglio-e-olio]]
 - [[shakshuka]]
 - [[quinoa-salad]]
+- [[shawarma-spiced-grilled-chicken]]
 

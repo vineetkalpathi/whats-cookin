@@ -12,7 +12,7 @@ used_in:
 find_at:
   - "[[indian-grocery]]"
 substitutes:
-  - "[[pesto]]: 1:1 in a sandwich — cheese-and-basil instead of herb-and-chili; [[tomato-mozzarella-panini]] treats the swap as working both ways"
+  - "[[pesto]]: 1:1 in a sandwich — cheese-and-basil instead of herb-and-chili; tomato-mozzarella-panini treats the swap as working both ways"
 
 tags: []
 sources:

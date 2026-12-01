@@ -9,6 +9,7 @@ cuisines:
   - "[[italian]]"
   - "[[mediterranean]]"
 used_in:
+  - "[[eggplant-lasagna]]"
   - "[[pasta-aglio-e-olio]]"
   - "[[shakshuka]]"
   - "[[bean-filling]]"
@@ -42,4 +43,5 @@ Dried crushed chiles, seeds included. Bloom them in oil to spread the heat throu
 - [[tomato-mozzarella-panini]]
 - [[quinoa-salad]]
 - [[pasta-salad]]
+- [[eggplant-lasagna]]
 

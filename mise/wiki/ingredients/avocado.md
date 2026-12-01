@@ -10,13 +10,14 @@ cuisines:
 used_in:
   - "[[tex-mex-salad]]"
   - "[[quinoa-salad]]"
+  - "[[vegetarian-chili]]"
 find_at: []
 substitutes: []
 tags: []
 sources:
   - "[[ammas-quinoa-salad]]"
   - "[[ammas-tex-mex-salad]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Avocado
 
@@ -32,3 +33,4 @@ Halve, twist out the stone, score and scoop, or dice it in the skin and spoon th
 ## Used in
 - [[tex-mex-salad]]
 - [[quinoa-salad]]
+- [[vegetarian-chili]]

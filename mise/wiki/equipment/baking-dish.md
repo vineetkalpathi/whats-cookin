@@ -1,15 +1,20 @@
 ---
 type: equipment
 title: Baking Dish
-techniques: []
+techniques:
+  - "[[setting-a-custard]]"
+  - "[[broiling]]"
 used_in:
+  - "[[eggplant-lasagna]]"
   - "[[methi-lagaan]]"
+  - "[[tinis-mac-and-cheese]]"
+  - "[[southern-macaroni-and-cheese]]"
 substitutes: []
 owned: true
 tags: []
 sources:
   - "[[ammas-methi-lagaan]]"
-updated: 2026-11-15
+updated: 2026-11-19
 ---
 # Baking Dish
 
@@ -36,3 +41,6 @@ poured in greased, levelled off, and scattered with roasted [[sesame-seeds]]
 
 ## Used in
 - [[methi-lagaan]]
+- [[eggplant-lasagna]]
+- [[tinis-mac-and-cheese]]
+- [[southern-macaroni-and-cheese]]
