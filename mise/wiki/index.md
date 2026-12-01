@@ -22,7 +22,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[almond-flour-cake]] - A flourless almond sponge leavened with whipped egg whites, with a layer of chocolate chips through the middle. · american · 55 min · vegetarian · not in rotation
 - [[asian-cabbage-salad]] - A two-cabbage chopped slaw with edamame and toasted almonds. · american · 20 min · vegetarian
 - [[asparagus-soup]] - Blended asparagus soup with a tadka-style start — garlic, green chili, onion — and a teaspoon of flour to thicken. · american · 30 min · vegetarian
-- [[bean-filling]] - Amma's make-ahead bean and veg filling for quesadillas, enchiladas, pasta · mexican · 30 min · vegan · component
+- [[bean-filling]] - Amma's make-ahead bean and veg filling for quesadillas, tacos, enchiladas, pasta · mexican · 30 min · vegan · component
 - [[black-bean-tacos]] - Cumin black beans in charred corn tortillas · mexican · 25 min
 - [[borscht]] - Beet and cabbage soup built on caramelized onions and tomato paste, finished with red wine vinegar, sour cream and dill. · russian-ukrainian · 75 min · vegetarian
 - [[chana-masala]] - Traditional Punjabi chole, tea-darkened chickpeas, chana masala blend · indian · 9 h incl. soak · vegetarian

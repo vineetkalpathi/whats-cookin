@@ -5,7 +5,6 @@ cuisine:
   - "[[mexican]]"
 course: component
 servings: 6
-rotation: false
 active_time: 25
 total_time: 30
 diet: [vegetarian, vegan, gluten-free]
@@ -33,7 +32,7 @@ techniques:
 tags: [family, make-ahead, meal-prep]
 sources:
   - "[[ammas-bean-filling]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Bean Filling
 
@@ -68,7 +67,7 @@ Amma's make-ahead bean and vegetable filling, chopped to bean size so every spoo
 - Spices go in at the end, once the vegetables are cooked.
 - The vegetable list is a template. The original says "other veggies of your choice, like..." - what is written here is the usual set.
 - `servings: 6` is an estimate from the quantities (one 15 oz can of beans plus about 5 cups of vegetables); the source gives no yield. Treat it as roughly enough for 6 quesadillas.
-- `rotation: false` - this is a component, so it shouldn't surface as a weekly suggestion on its own.
+- **In the weekly rotation even though it's a component** (user, 2026-11-30): one batch is versatile enough to make several meals, such as quesadillas, tacos and enchiladas. Tacos are the user's addition; the source names quesadillas, enchiladas and Mexican pasta. The ingredients here cover only the filling, so add the tortillas, cheese, sauce or pasta for the meals you choose when you shop.
 
 ## Related
 - Sibling recipe from the same source family: [[veggie-pasta]] - same vegetable base and saute, finished as pasta instead.

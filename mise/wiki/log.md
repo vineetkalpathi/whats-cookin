@@ -227,6 +227,15 @@ Captured with `capture.py` (JSON-LD). The raw file has the recipe card only. The
 - Added a conflict note to [[tahini]]: 3 days for one source's tahini-yogurt sauce, and 4 days for leftovers of this dish. [[cauliflower]] now limits its 8-10 minute timing to simmering, and [[cornstarch]] has a third use, helping a marinade stick.
 - Also updated [[plain-yogurt]], [[almonds]], [[cumin-seeds]], [[lemon]], [[olive-oil]], [[kosher-salt]], [[garlic]], [[cilantro]], [[chefs-knife]], [[skillet]], [[toasting-nuts]], [[index]] and [[overview]].
 
+## [2026-11-30] edit | [[bean-filling]] joins the weekly rotation
+- User statement: bean filling belongs in the rotation because it's versatile and makes multiple meals (quesadillas, tacos, enchiladas, etc.).
+- Removed `rotation: false` from [[bean-filling]] and replaced the note explaining it. It stays `course: component`. The new note credits tacos to the user and says the ingredients cover only the filling.
+- Updated [[index]].
+
+## [2026-11-30] edit | user feedback: shakshuka and meal prep
+- User statement: shakshuka is a great one-pot meal, but not the best for weekly meal prep. Added to the notes on [[shakshuka]].
+- It stays in the weekly rotation; the user only asked for another suggestion this week. [[index]] needed no change.
+
 ## [2026-11-30] ingest | Vegetarian Chili (Love and Lemons)
 Captured with `capture.py` (JSON-LD). The raw file is missing the card's note on heat. That note, the article's advice and the authors' replies to comments came from the live page; [[vegetarian-chili-love-and-lemons]] lists them.
 - User statement: "we like to add Soy Chorizo to this". Recorded on [[vegetarian-chili]] and [[soy-chorizo]] as a household addition, not as part of the source. The brand, amount and timing weren't given, so the 6 oz, the browning step and starting with less chipotle, adobo and salt are labelled as the wiki's suggestions. It isn't marked optional, so grocery lists include it. The recipe is tagged only `vegetarian` because soy chorizo labels vary.
