@@ -3,15 +3,18 @@ type: equipment
 title: Sheet Pan
 techniques:
   - "[[broiling]]"
+  - "[[roasting-vegetables]]"
 used_in:
   - "[[eggplant-lasagna]]"
   - "[[tofu-shawarma]]"
+  - "[[harissa-roasted-cauliflower]]"
 substitutes:
   - "[[baking-dish]]: only for small amounts. Its walls trap steam, so vegetables stew rather than roast"
 tags: []
 sources:
   - "[[eggplant-lasagna-nyt-cooking]]"
-updated: 2026-11-19
+  - "[[harissa-roasted-cauliflower-our-nourishing-table]]"
+updated: 2026-11-30
 ---
 # Sheet Pan
 
@@ -24,10 +27,12 @@ which is how [[tofu-shawarma]] uses one - tofu slices spread out to be dusted wi
 ## Use & care
 - **One layer, with space.** [[eggplant-lasagna]] needs three pans for 3 lb of eggplant for
   exactly this reason; crowding is the single most common cause of a soggy roast.
-- Parchment saves scrubbing and prevents sticking, and it is what both recipes here call for. It
+- Parchment saves scrubbing and prevents sticking, and all three recipes here call for it. It
   slightly reduces browning on the underside.
 - Rotate the pans and swap their positions halfway through when you are using more than one -
   ovens are not evenly hot (per [[eggplant-lasagna-nyt-cooking]]).
+- With one pan, changing shelves can help too: [[harissa-roasted-cauliflower]] goes from the top shelf to the
+  bottom after 30 minutes (per [[harissa-roasted-cauliflower-our-nourishing-table]]). See [[roasting-vegetables]].
 - Warping is normal in thin pans when they hit a hot oven; heavy-gauge aluminium warps least.
 - Dark residue on an aluminium pan is seasoning, not dirt. Don't scour it off.
 
@@ -40,3 +45,4 @@ which is how [[tofu-shawarma]] uses one - tofu slices spread out to be dusted wi
 ## Used in
 - [[eggplant-lasagna]]
 - [[tofu-shawarma]]
+- [[harissa-roasted-cauliflower]]

@@ -6,10 +6,11 @@ equipment:
 related: []
 used_in:
   - "[[asian-cabbage-salad]]"
+  - "[[harissa-roasted-cauliflower]]"
 tags: []
 sources:
   - "[[ammas-asian-cabbage-salad]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Toasting Nuts
 
@@ -75,3 +76,4 @@ gone, and burnt nuts are bitter with nothing to be done about it.
 
 ## Used in
 - [[asian-cabbage-salad]]
+- [[harissa-roasted-cauliflower]]

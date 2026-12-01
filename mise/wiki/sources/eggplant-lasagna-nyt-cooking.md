@@ -14,8 +14,9 @@ informs:
   - "[[low-moisture-mozzarella]]"
   - "[[ricotta]]"
   - "[[sheet-pan]]"
+  - "[[roasting-vegetables]]"
 tags: [recipe]
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Eggplant Lasagna (NYT Cooking)
 

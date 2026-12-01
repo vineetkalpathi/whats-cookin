@@ -31,12 +31,13 @@ used_in:
   - "[[asparagus-soup]]"
   - "[[borscht]]"
   - "[[tex-mex-salad]]"
+  - "[[harissa-roasted-cauliflower]]"
 find_at: []
 substitutes:
   - "[[garlic-powder]]: 1/8 tsp per clove, for long-cooked dishes only"
 tags: [seed]
 sources: []
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Garlic
 
@@ -67,4 +68,5 @@ The more finely garlic is cut, the sharper it gets: slices stay sweet, a micropl
 - [[borscht]]
 - [[tex-mex-salad]]
 - [[shawarma-spiced-grilled-chicken]]
+- [[harissa-roasted-cauliflower]]
 

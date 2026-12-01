@@ -12,6 +12,7 @@ used_in:
   - "[[eggplant-lasagna]]"
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
+  - "[[harissa-roasted-cauliflower]]"
 find_at: []
 substitutes:
   - "[[lime]]: 1:1, more aromatic and a little more bitter"
@@ -21,7 +22,7 @@ tags: []
 sources:
   - "[[ammas-pasta-salad]]"
   - "[[ammas-quinoa-salad]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Lemon
 
@@ -51,3 +52,4 @@ acid.
 - [[tofu-shawarma]]
 - [[shawarma-spiced-grilled-chicken]]
 - [[eggplant-lasagna]]
+- [[harissa-roasted-cauliflower]]

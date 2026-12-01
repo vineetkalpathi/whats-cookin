@@ -1,14 +1,14 @@
 ---
 type: overview
-updated: 2026-11-19
+updated: 2026-11-30
 ---
 # Overview
 
 The evolving big picture of this kitchen: what gets cooked, recurring themes, and gaps. The agent revises this page when an ingest or query changes the picture.
 
 ## Current state
-- 10 cuisines and 31 recipes. Nearly everything is sourced now; the only seed pages left are [[black-bean-tacos]] and [[pasta-aglio-e-olio]].
-- **Amma's recipes are the backbone of this wiki.** All 17 PDFs are now ingested, giving 18 of the 29 recipes. They are not one cuisine: Indian home cooking ([[yellow-moong-khichdi]], [[methi-lagaan]], [[killu-bonda]]), Thai from jarred paste, Russian [[borscht]], and a run of American blog-style salads.
+- 10 cuisines and 32 recipes. Nearly everything is sourced now; the only seed pages left are [[black-bean-tacos]] and [[pasta-aglio-e-olio]].
+- **Amma's recipes are the backbone of this wiki.** All 17 PDFs are now ingested, giving 18 of the 32 recipes. They are not one cuisine: Indian home cooking ([[yellow-moong-khichdi]], [[methi-lagaan]], [[killu-bonda]]), Thai from jarred paste, Russian [[borscht]], and a run of American blog-style salads.
 - **The recurring move across her recipes is an aromatic order, not a spice blend.** Oil, then garlic for a few seconds, then chili, then onion, then everything else - it opens [[bean-filling]], [[veggie-pasta]], [[thai-curry]] and even [[asparagus-soup]], which is otherwise a Western cream soup. [[saute-to-bite]] and [[frying-curry-paste]] are the two techniques that pattern turns into.
 - **Her recipes mostly don't measure.** Eleven of the sixteen new ones state no yield, and several give no quantities at all. Where the wiki had to infer amounts ([[thai-curry]], [[asian-cabbage-salad]]) the page says so in a warning callout - worth trusting the method and your own eye over the numbers.
 - [[indian]] is the deepest: two chole recipes ([[chana-masala]], [[instant-pot-chana-masala]]) that differ in method and spicing. The user considers them the same dish but wants to keep both recipes as they are for now (2026-11-14).
@@ -17,6 +17,7 @@ The evolving big picture of this kitchen: what gets cooked, recurring themes, an
 - **A vegetable set runs through everything:** [[bell-pepper]], [[broccoli]], [[zucchini]], [[carrot]], [[mushroom]], with [[pickled-jalapenos]] for acid and heat. Cabbage, beets and squash joined it with the soups and salads.
 - **The pantry is now genuinely South Asian.** [[indian-grocery]] stocks 16 confirmed specialty items - the dals, [[rava]], [[besan]], [[amchur]], [[curry-leaves]], [[tamarind]] - which is a real shopping constraint the grocery list now knows about.
 - **[[middle-eastern]] is the newest real section**, and it arrived as a cluster: [[tofu-shawarma]] and [[shawarma-spiced-grilled-chicken]] alongside [[shakshuka]], with [[tahini]], [[sumac]] and [[shawarma-spice-blend]] behind them. The pattern the sources agree on is that shawarma is a spice and a method rather than a meat, which is why a tofu version is ordinary rather than a stretch.
+- **[[harissa-roasted-cauliflower]] gives [[middle-eastern]] its first vegetable side** and adds chili heat to a section built on warm spices. It's the second recipe to pair [[tahini]] with yogurt, and the second to roast vegetables in the oven, so [[roasting-vegetables]] now covers it and [[eggplant-lasagna]].
 - **Spice blends are now a page type with a precedent problem.** [[taco-seasoning]], [[chili-lime-seasoning]], [[all-purpose-seasoning]] and [[coriander-cumin-powder]] all have a reference brand to anchor them; [[shawarma-spice-blend]] has none, so the page records two sourced formulations side by side instead of picking one.
 - **Web clippings are now the second source stream** after Amma's PDFs: 6 of them, all from sites that need a login or return 403 ([[crispy-tofu-shawarma-nyt-cooking]], [[shawarma-spiced-grilled-chicken-nyt-cooking]], [[eggplant-lasagna-nyt-cooking]], [[shawarma-spice-blend-mediterranean-dish]]). The recurring cost is that clipped pages lose their Tips and Notes blocks.
 - **Two mac and cheeses arrived on the same day and they are not variations on each other.** [[tinis-mac-and-cheese]] is a béchamel - roux, evaporated milk, cream, 2 1/2 lb of three cheeses melted into a sauce. [[southern-macaroni-and-cheese]] has no sauce at all: pasta stirred into raw milk and egg and set in the oven ([[setting-a-custard]] against [[making-a-roux]]). They are kept as separate recipes deliberately, at the user's request, and the pair is the clearest head-to-head comparison in the wiki. Both end under the broiler, which is why [[broiling]] earned a page on the strength of two sources warning about it in the same words.
@@ -35,4 +36,6 @@ The evolving big picture of this kitchen: what gets cooked, recurring themes, an
 - Thin spots now: no breads or doughs made from scratch (the shawarma recipes both want pita or a wrap), and one dessert. **[[southern]] is the thinnest page in the wiki** - one side dish, an empty `spice_profile`, and no cornmeal, buttermilk, greens or smoked pork. It was split off because the lineage is real, not because the coverage is; the next Southern source should be a main or a vegetable, not another casserole.
 - **Neither mac and cheese has been cooked here**, so the comparison in [[roux-vs-custard-mac-and-cheese]] ends in an open question rather than a verdict. Cooking both a fortnight apart would settle it, and would give the wiki its first ratings on a sourced pair.
 - Eleven recipes have estimated servings, which makes `grocery-list` scaling approximate for them.
+- **Non-US measurements need checking.** [[harissa-roasted-cauliflower]] comes from an Australian author and doesn't say whether its tablespoons are 15 or 20 mL. Grocery lists count every `tbsp` as a US tablespoon, so the recipe page gives the 20 mL equivalents too.
+- There is no North African page. [[harissa-paste]] is filed under [[middle-eastern]], following its source, and should also go on a North African page if one is added.
 - Store availability is unconfirmed. Record findings after each trip.

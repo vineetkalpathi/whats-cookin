@@ -19,13 +19,14 @@ used_in:
   - "[[tex-mex-salad]]"
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
+  - "[[harissa-roasted-cauliflower]]"
 find_at: []
 substitutes:
   - "[[neutral-oil]]: 1:1 for cooking, loses the fruity, peppery flavor"
 tags: [seed]
 sources:
   - "[[shakshuka-recipe-mediterranean-dish]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Olive Oil
 
@@ -46,4 +47,5 @@ Extra-virgin for flavor and finishing. In [[pasta-aglio-e-olio]] it's the sauce,
 - [[tofu-shawarma]]
 - [[shawarma-spiced-grilled-chicken]]
 - [[eggplant-lasagna]]
+- [[harissa-roasted-cauliflower]]
 

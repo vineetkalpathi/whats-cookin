@@ -13,6 +13,8 @@ spice_profile:
   - "[[ground-cumin]]"
   - "[[ground-coriander]]"
   - "[[sweet-paprika]]"
+  - "[[harissa-paste]]"
+  - "[[cumin-seeds]]"
 common_ingredients:
   - "[[tahini]]"
   - "[[plain-yogurt]]"
@@ -29,20 +31,22 @@ recipes:
   - "[[tofu-shawarma]]"
   - "[[shawarma-spiced-grilled-chicken]]"
   - "[[shakshuka]]"
+  - "[[harissa-roasted-cauliflower]]"
 tags: []
 sources:
   - "[[shakshuka-recipe-mediterranean-dish]]"
-updated: 2026-11-15
+  - "[[harissa-roasted-cauliflower-our-nourishing-table]]"
+updated: 2026-11-30
 ---
 # Middle Eastern
 
 The cooking of the Levant, the Gulf, Turkey, and Iran. Shares its olive oil base and vegetable-forward habits with [[mediterranean]], but leans more on warm spices, sesame (tahini), pulses, yogurt, and sour notes from lemon, pomegranate molasses, and sumac.
 
 ## Flavor principles
-- **Warm spice over hot spice.** Cumin, coriander, cinnamon and allspice rather than chile heat.
+- **Warm spice over hot spice.** Cumin, coriander, cinnamon and allspice rather than chile heat. [[harissa-paste]] is the exception: it's a North African chili paste that is also common in Middle Eastern cooking (per [[harissa-roasted-cauliflower-our-nourishing-table]]). [[harissa-roasted-cauliflower]] balances its heat with honey, lemon and tahini yogurt.
 - **Spice as a blend, mixed to the job.** The same four-spice base becomes a dry jarred rub or a wet yogurt marinade depending on what it has to stick to - see [[shawarma-spice-blend]] and [[yogurt-marinade]].
 - **Sour as a seasoning:** lemon, sumac, pomegranate molasses, dried lime.
-- **Sesame:** tahini in sauces and dips, sesame seeds on bread.
+- **Sesame:** tahini in sauces and dips, sesame seeds on bread. Two recipes mix it with yogurt, garlic and lemon: [[shawarma-spiced-grilled-chicken]] serves the sauce alongside, and [[harissa-roasted-cauliflower]] spreads it underneath.
 - **Bread as a utensil.** Many dishes are built to be scooped, which shapes their texture.
 
 ## Spice profile
@@ -55,6 +59,8 @@ The cooking of the Levant, the Gulf, Turkey, and Iran. Shares its olive oil base
 | [[ground-cinnamon]], [[ground-allspice]], [[ground-cloves]] | ground | warm-sweet accents, in quarter-teaspoons, in spice mixes for meat and rice |
 | [[ground-ginger]] | ground | dry warmth in rubs and marinades, not a stand-in for fresh ginger |
 | [[shawarma-spice-blend]] | blend | cumin-coriander-turmeric-paprika base with a warm or hot accent; the shawarma signature |
+| [[cumin-seeds]] | whole | whisked into the marinade for [[harissa-roasted-cauliflower]], without blooming |
+| [[harissa-paste]] | paste | chili heat for marinades and glazes; North African in origin |
 | za'atar, baharat | — | *no pages yet* |
 
 ## Common ingredients
@@ -70,3 +76,4 @@ Olive oil, tahini, chickpeas, bulgur, cumin, coriander, sumac, lemons, garlic, p
 - [[shakshuka]]
 - [[tofu-shawarma]]
 - [[shawarma-spiced-grilled-chicken]]
+- [[harissa-roasted-cauliflower]]

@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-11-19
+updated: 2026-11-30
 ---
 # Kitchen Wiki Index
 
@@ -28,6 +28,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[chana-masala]] - Traditional Punjabi chole, tea-darkened chickpeas, chana masala blend · indian · 9 h incl. soak · vegetarian
 - [[creamy-udon-noodles]] - Udon in silken-tofu chili crisp sauce, glazed tofu crumbles · japanese · 35 min · vegan
 - [[eggplant-lasagna]] - Roasted eggplant planks in place of pasta sheets, layered with spinach-ricotta, marinara and two cheeses. · italian · 95 min · vegetarian, gluten-free
+- [[harissa-roasted-cauliflower]] - Cauliflower roasted in a sticky harissa-honey coating, served over garlic tahini yogurt with toasted almonds. · middle-eastern · 65 min · vegetarian, gluten-free · side
 - [[instant-pot-chana-masala]] - One-pot IP chole, cumin tadka · indian · 5 min PC with canned, 35 with dried · vegetarian
 - [[instant-pot-mexican-rice]] - Toasted long grain rice with tomato bouillon, carrot, peas · mexican · 23 min · side
 - [[killu-bonda]] - Deep-fried vegetable fritters on a four-flour batter bound with idli batter. · indian · 40 min · vegan
@@ -134,7 +135,9 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[ground-cumin]] - Pre-ground cumin. Stales fast, burns fast · indian, mexican · staple
 - [[ground-ginger]] - Dried ginger: drier, dustier and warmer than fresh, and not a swap for it. · middle-eastern
 - [[ground-turmeric]] - Earthy yellow, a pinch per pot · indian · staple
+- [[harissa-paste]] - North African chili and spice paste. Heat varies by brand, so taste before measuring. · middle-eastern
 - [[heavy-cream]] - 36%-fat cream: richness and body, boilable, and no substitute for milk where it is the sauce. · american
+- [[honey]] - Liquid sweetener that helps glazes turn sticky; its sugars brown fast. · staple
 - [[honey-mustard]] - Bottled mustard sweetened with honey: thick, mild and sweet-sharp, far gentler than plain mustard. · staple
 - [[idli-batter]] - Fermented batter of ground rice and urad-dal, sold in tubs and normally steamed into idlis. · indian · specialty
 - [[jalapeno]] - The fresh green chili: firm, thick-walled and bright, with a grassy, vegetal heat that is moderate and genuinely unpredictable — some are nearly... · mexican
@@ -247,6 +250,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[melting-cheese-into-sauce]] - Getting shredded cheese into hot liquid without splitting it into oil and curds
 - [[poaching-eggs-in-sauce]] - Eggs set in a thick simmering sauce; the sauce must hold a well
 - [[pressure-cooking]] - High-pressure steam for beans; timings table
+- [[roasting-vegetables]] - Dry oven heat and a single layer, so vegetables brown rather than steam
 - [[saute-to-bite]] - Heat and lid as the levers for crunchy vs soft vegetables
 - [[searing]] - High-heat browning in a smoking pan
 - [[setting-a-custard]] - Whole egg in dairy as the binder: why it sets, why it curdles, and why it must rest
@@ -279,6 +283,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[creamy-udon-noodles-with-tofu-high-protein]] - Dr. Vegan: creamy udon with two tofu textures
 - [[crispy-tofu-shawarma-nyt-cooking]] - NYT Cooking: Nisha Vora's plant-based shawarma rice bowl; the recipe's own tips are missing from the clip.
 - [[eggplant-lasagna-nyt-cooking]] - NYT Cooking: gluten-free lasagna with roasted eggplant planks in place of pasta.
+- [[harissa-roasted-cauliflower-our-nourishing-table]] - Our Nourishing Table: harissa-honey roasted cauliflower over tahini yogurt, from an Australian author; tablespoon size not stated.
 - [[instant-pot-authentic-mexican-rice]] - Tastes Better From Scratch: Instant Pot Mexican rice
 - [[instant-pot-chana-masala-punjabi-chole]] - Ministry of Curry: Instant Pot chole
 - [[shakshuka-recipe-mediterranean-dish]] - The Mediterranean Dish: shakshuka
