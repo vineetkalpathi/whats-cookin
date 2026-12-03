@@ -108,6 +108,30 @@ class AmountTests(unittest.TestCase):
             with self.subTest(s=s):
                 self.assertEqual(kv.parse_amount(s), want)
 
+    def test_scale_note(self):
+        note = "{3} peppers, diced, plus {3} tbsp of the sauce"
+        self.assertEqual(kv.scale_note(note, 2), ("6 peppers, diced, plus 6 tbsp of the sauce", []))
+        self.assertEqual(kv.scale_note(note, 1)[0], "3 peppers, diced, plus 3 tbsp of the sauce")
+        self.assertEqual(kv.scale_note("{1 1/2} cup, {2-3} tbsp, {½} tsp", 2)[0], "3 cup, 4-6 tbsp, 1 tsp")
+        self.assertEqual(kv.scale_note("{1} tbsp", kv.Fraction(3, 2))[0], "1 1/2 tbsp")
+        # package sizes, cuts and times stay the same
+        for fixed in ("14 oz each", "sliced 1/4 inch thick", "soaked at least 4 hours", ""):
+            self.assertEqual(kv.scale_note(fixed, 2), (fixed, []))
+
+    def test_scale_note_reports_malformed_braces(self):
+        for bad in ("{three} peppers", "{3 tbsp} sauce", "{} tbsp", "{1-2-3} tbsp", "{3 tbsp", "3} tbsp"):
+            text, problems = kv.scale_note(bad, 2)
+            self.assertEqual(text, bad)
+            self.assertTrue(problems, bad)
+
+    def test_unscaled_amounts(self):
+        for note in ("plus 3 tbsp of the sauce", "14 oz", "or 2 1/2 cups homemade", "about ½ cup", "900g"):
+            self.assertTrue(kv.unscaled_amounts(note), note)
+        self.assertEqual(kv.unscaled_amounts("2 tsp on top and 2 3/4 tsp inside"), ["2 tsp", "2 3/4 tsp"])
+        for note in ("plus {3} tbsp", "14 oz each, drained", "{2-3} cups", "1/4 inch thick",
+                     "boiled 2 minutes", "cut into 4", "2 large", "each spear cut into 4"):
+            self.assertEqual(kv.unscaled_amounts(note), [], note)
+
     def test_parse_ingredient_line(self):
         u = kv.parse_ingredient_line("2 can [[chickpeas]], drained (optional)")
         self.assertEqual((u.slug, u.qty, u.unit, u.note, u.optional), ("chickpeas", F(2), "can", "drained", True))

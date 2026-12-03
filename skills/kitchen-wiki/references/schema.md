@@ -102,6 +102,16 @@ The scripts use only the Python standard library, so frontmatter is limited to:
 - unit: `tsp tbsp cup ml l fl oz pint quart g kg oz lb` are converted and summed. Any other word
   (`can`, `clove`, `bunch`, `sprig`, `inch`) is a count unit, and only matching count units get
   summed. Size words (`large`, `small`) are ignored: `"1 large [[onion]]"` counts as 1 onion.
+- **Amounts in the prep note must still be right when the recipe is scaled.** Grocery lists scale the
+  main quantity, plus any note numbers in braces:
+  - **Amounts that change with the batch:** put just the number or range in braces, e.g.
+    `"1 can [[chipotles-in-adobo]], {3} peppers in total, diced, plus {3} tbsp of the sauce in total"`.
+    At ×2, this becomes 6 peppers and 6 tbsp. Include counts, such as `{1} juiced, {1} in wedges`.
+  - **Package sizes don't change:** add `each`, as in `14 oz each`. Otherwise, "2 cans (14 oz)" looks
+    like the total. Don't put braces around cut sizes, times or temperatures.
+  - Lint reports malformed braces as errors, and warns about measured amounts without braces or
+    `each`. It can't check counts, so check those yourself. Use braces only in frontmatter; the body
+    gives the amounts as written.
 - Add `(optional)` to leave the line off grocery lists unless `--include-optional` is passed.
 - Use the unit you'd buy in where it's natural (`1 can`, `1 bunch`). It makes grocery lists more
   useful.
@@ -131,8 +141,8 @@ empty), and `updated: YYYY-MM-DD`.
 | `yield_unit` | | plural noun when the yield isn't servings (`cookies`, `loaves`, `cups`); default `servings`. Non-empty string |
 | `active_time`, `total_time` | | minutes (number) |
 | `course` | | `main`, `side`, `breakfast`, `dessert`, `snack`, `drink`, `component` |
-| `diet` | | e.g. `[vegetarian, vegan, gluten-free]` |
-| `rotation` | | `false` keeps it out of weekly suggestions (holiday dishes, components) |
+| `diet` | | e.g. `[vegetarian, vegan, gluten-free]`. `vegetarian` can include cheese made with animal rennet, which is fine for this household |
+| `rotation` | | `false` keeps it out of weekly suggestions (holiday dishes, some components). Always `false` for meat and fish recipes: the household is vegetarian and keeps them only as references for vegetarian versions |
 | `rating` | | 1–5, the user's own rating |
 
 Body sections: summary line, `## Ingredients` (human-readable, with links), `## Method`

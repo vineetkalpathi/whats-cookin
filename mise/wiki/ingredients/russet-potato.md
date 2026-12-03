@@ -10,12 +10,12 @@ used_in:
   - "[[borscht]]"
 find_at: []
 substitutes:
-  - "Yukon gold or other waxy potato: 1:1, holds its shape, thickens the soup much less (no page yet)"
+  - "[[yukon-gold-potato]]: 1:1, or a waxy potato; holds its shape, thickens the soup much less"
 
 tags: []
 sources:
   - "[[ammas-borscht]]"
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 # Russet Potato
 
@@ -29,7 +29,7 @@ Firm with dry, papery skin, no sprouts, no soft or weeping spots and no green un
 - Roughly 2 cm cubes so they are done at the same time as the beets.
 
 ## Substitutes
-- Yukon gold or other waxy potato: 1:1, holds its shape, thickens the soup much less (no page yet)
+- [[yukon-gold-potato]] or a waxy potato: 1:1, holds its shape, thickens the soup much less
 
 ## Used in
 - [[borscht]]

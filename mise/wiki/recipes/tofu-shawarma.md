@@ -9,12 +9,12 @@ active_time: 45
 total_time: 50
 diet: [vegan]
 ingredients:
-  - "1/2 [[red-onion]], medium, sliced very thinly (about 1 heaping cup)"
+  - "1/2 [[red-onion]], medium, sliced very thinly (about {1} heaping cup)"
   - "4 tsp [[sumac]], for the onions"
   - "[[kosher-salt]], to taste"
-  - "[[sugar]], a pinch for the onions, 1 tsp for the sauce"
+  - "[[sugar]], a pinch for the onions, {1} tsp for the sauce"
   - "3 tbsp [[lemon]], juiced, for the onions"
-  - "1 lb [[super-firm-tofu]], one 16 oz block, patted dry and sliced 1/8 inch thick"
+  - "1 lb [[super-firm-tofu]], in blocks of 16 oz each, patted dry and sliced 1/8 inch thick"
   - "1 tbsp [[soy-sauce]], generous"
   - "[[black-pepper]], to taste"
   - "3 tbsp [[cornstarch]]"
@@ -35,7 +35,7 @@ techniques:
 tags: [weeknight]
 sources:
   - "[[crispy-tofu-shawarma-nyt-cooking]]"
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 # Tofu Shawarma
 
@@ -84,6 +84,9 @@ Super-firm tofu shaved thin, crisped in cornstarch, and tossed off the heat with
 - **The spice goes on last.** Four teaspoons of ground spice in a hot fry would scorch; off the heat it clings to the starch crust instead.
 - **Ice water, not tap, in the tahini sauce.** Cold water is what takes seized tahini to pourable cream.
 - **The onion liquid is an ingredient.** Spoon it over the rice and vegetables, not just the onions.
+- **Two ways to use [[shawarma-spiced-grilled-chicken]]** (user, 2026-11-30). The household is vegetarian and keeps that recipe to inform its tofu shawarma. The user hasn't recorded a version of either yet:
+  - **Swap the protein:** make that recipe with tofu instead of chicken. Its times are for chicken, so they need working out for tofu.
+  - **Borrow from it:** use its ingredients to change another recipe, such as this one. For example (the wiki's ideas, untested), add its ginger, allspice and cinnamon, or serve its tahini-yogurt sauce. The yogurt would make this dish vegetarian rather than vegan.
 - Soy sauce makes this not gluten-free; tamari keeps it so.
 - The source suggests leftovers in pita pockets. It does not quantify the rice or the serving vegetables - the amounts here are the wiki's, scaled to 4 servings.
 - **The source's own tips are missing from the clipping**, including its homemade blend; the proportions on [[shawarma-spice-blend]] come from [[shawarma-spice-blend-mediterranean-dish]] instead. See [[crispy-tofu-shawarma-nyt-cooking]].
@@ -95,4 +98,4 @@ Super-firm tofu shaved thin, crisped in cornstarch, and tossed off the heat with
 ## Related
 - Cuisine: [[middle-eastern]]. The vertical-spit original is meat; the spice and the trimmings are what make it shawarma.
 - Technique: [[searing]], for the dry-surface-and-hot-pan logic the cornstarch crust depends on.
-- The same spice blend seasons [[shawarma-spiced-grilled-chicken]] in wet marinade form.
+- [[shawarma-spiced-grilled-chicken]] is a reference for this dish. It uses a similar spice mix in a wet marinade.

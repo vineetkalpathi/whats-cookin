@@ -8,11 +8,13 @@ related:
 used_in:
   - "[[harissa-roasted-cauliflower]]"
   - "[[eggplant-lasagna]]"
+  - "[[ratatouille]]"
 tags: []
 sources:
   - "[[harissa-roasted-cauliflower-our-nourishing-table]]"
   - "[[eggplant-lasagna-nyt-cooking]]"
-updated: 2026-11-30
+  - "[[easy-layered-ratatouille]]"
+updated: 2026-12-01
 ---
 # Roasting Vegetables
 
@@ -23,7 +25,7 @@ boiling point. Browning needs a hotter surface, so the surface has to dry first.
 between the pieces let steam escape. Oil improves contact with the heat and helps the surface
 brown evenly. Crowded pieces trap steam, so they soften without browning much.
 
-## How the two recipes compare
+## How two single-layer recipes compare
 
 | | [[harissa-roasted-cauliflower]] | [[eggplant-lasagna]] |
 |---|---|---|
@@ -35,6 +37,13 @@ brown evenly. Crowded pieces trap steam, so they soften without browning much.
 
 Don't swap the times between them: the cut, coating and oven temperature all differ. Sugary
 coatings such as honey can also burn before the vegetable is tender.
+
+## The exception: slow, overlapping layers
+[[ratatouille]] overlaps its 1/4 inch slices on purpose. It bakes **covered at 300°F for 60 minutes**,
+then **uncovered at 350°F for 30**, until tender and golden at the edges (per
+[[easy-layered-ratatouille]]). The cover traps steam to soften the vegetables, and taking it off lets
+moisture escape so the edges can brown (the wiki's explanation). The steps, spacing and common
+mistakes below are for single-layer roasting.
 
 ## How to
 1. Heat the oven fully. Cut the vegetables to an even size and dry them if they're wet.
@@ -66,6 +75,7 @@ for more even cooking.
 ## Used in
 - [[harissa-roasted-cauliflower]]
 - [[eggplant-lasagna]]
+- [[ratatouille]]
 
 ## Related
 - [[broiling]]: direct heat from above, for browning the top rather than cooking food through

@@ -21,7 +21,7 @@ ingredients:
   - "1/2 tsp [[chili-lime-seasoning]], adjust to taste"
   - "1/2 tsp [[all-purpose-seasoning]], 21 Seasoning Salute preferred"
   - "1 clove [[garlic]], minced"
-  - "2 [[lime]], one juiced for the marinade, one in wedges to serve"
+  - "2 [[lime]], {1} juiced for the marinade, {1} in wedges to serve"
   - "[[kosher-salt]], a pinch"
   - "[[jalapeno]], sliced, to serve (optional)"
 equipment:
@@ -31,7 +31,7 @@ techniques: []
 tags: [family, make-ahead, potluck]
 sources:
   - "[[ammas-tex-mex-salad]]"
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 # Tex-Mex Salad
 

@@ -9,6 +9,7 @@ cuisines:
   - "[[italian]]"
   - "[[mediterranean]]"
   - "[[middle-eastern]]"
+  - "[[french]]"
 used_in:
   - "[[tofu-shawarma]]"
   - "[[shawarma-spiced-grilled-chicken]]"
@@ -21,19 +22,20 @@ used_in:
   - "[[pasta-salad]]"
   - "[[harissa-roasted-cauliflower]]"
   - "[[vegetarian-chili]]"
+  - "[[ratatouille]]"
 find_at: []
 substitutes:
   - "[[neutral-oil]]: 1:1 for cooking, loses the fruity, peppery flavor"
 tags: [seed]
 sources:
   - "[[shakshuka-recipe-mediterranean-dish]]"
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Olive Oil
 
 Extra-virgin for flavor and finishing. In [[pasta-aglio-e-olio]] it's the sauce, so use a good one. Store away from light and heat, and use it within a few months of opening.
 
-**Cuisines:** [[italian]]
+**Cuisines:** [[italian]], [[french]]
 
 ## Substitutes
 - [[neutral-oil]]: 1:1 for cooking, loses the fruity, peppery flavor
@@ -50,4 +52,5 @@ Extra-virgin for flavor and finishing. In [[pasta-aglio-e-olio]] it's the sauce,
 - [[eggplant-lasagna]]
 - [[harissa-roasted-cauliflower]]
 - [[vegetarian-chili]]
+- [[ratatouille]]
 

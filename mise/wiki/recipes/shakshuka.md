@@ -20,7 +20,7 @@ ingredients:
   - "[[red-pepper-flakes]], a pinch (optional)"
   - "[[kosher-salt]], to taste"
   - "[[black-pepper]], to taste"
-  - "6 [[tomato]], chopped (about 6 cups)"
+  - "6 [[tomato]], chopped (about {6} cups)"
   - "1/2 cup [[tomato-sauce]]"
   - "6 [[egg]]"
   - "1/4 cup [[parsley]], chopped"
@@ -33,7 +33,7 @@ techniques:
 tags: [weeknight, one-pan]
 sources:
   - "[[shakshuka-recipe-mediterranean-dish]]"
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Shakshuka
 

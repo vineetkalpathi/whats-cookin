@@ -16,7 +16,7 @@ ingredients:
   - "2-3 tbsp [[neutral-oil]]"
   - "1 tsp [[all-purpose-flour]]"
   - "2 cup [[vegetable-broth]], topped up with water if it needs more liquid"
-  - "1 tbsp [[vegetable-bouillon-paste]], with 2 cups water in place of the broth (optional)"
+  - "1 tbsp [[vegetable-bouillon-paste]], with {2} cups water in place of the broth (optional)"
   - "[[kosher-salt]], to taste"
   - "[[milk]], to finish, to taste"
 equipment:
@@ -28,7 +28,7 @@ techniques:
 tags: [family, weeknight]
 sources:
   - "[[ammas-asparagus-soup]]"
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 # Asparagus Soup
 

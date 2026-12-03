@@ -24,11 +24,12 @@ used_in:
   - "[[tinis-mac-and-cheese]]"
   - "[[southern-macaroni-and-cheese]]"
   - "[[vegetarian-chili]]"
+  - "[[ratatouille]]"
 find_at: []
 substitutes: []
 tags: []
 sources: []
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Black Pepper
 
@@ -52,3 +53,4 @@ Ground black pepper (or freshly ground from a mill).
 - [[tinis-mac-and-cheese]]
 - [[southern-macaroni-and-cheese]]
 - [[vegetarian-chili]]
+- [[ratatouille]]

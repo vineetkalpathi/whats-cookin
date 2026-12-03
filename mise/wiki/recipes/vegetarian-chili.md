@@ -12,19 +12,19 @@ ingredients:
   - "2 tbsp [[olive-oil]], extra-virgin"
   - "1 small [[onion]], yellow, chopped"
   - "1 [[bell-pepper]], red, diced"
-  - "[[soy-chorizo]], household addition, amount not recorded (about 6 oz is a starting point)"
+  - "6 oz [[soy-chorizo]], household addition"
   - "2 clove [[garlic]], minced"
   - "1 tsp [[chili-powder]], American blend (optional)"
   - "1 tsp [[ground-cumin]] (optional)"
-  - "1 can [[fire-roasted-diced-tomatoes]], 14 oz"
-  - "1 can [[kidney-beans]], 14 oz, drained and rinsed"
-  - "1 can [[pinto-beans]], 14 oz, drained and rinsed"
+  - "1 can [[fire-roasted-diced-tomatoes]], 14 oz each"
+  - "1 can [[kidney-beans]], 14 oz each, drained and rinsed"
+  - "1 can [[pinto-beans]], 14 oz each, drained and rinsed"
   - "1 cup [[vegetable-broth]], or water"
-  - "1 can [[chipotles-in-adobo]], 3 peppers, diced, plus 3 tbsp of the sauce"
+  - "1 can [[chipotles-in-adobo]], {3} peppers in total, diced, plus {3} tbsp of the sauce in total"
   - "1 cup [[sweet-corn]], fresh or frozen kernels"
   - "1/2 tsp [[kosher-salt]], plus a pinch for the onion and more to taste"
   - "[[black-pepper]], freshly ground, to taste"
-  - "1 [[lime]], 1 tbsp juiced, the rest in wedges"
+  - "1 [[lime]], {1} tbsp juice in total, the rest in wedges"
   - "[[avocado]], diced or sliced, to serve (optional)"
   - "[[sour-cream]], or Greek yogurt, to serve (optional)"
   - "[[jalapeno]], or serrano, diced or sliced, to serve (optional)"
@@ -39,7 +39,7 @@ techniques:
 tags: [one-pot, weeknight, make-ahead, meal-prep]
 sources:
   - "[[vegetarian-chili-love-and-lemons]]"
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Vegetarian Chili
 
@@ -66,7 +66,7 @@ it suits meal prep.
 - 1 tbsp [[lime]] juice, plus wedges to serve
 
 **Household addition (not in the source)**
-- [[soy-chorizo]]; the amount isn't recorded yet (see Notes)
+- 6 oz [[soy-chorizo]], half a 12 oz package (see Notes)
 
 **Toppings (all optional)**
 - [[avocado]], [[sour-cream]] or Greek yogurt, sliced [[jalapeno]] or serrano, [[cilantro]],
@@ -90,14 +90,17 @@ it suits meal prep.
 ## Notes
 Unless marked otherwise, advice here is from [[vegetarian-chili-love-and-lemons]].
 
-- **Soy chorizo (user, 2026-11-30):** "we like to add Soy Chorizo to this". The brand, the amount
-  and when it goes in aren't recorded.
-  - **Starting point (the wiki's, not the user's):** use about 6 oz, or half a 12 oz package, and
-    brown it as in step 2.
+- **Soy chorizo (user, 2026-11-30):** "we like to add Soy Chorizo to this". They usually
+  buy it at Trader Joe's, in a 12 oz (340 g) package marked as 6 servings (user, 2026-11-30). When
+  it goes in isn't recorded.
+  - **Amount:** the user plans to use the whole package in a double batch of 8 servings
+    (2026-11-30), so the recipe lists 6 oz for 4. Update it if they change it after cooking.
+  - **When to add it (the wiki's suggestion, not the user's):** brown it as in step 2.
   - **Heat and salt:** soy chorizo is already seasoned. With it in, start with 1 or 2 chipotles,
     1 tbsp of adobo and no added salt after the onion, then adjust at the end (also the wiki's
     advice).
-  - **Shopping:** it isn't marked optional, so it's always on the grocery list, without an amount.
+  - **Shopping:** it isn't marked optional, so it's always on the grocery list,
+    and the amount scales with the servings.
 - **Chili powder means the American blend** of mild chile, cumin, garlic and oregano. Don't swap in
   the same amount of Indian red chili powder, which is pure chile and much hotter.
 - **Heat:** chipotles vary, so start with fewer if you're sensitive to spice. If the chili is too

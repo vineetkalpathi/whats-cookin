@@ -8,6 +8,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 
 ## Cuisines
 - [[american]] - Deliberately the catch-all for Western food with no region behind it: food-blog salads, one viral TikTok casserole and a bean chili
+- [[french]] - Based on one recipe so far, from the South of France. Overlaps mediterranean
 - [[indian]] - South Asian family of cuisines. Tadka, masala base, layered spicing
 - [[italian]] - Ingredient-first, regional. Soffritto, aglio-olio, pasta-water sauces
 - [[japanese]] - Umami-led, soy/dashi/sesame. Stub (one fusion recipe)
@@ -38,8 +39,9 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[pasta-aglio-e-olio]] - Garlic, oil, and chile spaghetti · italian · 20 min
 - [[pasta-salad]] - A two-stage pasta salad: an oil-and-lemon base made ahead, with mayonnaise and raw onion folded in only at serving. · american · 30 min · vegetarian
 - [[quinoa-salad]] - A fridge-clearing chopped salad where quinoa is a minor component, dressed with a honey-mustard vinaigrette shaken in a bottle. · american · 35 min · vegetarian
+- [[ratatouille]] - Overlapping slices of eggplant, squash and tomato, baked slowly on a red pepper and tomato sauce. Good made ahead. · french, mediterranean · 105 min (allow 2 h) · vegetarian, gluten-free
 - [[shakshuka]] - Eggs poached in spiced tomato-pepper sauce, one skillet · mediterranean, middle-eastern · 40 min · vegetarian
-- [[shawarma-spiced-grilled-chicken]] - Chicken pounded even, marinated in spiced yogurt and grilled, with a tahini-yogurt sauce. · middle-eastern · 4 h incl. marinade · gluten-free
+- [[shawarma-spiced-grilled-chicken]] - Chicken pounded even, marinated in spiced yogurt and grilled, with a tahini-yogurt sauce. Reference for tofu shawarma. · middle-eastern · 4 h incl. marinade · gluten-free · not in rotation
 - [[southern-macaroni-and-cheese]] - Millie Peartree's family mac and cheese: no roux and no sauce, pasta set in a milk-and-egg custard under a broiled Cheddar top. · southern · 75 min · vegetarian · side · 8-10 servings
 - [[tex-mex-salad]] - A quinoa, black bean and corn bowl dressed with a lime-and-spice marinade, with avocado folded in at the last moment. · mexican · 35 min · vegan
 - [[thai-coconut-butternut-squash-soup]] - Blended butternut squash soup built on fried red curry paste, finished off the heat with coconut milk and lime. · thai · 45 min · vegetarian
@@ -65,6 +67,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[baby-corn]] - Immature maize cobs eaten whole, cob and all. · thai · specialty · staple
 - [[baking-powder]] - Bicarbonate of soda pre-mixed with a dry acid and a little starch, so it raises on its own. · staple
 - [[baking-soda]] - Pure sodium bicarbonate. · staple
+- [[balsamic-vinegar]] - Dark, sweet and tangy vinegar for finishing. · staple
 - [[basil]] - Sweet anise herb. Off the heat only; never refrigerate
 - [[bay-leaf]] - Whole leaf fried in fat. Tej patta vs bay laurel
 - [[beet]] - Dense, sweet root with a distinct earthy note that people either like or avoid. · russian-ukrainian
@@ -113,7 +116,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[dried-red-chili]] - Whole dried red chilies, usually a long thin Indian variety. · indian, mexican · staple
 - [[edamame]] - Young green soybeans, sold shelled and frozen. · staple
 - [[egg]] - Large by default. Freshness shows when it's the centre of the dish · staple
-- [[eggplant]] - Mostly water and air, so it has to lose the water before it is layered or stewed. · italian, mediterranean, middle-eastern
+- [[eggplant]] - Mostly water and air, so it has to lose the water before it is layered or stewed. · italian, mediterranean, middle-eastern, french
 - [[evaporated-milk]] - Milk with 60% of its water boiled off and canned; the milk solids are what let a cheese sauce carry pounds of cheese. · american
 - [[extra-firm-tofu]] - Block tofu for searing and crumbling
 - [[fenugreek-leaves]] - Fresh methi: small clover-shaped leaves, deeply savoury and frankly bitter, with the maple-ish aroma fenugreek is known for. · indian · specialty
@@ -213,6 +216,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[tamarind]] - The pulp of the tamarind pod, sold as a sticky dark block of seedless pulp, as a smooth jarred concentrate, or as whole pods. · indian · specialty · staple
 - [[thai-chili]] - Bird's eye chili, very hot · thai · specialty
 - [[thai-red-curry-paste]] - A pounded paste of dried red chillies, lemongrass, galangal, garlic, shallot, coriander root and usually shrimp paste. · thai · staple
+- [[thyme]] - Fresh woody herb that holds up to long cooking. · french, mediterranean
 - [[tomato]] - Everyday slicing tomato. Lots of water, needs reducing
 - [[tomato-bouillon]] - Caldo de tomate. Flavour and colour of Mexican rice; usually contains chicken · mexican · specialty
 - [[tomato-paste]] - Concentrated tomato, burns in glazes
@@ -224,6 +228,8 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[vegetable-broth]] - Ready-to-use savoury liquid in a carton, used in place of water so a soup tastes of something from the start. · staple
 - [[whole-wheat-flour]] - Atta: wheat milled with the bran and germ left in, so it is beige, slightly nutty and faintly bitter, and thirstier than white flour. · staple
 - [[yellow-moong-dal]] - Split, skinned mung bean: small, flat and pale yellow. · indian · specialty · staple
+- [[yellow-squash]] - Mild summer squash, interchangeable with zucchini.
+- [[yukon-gold-potato]] - Thin-skinned, creamy potato that holds its shape better than a russet.
 - [[zucchini]] - Mild summer squash, mostly water. Add late
 
 ## Equipment
@@ -236,6 +242,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[electric-mixer]] - A hand mixer, or a stand mixer with a whisk attachment. · owned
 - [[grill-pan]] - A heavy ridged stovetop pan: char stripes and fat drainage, but no smoke.
 - [[instant-pot]] - Electric pressure cooker · owned
+- [[mandoline]] - Even slices, quickly. Always use the handguard.
 - [[mortar-and-pestle]] - Pounding aromatic pastes · not owned
 - [[panini-press]] - A hinged double-sided grill: two heated plates, usually ridged, that toast both faces of a sandwich at once while the weight of the upper plate... · owned
 - [[saucepan]] - A deep, straight-sided pan with a lid, 2-4 quarts. · owned
@@ -289,6 +296,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[ammas-yellow-moong-khichdi]] - Two-page illustrated Instant Pot khichdi: equal parts rice and yellow moong dal, a full staged tadka, and a 1:2 water ratio.
 - [[creamy-udon-noodles-with-tofu-high-protein]] - Dr. Vegan: creamy udon with two tofu textures
 - [[crispy-tofu-shawarma-nyt-cooking]] - NYT Cooking: Nisha Vora's plant-based shawarma rice bowl; the recipe's own tips are missing from the clip.
+- [[easy-layered-ratatouille]] - Elizabeth Rider: layered ratatouille, baked covered and then uncovered
 - [[eggplant-lasagna-nyt-cooking]] - NYT Cooking: gluten-free lasagna with roasted eggplant planks in place of pasta.
 - [[harissa-roasted-cauliflower-our-nourishing-table]] - Our Nourishing Table: harissa-honey roasted cauliflower over tahini yogurt, from an Australian author; tablespoon size not stated.
 - [[instant-pot-authentic-mexican-rice]] - Tastes Better From Scratch: Instant Pot Mexican rice

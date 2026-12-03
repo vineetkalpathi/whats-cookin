@@ -3,7 +3,8 @@ type: store
 title: Trader Joe's
 kind: grocery
 location:
-stocked: []
+stocked:
+  - "[[soy-chorizo]]"
 not_stocked:
   - "[[asafoetida]]"
   - "[[chana-masala-powder]]"
@@ -11,7 +12,7 @@ not_stocked:
   - "[[kasoori-methi]]"
 tags: [seed]
 sources: []
-updated: 2026-11-14
+updated: 2026-11-30
 ---
 # Trader Joe's
 
@@ -23,4 +24,4 @@ updated: 2026-11-14
 - Good for: frozen items, cheese, nuts, snacks, basic produce, and pantry staples.
 
 ## Confirmed observations
-- *(none yet)*
+- 2026-11-30: the user usually buys [[soy-chorizo]] here. The package is 12 oz (340 g), marked as 6 servings.

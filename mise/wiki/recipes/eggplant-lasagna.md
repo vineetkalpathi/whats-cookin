@@ -12,8 +12,8 @@ ingredients:
   - "3 lb [[eggplant]], globe, cut into 1/4 to 1/2 inch planks"
   - "1/3 cup [[olive-oil]], for brushing the planks"
   - "1 1/2 tsp [[dried-oregano]]"
-  - "2 3/4 tsp [[kosher-salt]], 2 tsp on the eggplant and 3/4 tsp in the filling"
-  - "1 1/4 tsp [[black-pepper]], 1 tsp on the eggplant and 1/4 tsp in the filling"
+  - "2 3/4 tsp [[kosher-salt]], {2} tsp on the eggplant and {3/4} tsp in the filling"
+  - "1 1/4 tsp [[black-pepper]], {1} tsp on the eggplant and {1/4} tsp in the filling"
   - "10 oz [[frozen-chopped-spinach]], thawed and squeezed dry"
   - "1 1/2 cup [[ricotta]], part-skim"
   - "2/3 cup [[parmesan]], grated, half in the filling and half on top"
@@ -21,7 +21,7 @@ ingredients:
   - "1 [[egg]], lightly beaten"
   - "1 1/2 tsp [[lemon]], zest, finely grated"
   - "1/4 tsp [[red-pepper-flakes]]"
-  - "24 oz [[pasta-sauce]], marinara, one jar (or 2 1/2 cups homemade)"
+  - "24 oz [[pasta-sauce]], marinara, in jars of 24 oz each (or {2 1/2} cups homemade)"
   - "1 1/2 cup [[low-moisture-mozzarella]], shredded"
 equipment:
   - "[[baking-dish]]"
@@ -31,7 +31,7 @@ techniques:
 tags: [make-ahead, vegetarian]
 sources:
   - "[[eggplant-lasagna-nyt-cooking]]"
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Eggplant Lasagna
 

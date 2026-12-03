@@ -260,6 +260,26 @@ class TestServings(VaultCase):
                                     "yield_unit must be a non-empty string")
 
 
+class TestNoteAmounts(VaultCase):
+    def toast_with(self, line):
+        self.page("recipes/toast", fm(type="recipe", title="Toast", servings=2, cuisine=["[[british]]"],
+                                      ingredients=[line]), "Toast the [[bread]].")
+        return self.run_lint()
+
+    def test_unscaled_amount_warns(self):
+        r = self.toast_with("2 can [[bread]], plus 3 tbsp of the liquid")
+        self.assertTrue(any("won't scale" in w and "3 tbsp" in w for w in r["warnings"]), r["warnings"])
+
+    def test_braces_and_package_sizes_pass(self):
+        r = self.toast_with("2 can [[bread]], 14 oz each, plus {3} tbsp of the liquid, 1/4 inch thick")
+        self.assertFalse([w for w in r["warnings"] if "won't scale" in w], r["warnings"])
+        self.assertFalse([e for e in r["errors"] if "braces" in e], r["errors"])
+
+    def test_malformed_braces_are_errors(self):
+        r = self.toast_with("2 can [[bread]], {3 tbsp} of the liquid")
+        self.assertTrue(any("braces that can't be scaled" in e for e in r["errors"]), r["errors"])
+
+
 class TestCLI(VaultCase):
     def cli(self, *args):
         return subprocess.run([sys.executable, str(SCRIPTS / "lint.py"), "--vault", str(self.root),

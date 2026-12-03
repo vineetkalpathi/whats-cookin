@@ -14,9 +14,11 @@ substitutes:
 tags: []
 sources:
   - "[[shawarma-spiced-grilled-chicken-nyt-cooking]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Chicken Breast
+
+**User note (2026-11-30):** the household is vegetarian, so this isn't something to buy. The page supports [[shawarma-spiced-grilled-chicken]], which is a reference for [[tofu-shawarma]].
 
 Boneless, skinless breast: lean, mild, and quick to dry out, because there is almost no fat or
 connective tissue to buy it time. Everything about cooking it well is about evening out its wedge

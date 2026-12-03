@@ -13,7 +13,7 @@ ingredients:
   - "3/4 cup [[yellow-moong-dal]], washed with the rice and drained"
   - "3/4 cup [[long-grain-white-rice]], washed with the dal and drained"
   - "1 tbsp [[neutral-oil]]"
-  - "1 tbsp [[ghee]], or use 2 tbsp oil in total"
+  - "1 tbsp [[ghee]], or use {2} tbsp oil in total"
   - "1 tsp [[black-mustard-seeds]]"
   - "1 tsp [[cumin-seeds]]"
   - "1 sprig [[curry-leaves]]"
@@ -39,7 +39,7 @@ techniques:
 tags: [family, weeknight, one-pot]
 sources:
   - "[[ammas-yellow-moong-khichdi]]"
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 # Yellow Moong Khichdi
 

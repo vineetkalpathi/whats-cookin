@@ -24,9 +24,10 @@ used_in:
   - "[[pasta-salad]]"
   - "[[harissa-roasted-cauliflower]]"
   - "[[vegetarian-chili]]"
+  - "[[ratatouille]]"
 tags: [seed]
 sources: []
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Chef's Knife
 
@@ -54,3 +55,4 @@ The all-purpose 8–10" blade. A sharp knife is safer than a dull one because it
 - [[shawarma-spiced-grilled-chicken]]
 - [[harissa-roasted-cauliflower]]
 - [[vegetarian-chili]]
+- [[ratatouille]]

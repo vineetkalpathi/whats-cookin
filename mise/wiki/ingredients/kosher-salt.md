@@ -37,12 +37,13 @@ used_in:
   - "[[southern-macaroni-and-cheese]]"
   - "[[harissa-roasted-cauliflower]]"
   - "[[vegetarian-chili]]"
+  - "[[ratatouille]]"
 find_at: []
 substitutes:
   - "table salt: about half the volume (Diamond Crystal) or 3/4 (Morton), it's denser"
 tags: [seed]
 sources: []
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Kosher Salt
 
@@ -83,3 +84,4 @@ Coarse salt that's easy to pinch. **Brands differ in density:** Diamond Crystal 
 - [[southern-macaroni-and-cheese]]
 - [[harissa-roasted-cauliflower]]
 - [[vegetarian-chili]]
+- [[ratatouille]]

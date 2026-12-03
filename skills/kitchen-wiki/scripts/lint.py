@@ -27,7 +27,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from kitchen_vault import (  # noqa: E402
     FOLDER_TYPES, INGREDIENT_CATEGORIES, REQUIRED_FIELDS, WIKILINK_RE, find_vault,
-    links_in, load_vault, parse_ingredient_line, parse_servings, sha256_file,
+    links_in, load_vault, parse_ingredient_line, parse_servings, scale_note, sha256_file,
+    unscaled_amounts,
 )
 
 # (source type, source key, target type, target keys that must link back)
@@ -102,8 +103,17 @@ def lint(vault_root: Path) -> dict:
                     errors.append(f"{rel(p)}: yield_unit must be a non-empty string "
                                   f"(got {yu!r}), e.g. cookies, loaves, cups")
             for line in p.meta.get("ingredients") or []:
-                if parse_ingredient_line(line) is None:
+                use = parse_ingredient_line(line)
+                if use is None:
                     errors.append(f"{rel(p)}: ingredient line has no [[link]]: {line!r}")
+                    continue
+                for bad in scale_note(use.note, 1)[1]:
+                    errors.append(f"{rel(p)}: {use.slug} note has braces that can't be scaled: {bad!r} "
+                                  "(use one number or range, e.g. {3} or {2-3})")
+                for amt in unscaled_amounts(use.note):
+                    warnings.append(f"{rel(p)}: {use.slug} note has an amount that won't scale: "
+                                    f"{amt!r} in {use.note!r} (put the number in {{braces}}, "
+                                    "or add 'each' to a package size)")
         if p.type == "ingredient":
             cat = p.meta.get("category")
             if cat and cat not in INGREDIENT_CATEGORIES:

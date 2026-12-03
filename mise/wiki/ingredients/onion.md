@@ -11,6 +11,7 @@ cuisines:
   - "[[mediterranean]]"
   - "[[middle-eastern]]"
   - "[[italian]]"
+  - "[[french]]"
 used_in:
   - "[[shawarma-spiced-grilled-chicken]]"
   - "[[chana-masala]]"
@@ -31,18 +32,19 @@ used_in:
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
   - "[[vegetarian-chili]]"
+  - "[[ratatouille]]"
 find_at: []
 substitutes:
   - "shallot: 3–4 shallots per onion, sweeter (no page yet)"
 tags: [seed]
 sources: []
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Onion
 
 Yellow onions are the all-purpose default. White onions are crisper and sharper, which suits raw Mexican garnishes. A large onion makes about 2 cups chopped.
 
-**Cuisines:** [[indian]], [[mexican]]
+**Cuisines:** [[indian]], [[mexican]], [[french]]
 
 ## Substitutes
 - shallot: 3–4 shallots per onion, sweeter (no page yet)
@@ -67,4 +69,5 @@ Yellow onions are the all-purpose default. White onions are crisper and sharper,
 - [[pasta-salad]]
 - [[shawarma-spiced-grilled-chicken]]
 - [[vegetarian-chili]]
+- [[ratatouille]]
 

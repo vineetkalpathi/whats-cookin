@@ -15,7 +15,7 @@ ingredients:
   - "2-3 clove [[garlic]], minced"
   - "2 [[bay-leaf]], called tej patta in the source"
   - "1 [[tomato]]"
-  - "2-3 tbsp [[tomato-paste]], one very small can"
+  - "2-3 tbsp [[tomato-paste]], about {1} very small can"
   - "1 [[russet-potato]], large, peeled and cut into 1/2-inch cubes"
   - "2 [[carrot]], peeled and shredded"
   - "2 stem [[celery]], chopped into cubes (optional)"
@@ -23,13 +23,13 @@ ingredients:
   - "2 [[scallion]], chopped; the source says leek or spring onions"
   - "2 [[beet]], large, peeled and shredded"
   - "[[dill]], chopped — half into the pot, the rest as garnish"
-  - "8 cup [[vegetable-broth]], 2 quarts; the source also allows meat broth"
+  - "8 cup [[vegetable-broth]], {2} quarts; the source also allows meat broth"
   - "2 tsp [[vegetable-bouillon-paste]], in place of the broth"
   - "3-4 tbsp [[red-wine-vinegar]]"
   - "1-2 tbsp [[black-pepper]], freshly ground and crushed"
   - "[[kosher-salt]], to taste"
   - "[[red-pepper-flakes]], to taste (optional)"
-  - "1 cup [[sour-cream]], 8 oz, a dollop per bowl"
+  - "1 cup [[sour-cream]], {8} oz, a dollop per bowl"
   - "[[rye-bread]], toasted, to serve"
   - "[[butter]], for the bread"
 equipment:
@@ -41,7 +41,7 @@ techniques:
 tags: [family, make-ahead]
 sources:
   - "[[ammas-borscht]]"
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 # Borscht
 

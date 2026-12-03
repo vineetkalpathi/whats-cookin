@@ -15,13 +15,13 @@ substitutes:
 tags: []
 sources:
   - "[[instant-pot-authentic-mexican-rice]]"
-updated: 2026-11-15
+updated: 2026-11-30
 ---
 # Tomato Bouillon
 
 Concentrated tomato-and-salt seasoning sold as cubes or granules (Knorr Caldo de Tomate is the common brand). It carries both the savoury backbone and the orange-red colour of restaurant Mexican rice - this is the ingredient that makes it taste the way it does.
 > [!warning] Usually contains chicken
-> Despite the name, most supermarket tomato bouillon lists chicken fat or chicken powder. Check the label if the dish needs to be vegetarian. This is why [[instant-pot-mexican-rice]] is tagged gluten-free but not vegetarian.
+> Despite the name, most supermarket tomato bouillon lists chicken fat or chicken powder. This household is vegetarian (user, 2026-11-30), so buy one labelled vegetarian. This is why [[instant-pot-mexican-rice]] is tagged gluten-free but not vegetarian.
 
 **Cuisines:** [[mexican]]
 

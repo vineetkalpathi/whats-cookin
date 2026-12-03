@@ -33,7 +33,7 @@ Questions only Amma (or the recipe's author) can answer. The wiki pages say what
 Dishes the user cooks without a written recipe. Each needs the user to write (or talk through) a first version, which is captured as a `note` source.
 Line format: `- [ ] YYYY-MM-DD · <proposed-slug> · <what the user said about it>`
 
-- [x] 2026-11-14 · chili · chipotle peppers, onion, garlic, red pepper, pinto beans, ... · matched to a web recipe the user cooks rather than a draft (all five ingredients are in it) → [[vegetarian-chili]] (2026-11-30). **Still open:** the user adds soy chorizo, but the brand, amount and when it goes in aren't recorded
+- [x] 2026-11-14 · chili · chipotle peppers, onion, garlic, red pepper, pinto beans, ... · matched to a web recipe the user cooks rather than a draft (all five ingredients are in it) → [[vegetarian-chili]] (2026-11-30). **Still open:** the user adds soy chorizo, usually from Trader Joe's, and plans to use a whole 12 oz package for 8 servings (2026-11-30), but when it goes in isn't recorded
 - [x] 2026-11-14 · bean-filling · used for quesadillas, tacos, enchiladas · answered by Amma's PDF rather than a draft → [[bean-filling]] (2026-11-15)
 - [ ] 2026-11-14 · kimchi-fried-rice · with a marinated soft-boiled egg
 - [x] 2026-11-14 · veggie-pasta · varies the pasta type, sauce, and veggies · answered by Amma's "Pasta Gravy" PDF rather than a draft → [[veggie-pasta]] (2026-11-15)

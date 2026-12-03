@@ -76,7 +76,8 @@ are captured with `capture.py - --stdin --kind note`.
    `raw:` pointing to it. Stamp `raw_sha256` with `lint.py --hash <raw path>` after any
    placeholder filling.
 5. Create or update the **recipe** page. Normalize ingredient lines to the schema format, using
-   purchasable units where natural. Cite page numbers for PDF and book sources, and timestamps
+   purchasable units where natural. In prep notes, put amounts that scale in braces (`{3} tbsp`) and
+   add `each` to package sizes (`14 oz each`). Cite page numbers for PDF and book sources, and timestamps
    for videos.
    - **`servings` is required** (a positive number: how many the recipe makes *as written*).
      Take it from the source (the capture's `yield` / recipeYield, or the book's "Serves").

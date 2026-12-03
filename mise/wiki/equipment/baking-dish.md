@@ -9,12 +9,14 @@ used_in:
   - "[[methi-lagaan]]"
   - "[[tinis-mac-and-cheese]]"
   - "[[southern-macaroni-and-cheese]]"
+  - "[[ratatouille]]"
 substitutes: []
 owned: true
 tags: []
 sources:
   - "[[ammas-methi-lagaan]]"
-updated: 2026-11-19
+  - "[[easy-layered-ratatouille]]"
+updated: 2026-12-01
 ---
 # Baking Dish
 
@@ -29,6 +31,8 @@ poured in greased, levelled off, and scattered with roasted [[sesame-seeds]]
 - Glass and ceramic dislike sudden temperature changes. Don't set a hot dish on a wet surface or
   run cold water into it, and keep them out from under the broiler.
 - Soak baked-on edges rather than scouring; a scratched glaze only sticks worse next time.
+- **For acidic food such as tomatoes, use glass, ceramic or stainless steel.** Cast iron and copper can
+  give it a metallic taste (per [[easy-layered-ratatouille]]).
 
 ## Buying notes
 - A 9x13 and an 8-inch square cover almost everything. The 8-inch square is the better match for
@@ -37,6 +41,8 @@ poured in greased, levelled off, and scattered with roasted [[sesame-seeds]]
   and is still raw underneath.
 - Metal conducts faster and browns harder than glass or ceramic, so the same batter bakes quicker
   in it. Check 5 minutes early if you swap.
+- [[ratatouille]] uses an 8-inch dish, though 9 or 10 inches also works. A round dish suits a spiral
+  and a rectangular one suits rows (per [[easy-layered-ratatouille]]).
 - Straight sides and square corners give even portions; sloped sides overbake the edges.
 
 ## Used in
@@ -44,3 +50,4 @@ poured in greased, levelled off, and scattered with roasted [[sesame-seeds]]
 - [[eggplant-lasagna]]
 - [[tinis-mac-and-cheese]]
 - [[southern-macaroni-and-cheese]]
+- [[ratatouille]]

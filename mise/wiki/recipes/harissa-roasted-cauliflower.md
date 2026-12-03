@@ -9,14 +9,14 @@ active_time: 15
 total_time: 65
 diet: [vegetarian, gluten-free]
 ingredients:
-  - "1 [[cauliflower]], about 2 lb (900 g), cut into small florets"
+  - "1 [[cauliflower]], about 2 lb each (900 g each), cut into small florets"
   - "1 tbsp [[cornstarch]]"
   - "1 1/2 tbsp [[harissa-paste]]"
   - "2 tbsp [[honey]]"
   - "1 tsp [[cumin-seeds]]"
-  - "1 1/2 [[lemon]], juiced, 40 ml for the marinade and 20 ml for the sauce"
+  - "1 1/2 [[lemon]], juiced, {40} ml for the marinade and {20} ml for the sauce"
   - "40 ml [[olive-oil]], extra-virgin"
-  - "1 1/2 tsp [[kosher-salt]], 1 tsp for the marinade and 1/2 tsp for the sauce"
+  - "1 1/2 tsp [[kosher-salt]], {1} tsp for the marinade and {1/2} tsp for the sauce"
   - "1/4 cup [[tahini]], hulled"
   - "1 cup [[plain-yogurt]], natural or Greek"
   - "1 clove [[garlic]], minced"
@@ -32,7 +32,7 @@ techniques:
 tags: []
 sources:
   - "[[harissa-roasted-cauliflower-our-nourishing-table]]"
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Harissa Roasted Cauliflower
 

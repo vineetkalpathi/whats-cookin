@@ -25,7 +25,7 @@ ingredients:
   - "8 oz [[mushroom]], sliced (quantity inferred)"
   - "1 cup [[baby-corn]], cut (quantity inferred)"
   - "14 oz [[extra-firm-tofu]], cubed (quantity inferred)"
-  - "13.5 oz [[coconut-milk]], 1 can (quantity inferred)"
+  - "13.5 oz [[coconut-milk]], in cans of 13.5 oz each (quantity inferred)"
   - "1/2 cup [[coconut-cream]] (quantity inferred)"
   - "1 tbsp [[soy-sauce]], when making a larger quantity (optional)"
   - "2 tbsp [[cilantro]], leaves, to finish (quantity inferred)"
@@ -40,7 +40,7 @@ techniques:
 tags: [family, weeknight, template]
 sources:
   - "[[ammas-thai-curry]]"
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 # Thai Curry
 

@@ -43,6 +43,11 @@ metadata:
    - **Purchase units:** turn odd totals into what you'd actually buy ("3 tbsp cilantro" → "1
      bunch cilantro"). Scaled count items that come out fractional are flagged
      (`fractional amount; buy 2 cans`).
+   - **Notes match quantities:** for scaled recipes, check each note against the quantity beside it.
+     Numbers in `{braces}` on the recipe page are scaled, and other numbers aren't. If a note still
+     shows an amount for one batch, or a package size without `each`, fix the recipe line (see the
+     schema) and rerun. For items that are only partly used, such as chipotles in adobo, give the total
+     needed as well as the number of cans.
    - **Overlap:** point out ingredients shared across recipes (that's the payoff of batching).
      Shared items show each recipe's share, e.g. `16 cloves ([[a]] 8 cloves, minced · [[b]] 2 cloves, ...)`.
      Keep the split when you present the list: it's how the user drops a recipe or portions

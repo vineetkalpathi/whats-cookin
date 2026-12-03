@@ -14,7 +14,7 @@ ingredients:
   - "1/4 cup [[all-purpose-flour]]"
   - "1/4 cup [[rice-flour]]"
   - "1/3 cup [[besan]]"
-  - "2 scoop [[idli-batter]], about 2/3 cup; or 1/3 cup more all-purpose flour plus 1/3 cup more rice flour"
+  - "2 scoop [[idli-batter]], about {2/3} cup; or {1/3} cup more all-purpose flour plus {1/3} cup more rice flour"
   - "1/2 cup [[green-cabbage]], shredded"
   - "1/2 cup [[carrot]], shredded"
   - "1/3 cup [[bell-pepper]], finely cut"
@@ -35,7 +35,7 @@ techniques:
 tags: [family, fried, needs-method]
 sources:
   - "[[ammas-killu-bonda]]"
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 # Killu Bonda
 

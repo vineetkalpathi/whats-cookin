@@ -226,3 +226,35 @@ class PerRecipeBreakdownTests(unittest.TestCase):
         r = gl.build(FIXTURE_VAULT, ["chana-masala"], None, False)
         md = gl.to_markdown(r, "2026-11-14")
         self.assertIn("for [[chana-masala]]", md)
+
+
+class NoteScalingTests(unittest.TestCase):
+    """Amounts in a note must match the scaled quantity beside them."""
+
+    def build(self, root, *args):
+        path = root / "wiki" / "recipes" / "chana-masala.md"
+        text = path.read_text(encoding="utf-8")
+        head, sep, rest = text.partition("ingredients:\n")
+        self.assertTrue(sep)
+        extra = ('  - "1 can [[chickpeas]], {3} tbsp of the liquid, 14 oz each"\n'
+                 '  - "1 [[onion]], {oops} cups"\n')
+        path.write_text(head + sep + extra + rest, encoding="utf-8")
+        return gl.build(root, list(args), None, False)
+
+    def test_notes_scale_with_the_recipe(self):
+        with temp_vault() as root:
+            base = parse_frontmatter(split_frontmatter(
+                (root / "wiki" / "recipes" / "chana-masala.md").read_text(encoding="utf-8"))[0])["servings"]
+            r = self.build(root, f"chana-masala@{base * 2}", "dal-tadka")
+            rows = items(r)
+            self.assertIn("6 tbsp of the liquid, 14 oz each", rows["chickpeas"]["notes"])
+            self.assertIn("6 tbsp of the liquid, 14 oz each", gl.to_markdown(r, "2026-12-01"))
+            # the per-recipe share of a shared item uses the scaled note too
+            share = next(s for s in rows["chickpeas"]["by_recipe"] if s["recipe"] == "chana-masala")
+            self.assertIn("6 tbsp of the liquid, 14 oz each", share["notes"])
+
+    def test_as_written_drops_braces_and_bad_braces_are_reported(self):
+        with temp_vault() as root:
+            r = self.build(root, "chana-masala")
+            self.assertIn("3 tbsp of the liquid, 14 oz each", items(r)["chickpeas"]["notes"])
+            self.assertTrue(any("{oops}" in p for p in r["problems"]), r["problems"])

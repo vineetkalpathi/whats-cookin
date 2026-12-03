@@ -6,13 +6,14 @@ category: canned-jarred
 availability: common
 staple: true
 cuisines: []
-used_in: []
+used_in:
+  - "[[ratatouille]]"
 find_at: []
 substitutes:
   - "fresh tomatoes: about 1.5 lb chopped per 28 oz can, cooked down longer (no page yet)"
 tags: [seed]
 sources: []
-updated: 2026-11-14
+updated: 2026-12-01
 ---
 # Crushed Tomatoes
 
@@ -23,4 +24,4 @@ Canned tomatoes crushed into a thick purée. Standard cans are 14.5 oz and 28 oz
 - fresh tomatoes: about 1.5 lb chopped per 28 oz can, cooked down longer (no page yet)
 
 ## Used in
-- *(none yet)*
+- [[ratatouille]]

@@ -15,7 +15,7 @@ ingredients:
   - "1 tsp [[ground-cumin]]"
   - "2 can [[black-beans]], drained, liquid reserved"
   - "12 [[corn-tortillas]]"
-  - "2 [[lime]], 1 juiced, 1 in wedges"
+  - "2 [[lime]], {1} juiced, {1} in wedges"
   - "1/4 cup [[cilantro]], chopped"
   - "4 oz [[queso-fresco]], crumbled"
   - "[[kosher-salt]], to taste"
@@ -26,7 +26,7 @@ techniques:
   - "[[charring-tortillas]]"
 tags: [seed, weeknight]
 sources: []
-updated: 2026-11-14
+updated: 2026-12-01
 ---
 # Black Bean Tacos
 

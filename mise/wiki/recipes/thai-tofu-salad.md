@@ -10,20 +10,20 @@ total_time: 30
 diet: [vegan, dairy-free]
 ingredients:
   - "1/2 tsp [[thai-chili]], deseeded, finely minced"
-  - "1/4 tsp [[garlic]], finely minced (1/2 small clove)"
+  - "1/4 tsp [[garlic]], finely minced ({1/2} small clove)"
   - "1 tbsp [[cilantro]], stems, finely chopped"
   - "2 1/4 tsp [[sugar]]"
   - "2 tbsp [[soy-sauce]], replaces fish sauce"
-  - "1 1/2 [[lime]], juiced (3 tbsp)"
+  - "1 1/2 [[lime]], juiced ({3} tbsp)"
   - "1 tbsp [[neutral-oil]], for the dressing"
-  - "[[kosher-salt]], a small pinch for the dressing plus 1/4 tsp for the tofu"
-  - "8 oz [[extra-firm-tofu]], pressed, cut into slabs (replaces 7-8 oz sirloin)"
+  - "[[kosher-salt]], a small pinch for the dressing plus {1/4} tsp for the tofu"
+  - "8 oz [[extra-firm-tofu]], pressed, cut into slabs (replaces {7-8} oz sirloin)"
   - "1 tbsp [[neutral-oil]], for searing"
   - "1/4 tsp [[black-pepper]]"
   - "2 cup [[mixed-greens]], heaped"
   - "10 [[cherry-tomatoes]], halved"
   - "1/4 small [[red-onion]], very finely sliced"
-  - "1/2 [[cucumber]], sliced (about 1/3 cup)"
+  - "1/2 [[cucumber]], sliced (about {1/3} cup)"
   - "1/4 cup [[cilantro]], leaves, lightly packed, plus extra to garnish"
   - "1/4 cup [[mint]], leaves, lightly packed, plus extra to garnish"
   - "1/4 cup [[peanuts]], roasted, unsalted, finely chopped"
@@ -36,7 +36,7 @@ techniques:
 tags: [weeknight, salad, adapted]
 sources:
   - "[[thai-beef-salad]]"
-updated: 2026-11-14
+updated: 2026-12-01
 ---
 # Thai Tofu Salad (Thai Beef Salad with tofu)
 

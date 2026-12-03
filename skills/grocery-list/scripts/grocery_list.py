@@ -19,7 +19,9 @@ Usage:
                  relative to the vault).
 
 Quantities with the same dimension (volume, weight, or the same count unit)
-are summed; incompatible units are listed side by side. Ingredients marked
+are summed; incompatible units are listed side by side. Amounts in {braces} in a
+prep note scale with the recipe ("{3} peppers" -> "6 peppers" at ×2); other
+numbers in notes (14 oz each, 1/4 inch) don't. Ingredients marked
 `staple: true` go to a "check the pantry first" section.
 """
 from __future__ import annotations
@@ -36,7 +38,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "kitchen-wiki" / "scripts"))
 from kitchen_vault import (  # noqa: E402
     INGREDIENT_CATEGORIES, dimension, find_vault, fmt_amount, fmt_qty, load_vault,
-    norm_slug, parse_ingredient_line, plural, recipe_yield, to_base,
+    norm_slug, parse_ingredient_line, plural, recipe_yield, scale_note, to_base,
 )
 
 
@@ -150,8 +152,12 @@ def build(vault_root: Path, recipe_args: list[str], store_slug: str | None, incl
                 it["recipes"].append(slug)
             share = it["by_recipe"].setdefault(slug, {"amounts": {}, "units": {}, "untracked": False, "notes": []})
             if use.note:
-                it["notes"].append(use.note)
-                share["notes"].append(use.note)
+                note, bad = scale_note(use.note, scale)
+                for b in bad:
+                    problems.append(f"{slug}: can't scale {b!r} in the {use.slug} note; "
+                                    "braces must hold one number or range, e.g. {3} or {2-3}")
+                it["notes"].append(note)
+                share["notes"].append(note)
             it["ranged"] |= use.ranged
             if use.qty is None:
                 it["untracked"] = share["untracked"] = True  # "to taste", "a pinch of"...

@@ -246,3 +246,58 @@ Captured with `capture.py` (JSON-LD). The raw file is missing the card's note on
 - Filed under [[american]], following the source. That page now has a third group, bean chili, and no longer says nothing is bloomed in fat. Its spice profile gained [[chili-powder]], [[chipotles-in-adobo]] and [[ground-cumin]], and its common ingredients gained [[kidney-beans]] and [[pinto-beans]]. [[mexican]] gained [[chipotles-in-adobo]] as general knowledge.
 - [[blooming-spices]] now includes this recipe's 30 seconds with the vegetables already in the pan.
 - Also updated [[pinto-beans]], [[jalapeno]], [[olive-oil]], [[onion]], [[bell-pepper]], [[garlic]], [[ground-cumin]], [[vegetable-broth]], [[sweet-corn]], [[kosher-salt]], [[black-pepper]], [[lime]], [[avocado]], [[sour-cream]], [[cilantro]], [[sharp-cheddar]], [[dutch-oven]], [[chefs-knife]], [[index]] and [[overview]].
+
+## [2026-11-30] edit | schema: meat recipes are references and stay out of the rotation
+- User statement: the household is vegetarian, so its meal prep recipes will be too. [[shawarma-spiced-grilled-chicken]] is here to inform tofu shawarma, either by using tofu instead of chicken in that recipe or by using its ingredients to change another one.
+- Convention: meat and fish recipes always get `rotation: false`, and their notes say what they inform. The user spoke about vegetarian meal prep and this one recipe; applying it to fish and to future recipes is the wiki's reading. Updated the schema's `rotation` row and `CLAUDE.md`.
+- Set `rotation: false` on [[shawarma-spiced-grilled-chicken]] and replaced its "only meat recipe" note. [[tofu-shawarma]] now lists both approaches. The examples there are the wiki's and untested, and no new recipe was written.
+- [[instant-pot-mexican-rice]] stays in the rotation, since only its bouillon may contain chicken. That page and [[tomato-bouillon]] now say to buy a vegetarian one.
+- Also updated [[chicken-breast]], [[index]] and [[overview]].
+
+## [2026-11-30] edit | store update: Trader Joe's
+- User statement: they typically get soy chorizo at Trader Joe's, in a 12 oz (340 g) package marked as 6 servings.
+- Added [[soy-chorizo]] to `stocked` on [[trader-joes]], with its first confirmed observation, and added the store to `find_at` on [[soy-chorizo]]. This replaces the note that nobody had confirmed it.
+- Updated [[vegetarian-chili]], [[overview]] and the inbox. The package size isn't the amount used, so the amount and when it goes in are still open, and 6 oz per batch is still the wiki's estimate. [[index]] needed no change.
+
+## [2026-11-30] edit | soy chorizo amount for the chili
+- User statement: they'll use the whole 12 oz package of soy chorizo in this week's double batch (8 servings).
+- [[vegetarian-chili]] now lists 6 oz for 4 servings, replacing the wiki's estimate of the same amount, so grocery lists can scale it. It's the plan for this batch, so check it once they've cooked. When it goes in is still open, and the browning step and advice on heat and salt are still the wiki's.
+- Updated [[soy-chorizo]], [[overview]] and the inbox. [[index]] needed no change.
+
+## [2026-12-01] ingest | Easy Layered Ratatouille (Elizabeth Rider)
+Captured with `capture.py` (JSON-LD). The raw file has the card's ingredients and steps, but not its notes or the article. Storage, make-ahead, swaps and jarred-sauce advice came from the live page; [[easy-layered-ratatouille]] lists what did. The user plans to cook it as written (4-6 servings), alongside the chili. It isn't in `meals.md` because it hasn't been cooked yet.
+- Created [[ratatouille]], [[easy-layered-ratatouille]], [[thyme]], [[yellow-squash]], [[yukon-gold-potato]], [[balsamic-vinegar]] and [[mandoline]].
+- **Filed under [[mediterranean]].** The source places the dish in the South of France, and there's no French page. One recipe seemed too few to start one, so it's listed as a gap on [[overview]]. [[thyme]] joined the cuisine's spice profile.
+- **Conflict recorded on [[eggplant]]:** this recipe layers it raw, and the lasagna roasts it first. [[roasting-vegetables]] now covers the overlapping, covered bake as an exception.
+- **Parmesan is optional on the recipe and has a rennet warning.** The card asks for "real" Parmesan, the article says "maybe", and the household is vegetarian. They haven't said whether they avoid rennet, so the warning on [[parmesan]] is general knowledge and no other recipe changed. It's an open question on [[overview]].
+- **Problems in the source:** no step uses the salt listed for the vegetables, and the article mentions oil before baking that neither set of steps includes. The recipe suggests when to salt, labelled as the wiki's advice, and leaves out the extra oil. The sauce takes longer than the stated prep time, so the page says to allow about 2 hours.
+- Page choices: the recipe uses [[crushed-tomatoes]] (14 oz), which the source offers instead of 1 cup of purée. Japanese eggplant stays on [[eggplant]], which already covers the type. The chicken and fish pairings are left out.
+- [[zucchini]], [[russet-potato]] and [[red-wine-vinegar]] now link to the new pages.
+- Also updated [[olive-oil]], [[garlic]], [[bell-pepper]], [[onion]], [[kosher-salt]], [[black-pepper]], [[roma-tomato]], [[basil]], [[baking-dish]], [[skillet]], [[chefs-knife]] and [[index]].
+
+## [2026-12-01] edit | schema: vegetarian includes cheese made with animal rennet
+- User statement: cheese made with animal rennet is fine. This answers the open question from the ratatouille ingest, so it's been removed from [[overview]].
+- Updated `CLAUDE.md` and the schema's `diet` row. The `vegetarian` tag can include these cheeses, so no recipe tags changed.
+- Replaced the warning on [[parmesan]] with the user's preference, and removed the rennet check from [[ratatouille]]. Its Parmesan is still optional because the article says "maybe a sprinkling".
+- Updated the rennet notes on [[tinis-mac-and-cheese]] and [[southern-macaroni-and-cheese]]. [[index]] needed no change.
+- The user was asked only about rennet, so this doesn't cover gelatin or other animal ingredients.
+
+## [2026-12-01] edit | new [[french]] cuisine page; [[ratatouille]] moved from [[mediterranean]]
+- The user asked for a French page if it's a more accurate fit for ratatouille. It is: [[easy-layered-ratatouille]] calls it a classic dish from the South of France, and Mediterranean is a broad umbrella. This replaces the choice made when the recipe was ingested.
+- Created [[french]], with no `parent`. The page says it's based on one recipe, and its general background is labelled.
+- **[[ratatouille]] is listed only under [[french]].** Italian dishes aren't also listed under [[mediterranean]], so this follows the same approach. Cooking it now counts as French in the rotation, not Mediterranean. Both cuisine pages mention the overlap.
+- Removed the ratatouille details and links from [[mediterranean]]. [[thyme]] moved to French, since ratatouille was the only recipe behind its Mediterranean link. [[zucchini]] and [[basil]] stay in that page's lists, because they were already among its common ingredients.
+- Added French to [[olive-oil]], [[eggplant]], [[zucchini]], [[bell-pepper]], [[onion]], [[garlic]], [[roma-tomato]] and [[basil]]. Balsamic vinegar isn't included, because the source says it isn't traditional.
+- Updated [[easy-layered-ratatouille]], [[index]] and [[overview]].
+
+## [2026-12-01] edit | [[ratatouille]] listed under both [[french]] and [[mediterranean]]
+- The user asked whether both made sense. They do, so this replaces the French-only choice in the previous entry. The dish is from the South of France, which belongs to both. [[mediterranean]] says recipes often belong to several cuisines, and [[shakshuka]] is already listed under two.
+- Restored the ratatouille details and links on [[mediterranean]], along with its [[thyme]] entry.
+- Cooking ratatouille now counts for both cuisines in the rotation.
+- Updated [[french]], [[thyme]], [[easy-layered-ratatouille]], [[index]] and [[overview]].
+
+## [2026-12-01] edit | schema: note amounts scale with the recipe
+- The user noticed that notes on the grocery list didn't match its quantities. With the chili doubled, the list said 2 cans of chipotles but still "3 peppers, plus 3 tbsp" from one batch. It also said 2 cans of tomatoes with "14 oz", which looked like the total. `grocery_list.py` scaled the main quantities but copied the notes unchanged.
+- **Convention:** in ingredient notes, put numbers that change with the batch in braces (`{3} tbsp`), and add `each` to package sizes (`14 oz each`). The script scales only the numbers in braces, so cut sizes and times don't change. Lint reports malformed braces as errors, and warns about measured amounts with neither braces nor `each`.
+- Updated the schema, `CLAUDE.md`, the kitchen-wiki and grocery-list skills, the scripts and their tests.
+- Fixed 43 ingredient lines in 21 recipes, including counts lint can't detect. Their as-written amounts and body text didn't change: [[asparagus-soup]], [[bean-filling]], [[black-bean-tacos]], [[borscht]], [[eggplant-lasagna]], [[harissa-roasted-cauliflower]], [[instant-pot-mexican-rice]], [[killu-bonda]], [[pasta-salad]], [[ratatouille]], [[shakshuka]], [[shawarma-spiced-grilled-chicken]], [[southern-macaroni-and-cheese]], [[tex-mex-salad]], [[thai-coconut-butternut-squash-soup]], [[thai-curry]], [[thai-tofu-salad]], [[tinis-mac-and-cheese]], [[tofu-shawarma]], [[vegetarian-chili]], [[yellow-moong-khichdi]].

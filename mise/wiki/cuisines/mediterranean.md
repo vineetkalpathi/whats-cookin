@@ -9,6 +9,7 @@ spice_profile:
   - "[[sweet-paprika]]"
   - "[[ground-cumin]]"
   - "[[red-pepper-flakes]]"
+  - "[[thyme]]"
 common_ingredients:
   - "[[eggplant]]"
   - "[[dried-oregano]]"
@@ -25,21 +26,23 @@ common_ingredients:
   - "[[zucchini]]"
 recipes:
   - "[[shakshuka]]"
+  - "[[ratatouille]]"
 tags: []
 sources:
   - "[[shakshuka-recipe-mediterranean-dish]]"
-updated: 2026-11-15
+  - "[[easy-layered-ratatouille]]"
+updated: 2026-12-01
 ---
 # Mediterranean
 
 A loose umbrella rather than one national cuisine: the cooking of the countries around the Mediterranean, from Spain and Italy through the Balkans and the Levant to North Africa. What they share is olive oil as the primary fat, a lot of vegetables, bread or grains at the centre, and a preference for fresh herbs and acid over long-cooked richness.
 
-Overlaps heavily with [[middle-eastern]] and [[italian]]; recipes often belong to several at once.
+Overlaps heavily with [[middle-eastern]] and [[italian]]; recipes often belong to several at once. It also overlaps with the cooking of the South of France, so [[ratatouille]] is listed both here and under [[french]].
 
 ## Flavor principles
 - **Olive oil as flavour, not just fat.** Dishes are built in it and often finished with more of it raw.
-- **Soffritto-style base:** onion, pepper, and garlic softened in oil before anything else goes in.
-- **Fresh herbs at the end.** Parsley and mint go on off the heat, so they stay bright.
+- **Soffritto-style base:** onion, pepper, and garlic softened in oil before anything else goes in. Both [[shakshuka]] and [[ratatouille]] start this way, then add tomato.
+- **Fresh herbs at the end.** Parsley and mint go on off the heat, so they stay bright. Woody [[thyme]] can also cook in a sauce from the start, as it does in [[ratatouille]] (per [[easy-layered-ratatouille]]).
 - **Acid to finish:** lemon, vinegar, or a pickle, rather than sweetness.
 
 ## Spice profile
@@ -51,12 +54,13 @@ Overlaps heavily with [[middle-eastern]] and [[italian]]; recipes often belong t
 | [[red-pepper-flakes]] | dried flakes | optional heat, usually added at the end |
 | [[sumac]] | ground, raw | sour, brick-red, used as a finishing dust and to macerate raw onion |
 | [[dried-oregano]] | dried leaf | rubbed on before roasting; better dried than fresh |
+| [[thyme]] | fresh sprigs or dried | simmered in tomato sauce; fresh leaves can also finish a dish |
 | za'atar, cinnamon, allspice | — | *no pages yet* |
 
 ## Common ingredients
 - **Fats:** [[olive-oil]]
-- **Produce:** [[tomato]], [[bell-pepper]], [[onion]], [[garlic]], [[eggplant]], [[cucumber]], [[lemon]]
-- **Herbs:** [[parsley]], [[mint]], [[dried-oregano]]
+- **Produce:** [[tomato]], [[bell-pepper]], [[onion]], [[garlic]], [[eggplant]], [[zucchini]], [[cucumber]], [[lemon]]
+- **Herbs:** [[parsley]], [[mint]], [[basil]], [[thyme]], [[dried-oregano]]
 - **Protein:** [[egg]], chickpeas, lamb, white fish, yogurt and feta
 
 ## Pantry starter kit
@@ -64,3 +68,4 @@ Good olive oil, tinned tomatoes, chickpeas, cumin, coriander, sweet paprika, lem
 
 ## Recipes
 - [[shakshuka]]
+- [[ratatouille]]

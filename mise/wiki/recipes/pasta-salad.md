@@ -9,7 +9,7 @@ active_time: 15
 total_time: 30
 diet: [vegetarian]
 ingredients:
-  - "[[pasta]], cooked and cooled (quantity inferred; about 8 oz dry)"
+  - "[[pasta]], cooked and cooled (quantity inferred; about {8} oz dry)"
   - "[[zucchini]], diced"
   - "[[sweet-corn]]"
   - "[[bell-pepper]], diced"
@@ -30,7 +30,7 @@ techniques: []
 tags: [family, template, no-quantities]
 sources:
   - "[[ammas-pasta-salad]]"
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 # Pasta Salad
 

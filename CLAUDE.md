@@ -22,6 +22,8 @@ Skills follow the Agent Skills spec ([docs/agent-skills-specification.md](docs/a
 - Before editing anything under `mise/wiki/`, read `skills/kitchen-wiki/references/schema.md`, and follow the `kitchen-wiki` skill's ground rules (reciprocal edges, unique slugs, citations, index and log updates).
 - Never modify `mise/raw/`.
 - After wiki edits, run `python3 skills/kitchen-wiki/scripts/lint.py` and fix any errors.
+- The household is vegetarian, and cheese made with animal rennet is fine. Suggest only vegetarian meals. Meat and fish recipes are references for making vegetarian versions (e.g. the chicken shawarma informs tofu shawarma), so give them `rotation: false` and say what they inform in their notes.
+- In recipe ingredient notes, put amounts that change with the batch in braces (`{3} tbsp`) and add `each` to package sizes (`14 oz each`), so scaled grocery lists are right. After changing a script, run `python3 -m unittest discover -s tests`.
 - Scripts are Python 3.10+ standard library only. Keep it that way (no PyYAML), so the frontmatter subset in the schema stays the contract.
 - Pages tagged `seed` were written from general knowledge when the repo was set up. Prefer sourced content, and revise or retag seed pages as real sources come in.
 - This file and the schema evolve together. When a convention changes, update both, and log it as `## [date] edit | schema: ...`.

@@ -17,11 +17,11 @@ substitutes:
 tags: []
 sources:
   - "[[ammas-borscht]]"
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 # Red Wine Vinegar
 
-Red wine soured into vinegar. Sharp and fruity with a faint tannic edge, less brutal than white vinegar and nothing like the sweetness of balsamic. Its job is to cut sweetness. Beets go very sweet when they are cooked, and the spoonful stirred into [[borscht]] at the very end, off the heat, is what makes the pot taste like borscht rather than sweet vegetable soup. Added early it boils off and the soup tastes dull again.
+Red wine soured into vinegar. Sharp and fruity with a faint tannic edge, less brutal than white vinegar and nothing like the sweetness of [[balsamic-vinegar]]. Its job is to cut sweetness. Beets go very sweet when they are cooked, and the spoonful stirred into [[borscht]] at the very end, off the heat, is what makes the pot taste like borscht rather than sweet vegetable soup. Added early it boils off and the soup tastes dull again.
 
 **Cuisines:** [[russian-ukrainian]]
 

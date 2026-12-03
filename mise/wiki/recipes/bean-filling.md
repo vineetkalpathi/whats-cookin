@@ -17,7 +17,7 @@ ingredients:
   - "1 [[zucchini]], chopped to bean size"
   - "1 [[carrot]], chopped to bean size"
   - "1 carton [[mushroom]], small, chopped"
-  - "1/4 cup [[pickled-jalapenos]], plus 2-3 tbsp of the jar vinegar"
+  - "1/4 cup [[pickled-jalapenos]], plus {2-3} tbsp of the jar vinegar"
   - "1 can [[black-beans]], drained and rinsed"
   - "1 tsp [[ground-cumin]], roasted"
   - "[[red-pepper-flakes]], to taste"
@@ -32,7 +32,7 @@ techniques:
 tags: [family, make-ahead, meal-prep]
 sources:
   - "[[ammas-bean-filling]]"
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Bean Filling
 

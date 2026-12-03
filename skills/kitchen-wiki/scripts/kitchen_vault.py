@@ -429,6 +429,45 @@ def fmt_amount(total: Fraction, dim: str, units_seen: set[str]) -> str:
     return str(total)
 
 
+NOTE_AMOUNT_RE = re.compile(r"\{([^{}]*)\}")
+# a measured amount in a note, e.g. "3 tbsp"; "14 oz each" is a package size, so it's allowed
+_UNSCALED_RE = re.compile(
+    r"(?<![\w/.])[\d½¼¾⅓⅔⅛](?:[\d\s./½¼¾⅓⅔⅛–—-]*[\d½¼¾⅓⅔⅛])?\s*(?:tsp|tbsp|teaspoons?|tablespoons?|cups?|ml|l|fl oz|pints?|quarts?|"
+    r"g|kg|oz|lbs?)\b(?!\s+each\b)", re.I)
+
+
+def scale_note(note: str, scale: Fraction) -> tuple[str, list[str]]:
+    """Scale the {amounts} in a prep note and drop the braces.
+
+    '{3} peppers, plus {1 1/2} tbsp' at 2 -> '6 peppers, plus 3 tbsp'. Braces hold only a
+    number or a range; everything outside them (14 oz each, 1/4 inch) is left alone.
+    Second value: malformed braces, which are left in the text unscaled.
+    """
+    bad: list[str] = []
+
+    def repl(m: re.Match) -> str:
+        nums = []
+        for part in re.split(r"\s*[-–—]\s*", m.group(1).strip()):
+            qty, unit, _ = parse_amount(part)
+            if qty is None or unit:
+                bad.append(m.group(0))
+                return m.group(0)
+            nums.append(fmt_qty(qty * scale))
+        if len(nums) > 2:
+            bad.append(m.group(0))
+            return m.group(0)
+        return "-".join(nums)
+
+    if re.search(r"[{}]", NOTE_AMOUNT_RE.sub("", note)):
+        return note, [note]  # unbalanced or nested
+    return NOTE_AMOUNT_RE.sub(repl, note), bad
+
+
+def unscaled_amounts(note: str) -> list[str]:
+    """Measured amounts in a note that wouldn't scale: not in {braces}, not '... each'."""
+    return [m.group(0) for m in _UNSCALED_RE.finditer(NOTE_AMOUNT_RE.sub("#", note))]
+
+
 def to_base(qty: Fraction, unit: str) -> Fraction:
     if unit in VOLUME_UNITS:
         return qty * Fraction(VOLUME_UNITS[unit]).limit_denominator(10000)

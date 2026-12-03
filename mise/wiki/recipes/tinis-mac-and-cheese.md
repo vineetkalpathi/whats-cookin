@@ -20,7 +20,7 @@ ingredients:
   - "1/4 tsp [[black-pepper]]"
   - "3 tbsp [[butter]]"
   - "3 tbsp [[all-purpose-flour]]"
-  - "1 can [[evaporated-milk]], 12 oz"
+  - "1 can [[evaporated-milk]], 12 oz each"
   - "2 cup [[heavy-cream]]"
   - "1/2 tbsp [[dijon-mustard]]"
   - "1 bunch [[chives]], chopped, to finish (optional)"
@@ -36,7 +36,7 @@ techniques:
 tags: [make-ahead, potluck, viral]
 sources:
   - "[[tinis-mac-and-cheese-im-hungry-for-that]]"
-updated: 2026-11-19
+updated: 2026-12-01
 ---
 # Tini's Mac and Cheese
 
@@ -114,7 +114,7 @@ broiled for a crust. A party dish, not a weeknight one.
 - **Pasta shape is open** — elbows, shells and rotini all work, cooked 1–2 minutes short. The
   three-cheese blend is the part the source treats as fixed.
 - **Vegetarian depending on the cheese.** Nothing here contains meat, but supermarket cheddar
-  and Colby Jack are often set with animal rennet; check the labels if that matters.
+  and Colby Jack are often set with animal rennet. That's fine for this household (user, 2026-12-01).
 - This is the author's version of Tini's TikTok recipe, not a transcription of it: he says he
   kept the three-cheese combination and changed the seasoning and the mustard. The original
   amounts aren't published on the page, so the difference can't be pinned down.

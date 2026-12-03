@@ -9,6 +9,7 @@ cuisines:
   - "[[mediterranean]]"
   - "[[middle-eastern]]"
   - "[[mexican]]"
+  - "[[french]]"
 used_in:
   - "[[shakshuka]]"
   - "[[bean-filling]]"
@@ -21,6 +22,7 @@ used_in:
   - "[[quinoa-salad]]"
   - "[[pasta-salad]]"
   - "[[vegetarian-chili]]"
+  - "[[ratatouille]]"
 find_at: []
 substitutes:
   - "poblano: 1:1, mild heat and more flavour than green bell (no page yet)"
@@ -29,7 +31,7 @@ sources:
   - "[[shakshuka-recipe-mediterranean-dish]]"
   - "[[ammas-bean-filling]]"
   - "[[ammas-pasta-gravy]]"
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 # Bell Pepper
 
@@ -37,7 +39,7 @@ One page for all colours, because they sit in the same place in the shop and swa
 
 Where a recipe cares, it says so - [[shakshuka]] wants green for that grassy edge, while the family recipes ([[bean-filling]], [[veggie-pasta]]) just say "colored peppers" and mean whichever looks good.
 
-**Cuisines:** [[mediterranean]], [[middle-eastern]], [[mexican]]
+**Cuisines:** [[mediterranean]], [[middle-eastern]], [[mexican]], [[french]]
 
 ## Choosing & storing
 Firm, glossy, heavy, with a green stem. They keep 1-2 weeks in the crisper. Red and friends cost more because they stay on the plant longer.
@@ -60,4 +62,5 @@ Cut around the core rather than through it. Chop to match the dish - bean size f
 - [[quinoa-salad]]
 - [[pasta-salad]]
 - [[vegetarian-chili]]
+- [[ratatouille]]
 

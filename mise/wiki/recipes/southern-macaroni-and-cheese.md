@@ -12,8 +12,8 @@ ingredients:
   - "1 lb [[pasta]], elbow macaroni"
   - "2 cup [[milk]], whole"
   - "2 [[egg]], large"
-  - "1 lb [[sharp-cheddar]], extra-sharp, shredded (4 cups)"
-  - "1/2 lb [[colby-jack]], shredded (2 cups)"
+  - "1 lb [[sharp-cheddar]], extra-sharp, shredded ({4} cups)"
+  - "1/2 lb [[colby-jack]], shredded ({2} cups)"
   - "1/2 cup [[butter]], unsalted, melted"
   - "1 1/2 tsp [[kosher-salt]], plus plenty for the pasta water"
   - "1/2 tsp [[black-pepper]]"
@@ -27,7 +27,7 @@ techniques:
 tags: [potluck, holiday]
 sources:
   - "[[southern-macaroni-and-cheese-nyt-cooking]]"
-updated: 2026-11-19
+updated: 2026-12-01
 ---
 # Southern Macaroni and Cheese
 
@@ -95,7 +95,7 @@ cheese it takes.
   are right, because only one of them is making a sauce - the conflict callout on the
   `melting-cheese-into-sauce` page has the reasoning.
 - **Vegetarian depending on the cheese**, as with any mac and cheese: supermarket Cheddar and
-  Colby Jack are often set with animal rennet.
+  Colby Jack are often set with animal rennet. That's fine for this household (user, 2026-12-01).
 - The source gives no Tips or Notes block — the usual cost of a clipped NYT page — but nothing in
   the method points at one, so nothing is known to be missing.
 

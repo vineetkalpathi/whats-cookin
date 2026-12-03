@@ -15,8 +15,8 @@ ingredients:
   - "1 tsp [[ginger]], freshly grated"
   - "2 tbsp [[thai-red-curry-paste]]"
   - "2 cup [[vegetable-broth]], or chicken broth"
-  - "1 [[butternut-squash]], medium, peeled, seeded, cut into 1-inch cubes (about 4 cups)"
-  - "15 oz [[coconut-milk]], 1 can, divided"
+  - "1 [[butternut-squash]], medium, peeled, seeded, cut into 1-inch cubes (about {4} cups)"
+  - "15 oz [[coconut-milk]], in cans of 15 oz each, divided"
   - "1 [[lime]], juiced"
   - "1/2 tsp [[kosher-salt]], plus more to taste"
   - "1/4 tsp [[black-pepper]], freshly ground"
@@ -34,7 +34,7 @@ techniques:
 tags: [family, make-ahead]
 sources:
   - "[[ammas-thai-coconut-butternut-squash-soup]]"
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 # Thai Coconut Curry Butternut Squash Soup
 
