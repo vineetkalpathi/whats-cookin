@@ -39,7 +39,7 @@ techniques:
 tags: [one-pot, weeknight, make-ahead, meal-prep]
 sources:
   - "[[vegetarian-chili-love-and-lemons]]"
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 # Vegetarian Chili
 
@@ -134,6 +134,9 @@ Unless marked otherwise, advice here is from [[vegetarian-chili-love-and-lemons]
 - **Chipotles:** grocery lists add a full can per batch, but one can may cover more. Check how many
   peppers and how much sauce yours has. With a bigger batch, add the chipotles gradually (the
   wiki's advice).
+- 2026-12-01: made 8 servings (a double batch) with soy chorizo, and it turned out good (user,
+  2026-12-02). The plan was the whole 12 oz package; the user didn't say when it went in or how
+  many chipotles they used.
 
 ## Related
 - Cuisine: [[american]], as the source files it. It also overlaps with the Tex-Mex food on the

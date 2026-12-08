@@ -15,10 +15,11 @@ used_in:
   - "[[onion-tomato-chutney]]"
   - "[[asparagus-soup]]"
   - "[[vegetarian-chili]]"
+  - "[[whole-masoor-dal]]"
 tags: [seed]
 sources:
   - "[[vegetarian-chili-love-and-lemons]]"
-updated: 2026-11-30
+updated: 2026-12-06
 ---
 # Blooming Spices
 
@@ -42,4 +43,4 @@ Strong aroma, a slight darkening, and seeds popping. Smoke or black specks mean 
 - [[onion-tomato-chutney]]
 - [[asparagus-soup]]
 - [[vegetarian-chili]]
-
+- [[whole-masoor-dal]]

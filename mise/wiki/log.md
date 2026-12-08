@@ -301,3 +301,22 @@ Captured with `capture.py` (JSON-LD). The raw file has the card's ingredients an
 - **Convention:** in ingredient notes, put numbers that change with the batch in braces (`{3} tbsp`), and add `each` to package sizes (`14 oz each`). The script scales only the numbers in braces, so cut sizes and times don't change. Lint reports malformed braces as errors, and warns about measured amounts with neither braces nor `each`.
 - Updated the schema, `CLAUDE.md`, the kitchen-wiki and grocery-list skills, the scripts and their tests.
 - Fixed 43 ingredient lines in 21 recipes, including counts lint can't detect. Their as-written amounts and body text didn't change: [[asparagus-soup]], [[bean-filling]], [[black-bean-tacos]], [[borscht]], [[eggplant-lasagna]], [[harissa-roasted-cauliflower]], [[instant-pot-mexican-rice]], [[killu-bonda]], [[pasta-salad]], [[ratatouille]], [[shakshuka]], [[shawarma-spiced-grilled-chicken]], [[southern-macaroni-and-cheese]], [[tex-mex-salad]], [[thai-coconut-butternut-squash-soup]], [[thai-curry]], [[thai-tofu-salad]], [[tinis-mac-and-cheese]], [[tofu-shawarma]], [[vegetarian-chili]], [[yellow-moong-khichdi]].
+
+## [2026-12-02] edit | cooked: vegetarian chili and ratatouille
+- The user made [[vegetarian-chili]] (doubled to 8 servings, with soy chorizo) and [[ratatouille]] (as written). Both turned out good. Logged both in `meals.md` as 2026-12-01, approximate (week of Nov 30), and added dated entries under `### Scaling` on each page. No rating given, so `rating` stays unset.
+
+## [2026-12-06] query | what to make with leftover zucchini, yellow squash, eggplant, potato, onion
+- The user has leftovers from [[ratatouille]]: about 1-1.5 each of zucchini and yellow squash, half a Japanese eggplant, half a russet, 1.5 onions and garlic. Suggested [[veggie-pasta]], [[bean-filling]] and [[thai-curry]] from the wiki (all use zucchini), plus a few ideas from general knowledge that have no wiki page yet. Not filed as an analysis.
+- User feedback: the large zucchini and squash bought for the ratatouille made too many slices for their 12-inch Le Creuset braiser. Added a dated `### Scaling` note to [[ratatouille]] and created [[braiser]] (`owned: true`).
+
+## [2026-12-06] query | thai curry: is the curry paste enough, and can silken tofu replace coconut?
+- The user has a 4 oz tub of red curry paste, less about 1 tbsp (~7 tbsp left), and [[extra-firm-tofu]]. [[thai-curry]] uses about 2 tbsp (inferred), so there's enough for about three batches. See [[thai-red-curry-paste]] on how much heat varies between brands.
+- Suggested [[silken-tofu]] in place of the [[coconut-cream]], but keeping a can of [[coconut-milk]] for the flavor. Added it as an untested substitute on [[coconut-cream]].
+
+## [2026-12-06] query | enough onion and garlic for a dal alongside the thai curry?
+- The wiki has no standalone dal recipe. The closest are [[yellow-moong-khichdi]] (dal plus rice, with a full tadka) and [[tomato-soup]] (moong dal as a thickener). Answered from the khichdi's tadka plus general knowledge: [[thai-curry]] (1 onion, 4 cloves) and a dal (1/2 onion, 5-6 cloves) fit within 1.5 large onions and 1.5-2 heads of garlic. Suggested putting the leftover [[yellow-squash]] in the dal, lauki-dal style. That suggestion is from general knowledge.
+
+## [2026-12-06] ingest | Whole Masoor Dal (Ministry of Curry)
+- Captured https://ministryofcurry.com/whole-masoor-dal/ to `raw/2026-12-06-whole-masoor-dal.md`. The user asked for it to be saved specifically as masoor dal, since there are many kinds of dal. The recipe is `whole-masoor-dal`, because whole and split masoor are bought separately and cook differently. The source page is qualified with the site name so it doesn't collide with the recipe slug.
+- Created: [[whole-masoor-dal]], [[whole-masoor]], [[jaggery]], [[whole-masoor-dal-ministry-of-curry]].
+- Updated: [[indian]] (recipe, common ingredients, body), [[indian-grocery]] (stocked: whole masoor, jaggery), [[pressure-cooking]] (whole masoor timing, source), [[blooming-spices]], [[instant-pot]], [[dutch-oven]], and the `used_in` lists of [[ghee]], [[cumin-seeds]], [[onion]], [[roma-tomato]], [[ginger]], [[garlic]], [[ground-coriander]], [[kashmiri-chili-powder]], [[ground-turmeric]], [[kosher-salt]] and [[cilantro]].

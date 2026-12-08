@@ -12,11 +12,12 @@ used_in:
 find_at: []
 substitutes:
   - "[[coconut-milk]]: 1:1 but thinner, so reduce the sauce longer or scoop the solid layer off a chilled tin"
+  - "[[silken-tofu]]: 1:1 by volume, blended smooth, for body and creaminess only. Keep some coconut milk for the coconut flavor. Add at the end and don't boil it (the wiki's suggestion, untested)"
 
 tags: []
 sources:
   - "[[ammas-thai-curry]]"
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 # Coconut Cream
 
@@ -32,5 +33,6 @@ Add it off a hard boil and do not let it rip after that, as sustained boiling sp
 
 ## Substitutes
 - [[coconut-milk]]: 1:1 but thinner, so reduce the sauce longer or scoop the solid layer off a chilled tin
+- [[silken-tofu]]: 1:1 by volume, blended smooth. It gives the body and creaminess but none of the coconut flavor or fat, so keep at least some [[coconut-milk]] in the dish. Add it at the end and don't let it boil. This is the wiki's suggestion from general knowledge and hasn't been tested here yet.
 ## Used in
 - [[thai-curry]]

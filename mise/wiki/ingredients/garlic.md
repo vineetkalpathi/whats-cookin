@@ -35,12 +35,13 @@ used_in:
   - "[[harissa-roasted-cauliflower]]"
   - "[[vegetarian-chili]]"
   - "[[ratatouille]]"
+  - "[[whole-masoor-dal]]"
 find_at: []
 substitutes:
   - "[[garlic-powder]]: 1/8 tsp per clove, for long-cooked dishes only"
 tags: [seed]
 sources: []
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 # Garlic
 
@@ -74,4 +75,4 @@ The more finely garlic is cut, the sharper it gets: slices stay sweet, a micropl
 - [[harissa-roasted-cauliflower]]
 - [[vegetarian-chili]]
 - [[ratatouille]]
-
+- [[whole-masoor-dal]]

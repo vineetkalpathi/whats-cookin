@@ -13,10 +13,11 @@ used_in:
   - "[[instant-pot-mexican-rice]]"
   - "[[yellow-moong-khichdi]]"
   - "[[asparagus-soup]]"
+  - "[[whole-masoor-dal]]"
 tags: []
 sources:
   - "[[instant-pot-chana-masala-punjabi-chole]]"
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 # Instant Pot
 
@@ -35,4 +36,4 @@ Electric multicooker: sauté, pressure cook, slow cook. The user cooks several r
 - [[instant-pot-mexican-rice]]
 - [[yellow-moong-khichdi]]
 - [[asparagus-soup]]
-
+- [[whole-masoor-dal]]

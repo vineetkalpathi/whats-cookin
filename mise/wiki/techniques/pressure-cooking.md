@@ -10,11 +10,13 @@ used_in:
   - "[[instant-pot-chana-masala]]"
   - "[[instant-pot-mexican-rice]]"
   - "[[yellow-moong-khichdi]]"
+  - "[[whole-masoor-dal]]"
 tags: []
 sources:
   - "[[traditional-chana-masala-recipe-chole]]"
   - "[[instant-pot-chana-masala-punjabi-chole]]"
-updated: 2026-11-15
+  - "[[whole-masoor-dal-ministry-of-curry]]"
+updated: 2026-12-06
 ---
 # Pressure Cooking
 
@@ -30,6 +32,7 @@ Cooking in a sealed pot where steam pressure raises water's boiling point to abo
 |---|---|---|
 | Soaked dried chickpeas | 35 min | [[traditional-chana-masala-recipe-chole]], [[instant-pot-chana-masala-punjabi-chole]] |
 | Canned chickpeas in a curry (½ cup water) | 5 min | [[instant-pot-chana-masala-punjabi-chole]] |
+| Whole masoor, unsoaked (1 cup to 3 cups water), 10 min natural release | 10 min | [[whole-masoor-dal-ministry-of-curry]] |
 
 ## Doneness cues
 Chickpeas should crush easily between two fingers. If not, seal and cook 5-10 minutes more.
@@ -42,4 +45,4 @@ Chickpeas should crush easily between two fingers. If not, seal and cook 5-10 mi
 ## Used in
 - [[instant-pot-mexican-rice]]
 - [[yellow-moong-khichdi]]
-
+- [[whole-masoor-dal]]

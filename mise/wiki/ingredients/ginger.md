@@ -14,12 +14,13 @@ used_in:
   - "[[killu-bonda]]"
   - "[[thai-curry]]"
   - "[[thai-coconut-butternut-squash-soup]]"
+  - "[[whole-masoor-dal]]"
 find_at: []
 substitutes:
   - "[[ground-ginger]]: 1/4 tsp per 1 tbsp fresh, much less bright"
 tags: [seed]
 sources: []
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 # Ginger
 
@@ -37,4 +38,4 @@ Fresh rhizome. Scrape the skin off with a spoon and grate it on a microplane. It
 - [[killu-bonda]]
 - [[thai-curry]]
 - [[thai-coconut-butternut-squash-soup]]
-
+- [[whole-masoor-dal]]

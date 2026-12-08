@@ -28,10 +28,12 @@ stocked:
   - "[[rava]]"
   - "[[besan]]"
   - "[[coriander-cumin-powder]]"
+  - "[[whole-masoor]]"
+  - "[[jaggery]]"
 not_stocked: []
 tags: [seed]
 sources: []
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 # Indian Grocery (local)
 

@@ -11,6 +11,7 @@ used_in:
   - "[[chana-masala]]"
   - "[[instant-pot-chana-masala]]"
   - "[[paneer-kathi-rolls]]"
+  - "[[whole-masoor-dal]]"
 find_at:
   - "[[indian-grocery]]"
 substitutes:
@@ -18,7 +19,7 @@ substitutes:
   - "[[smoked-paprika]]: 1:1, adds smoke"
 tags: []
 sources: []
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 # Kashmiri Chili Powder
 
@@ -34,4 +35,4 @@ Ground mild red chili prized for deep red color with gentle heat. Not the same a
 - [[chana-masala]]
 - [[instant-pot-chana-masala]]
 - [[paneer-kathi-rolls]]
-
+- [[whole-masoor-dal]]

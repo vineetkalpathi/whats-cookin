@@ -33,12 +33,13 @@ used_in:
   - "[[pasta-salad]]"
   - "[[vegetarian-chili]]"
   - "[[ratatouille]]"
+  - "[[whole-masoor-dal]]"
 find_at: []
 substitutes:
   - "shallot: 3–4 shallots per onion, sweeter (no page yet)"
 tags: [seed]
 sources: []
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 # Onion
 
@@ -70,4 +71,4 @@ Yellow onions are the all-purpose default. White onions are crisper and sharper,
 - [[shawarma-spiced-grilled-chicken]]
 - [[vegetarian-chili]]
 - [[ratatouille]]
-
+- [[whole-masoor-dal]]

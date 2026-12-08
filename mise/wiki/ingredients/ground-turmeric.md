@@ -13,11 +13,12 @@ used_in:
   - "[[instant-pot-chana-masala]]"
   - "[[yellow-moong-khichdi]]"
   - "[[paneer-kathi-rolls]]"
+  - "[[whole-masoor-dal]]"
 find_at: []
 substitutes: []
 tags: []
 sources: []
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 # Ground Turmeric
 
@@ -31,4 +32,4 @@ Earthy, slightly bitter, intensely yellow. Used in small amounts (¼ tsp per pot
 - [[yellow-moong-khichdi]]
 - [[paneer-kathi-rolls]]
 - [[shawarma-spiced-grilled-chicken]]
-
+- [[whole-masoor-dal]]

@@ -15,12 +15,13 @@ used_in:
   - "[[shakshuka]]"
   - "[[yellow-moong-khichdi]]"
   - "[[paneer-kathi-rolls]]"
+  - "[[whole-masoor-dal]]"
 find_at: []
 substitutes: []
 tags: []
 sources:
   - "[[shakshuka-recipe-mediterranean-dish]]"
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 # Ground Coriander
 
@@ -34,4 +35,4 @@ Ground coriander seed: citrusy, nutty, mild. Used generously (a tablespoon per p
 - [[yellow-moong-khichdi]]
 - [[paneer-kathi-rolls]]
 - [[shawarma-spiced-grilled-chicken]]
-
+- [[whole-masoor-dal]]

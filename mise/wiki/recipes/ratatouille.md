@@ -28,6 +28,7 @@ ingredients:
   - "[[parmesan]], freshly grated, to serve (optional)"
 equipment:
   - "[[baking-dish]]"
+  - "[[braiser]]"
   - "[[skillet]]"
   - "[[chefs-knife]]"
   - "[[mandoline]]"
@@ -36,7 +37,7 @@ techniques:
 tags: [make-ahead]
 sources:
   - "[[easy-layered-ratatouille]]"
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 # Layered Ratatouille
 
@@ -126,6 +127,10 @@ Unless marked otherwise, advice here is from [[easy-layered-ratatouille]].
 ### Scaling
 - The source gives no scaling advice. An 8-inch dish may not hold every slice as written, so use a
   second dish for a double batch instead of adding more layers (the wiki's advice).
+- 2026-12-01: made as written, and it turned out good (user, 2026-12-02).
+- 2026-12-01: baked in the household's 12-inch [[braiser]]. Two large zucchini and two large
+  yellow squash made far more slices than fit, with about one of each left over. For a 12-inch
+  braiser, buy one large zucchini and one large squash, or two small of each (user, 2026-12-06).
 
 ## Related
 - Cuisines: [[french]] and [[mediterranean]]. The source says it's a classic dish from the South of

@@ -24,12 +24,13 @@ used_in:
   - "[[tex-mex-salad]]"
   - "[[harissa-roasted-cauliflower]]"
   - "[[vegetarian-chili]]"
+  - "[[whole-masoor-dal]]"
 find_at: []
 substitutes:
   - "[[parsley]]: 1:1 for color and freshness, but none of the citrusy flavor"
 tags: [seed]
 sources: []
-updated: 2026-11-30
+updated: 2026-12-06
 ---
 # Cilantro
 
@@ -55,4 +56,4 @@ Bright, citrusy herb. The tender stems are flavorful, so chop them in. Some peop
 - [[tex-mex-salad]]
 - [[harissa-roasted-cauliflower]]
 - [[vegetarian-chili]]
-
+- [[whole-masoor-dal]]

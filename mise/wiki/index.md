@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-11-30
+updated: 2026-12-06
 ---
 # Kitchen Wiki Index
 
@@ -53,6 +53,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[tomato-soup]] - Tomato soup thickened with dry-roasted yellow moong dal instead of cream — made in batch and bottled. · indian · 45 min · vegetarian
 - [[vegetarian-chili]] - Smoky two-bean chili with chipotles in adobo; the household adds soy chorizo. Keeps and freezes well. · american · 45 min · vegetarian
 - [[veggie-pasta]] - Amma's pasta gravy: sauteed veg plus jarred sauce. Template recipe · italian · 30 min · vegetarian
+- [[whole-masoor-dal]] - Whole brown masoor lentils pressure-cooked on a cumin, onion, tomato and ginger-garlic base, with jaggery to finish. · indian · 45 min · vegetarian, gluten-free
 - [[yellow-moong-khichdi]] - One-pot rice and yellow moong dal with a full tadka, cooked on the Instant Pot's Rice program. · indian · 45 min · vegetarian
 
 ## Ingredients
@@ -147,6 +148,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[honey]] - Liquid sweetener that helps glazes turn sticky; its sugars brown fast. · staple
 - [[honey-mustard]] - Bottled mustard sweetened with honey: thick, mild and sweet-sharp, far gentler than plain mustard. · staple
 - [[idli-batter]] - Fermented batter of ground rice and urad-dal, sold in tubs and normally steamed into idlis. · indian · specialty
+- [[jaggery]] - Unrefined cane sugar in blocks or powder; caramel-molasses sweetness for rounding off dals · indian · specialty
 - [[jalapeno]] - The fresh green chili: firm, thick-walled and bright, with a grassy, vegetal heat that is moderate and genuinely unpredictable — some are nearly... · mexican
 - [[kashmiri-chili-powder]] - Red color, mild heat · indian · specialty
 - [[kasoori-methi]] - Dried fenugreek leaves, finishing · indian · specialty
@@ -226,6 +228,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[vanilla-extract]] - Vanilla beans extracted into alcohol. · staple
 - [[vegetable-bouillon-paste]] - A salty savoury concentrate sold in a jar: a soft paste you spoon out and dissolve, usually a teaspoon to a cup of water. · staple
 - [[vegetable-broth]] - Ready-to-use savoury liquid in a carton, used in place of water so a soup tastes of something from the start. · staple
+- [[whole-masoor]] - Whole, skin-on masoor lentil (sabut masoor); not the same as split red lentils · indian · specialty
 - [[whole-wheat-flour]] - Atta: wheat milled with the bran and germ left in, so it is beige, slightly nutty and faintly bitter, and thirstier than white flour. · staple
 - [[yellow-moong-dal]] - Split, skinned mung bean: small, flat and pale yellow. · indian · specialty · staple
 - [[yellow-squash]] - Mild summer squash, interchangeable with zucchini.
@@ -235,6 +238,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 ## Equipment
 - [[baking-dish]] - An oven-safe rectangular or square dish - glass, ceramic or metal - for anything baked in a layer rather than in a tin: gratins, traybakes, and... · owned
 - [[blender]] - Smooth sauces · owned
+- [[braiser]] - Wide, shallow, lidded pan for stovetop-to-oven braises and bakes; the household has a 12-inch Le Creuset · owned
 - [[box-grater]] - Four-sided stand-up grater; the reason to own one is shredding cheese from blocks rather than buying it bagged.
 - [[cake-pan]] - A round tin, 8 or 9 inches, for cakes that are turned out rather than served from the dish. · owned
 - [[chefs-knife]] - All-purpose 8–10" blade
@@ -309,6 +313,7 @@ Every wiki page, by type. Maintained by the agent: one line per page, alphabetic
 - [[tinis-mac-and-cheese-im-hungry-for-that]] - I'm Hungry For That: a blogger's version of the viral TikTok three-cheese baked mac and cheese.
 - [[traditional-chana-masala-recipe-chole]] - Ministry of Curry: traditional stovetop chole
 - [[vegetarian-chili-love-and-lemons]] - Love and Lemons: two-bean chili with chipotles in adobo and fire-roasted tomatoes.
+- [[whole-masoor-dal-ministry-of-curry]] - Ministry of Curry: Instant Pot whole masoor dal, no soak, 10 min at pressure; stovetop and pressure-cooker variants.
 
 ## Analyses
 - [[roux-vs-custard-mac-and-cheese]] - Why the wiki's two mac and cheeses are different dishes rather than variations, and which to cook.

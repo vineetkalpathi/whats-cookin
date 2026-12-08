@@ -44,6 +44,8 @@ common_ingredients:
   - "[[sweet-chutney]]"
   - "[[rava]]"
   - "[[besan]]"
+  - "[[whole-masoor]]"
+  - "[[jaggery]]"
 recipes:
   - "[[chana-masala]]"
   - "[[instant-pot-chana-masala]]"
@@ -53,11 +55,12 @@ recipes:
   - "[[killu-bonda]]"
   - "[[onion-tomato-chutney]]"
   - "[[tomato-soup]]"
+  - "[[whole-masoor-dal]]"
 tags: [seed]
 sources:
   - "[[traditional-chana-masala-recipe-chole]]"
   - "[[instant-pot-chana-masala-punjabi-chole]]"
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 # Indian
 
@@ -86,9 +89,10 @@ A family of regional cuisines (Punjabi, Bengali, Gujarati, South Indian, and mor
 
 ## Common ingredients
 - **Aromatics:** [[onion]], [[garlic]], [[ginger]], [[green-chili]]
-- **Legumes:** [[chickpeas]] (canned), [[dried-chickpeas]], lentils (dal)
+- **Legumes:** [[chickpeas]] (canned), [[dried-chickpeas]], lentils (dal), including [[whole-masoor]]
 - **Herbs & finishes:** [[cilantro]], lime, yogurt
 - **Fats:** [[ghee]], [[neutral-oil]]
+- **Sweet:** [[jaggery]], a little at the end to round off sour and hot flavors
 
 ## Pantry starter kit
 Whole cumin, ground turmeric, ground coriander, Kashmiri chile powder, garam masala, asafoetida, plus onions, ginger, garlic, canned tomatoes, and chickpeas.
@@ -102,4 +106,4 @@ Whole cumin, ground turmeric, ground coriander, Kashmiri chile powder, garam mas
 - [[killu-bonda]]
 - [[onion-tomato-chutney]]
 - [[tomato-soup]]
-
+- [[whole-masoor-dal]]

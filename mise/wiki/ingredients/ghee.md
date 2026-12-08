@@ -12,12 +12,13 @@ used_in:
   - "[[instant-pot-chana-masala]]"
   - "[[yellow-moong-khichdi]]"
   - "[[tomato-soup]]"
+  - "[[whole-masoor-dal]]"
 find_at: []
 substitutes:
   - "[[neutral-oil]]: 1:1, loses the nutty dairy note; makes the dish vegan"
 tags: []
 sources: []
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 # Ghee
 
@@ -33,4 +34,4 @@ Butter cooked until the water is gone and the milk solids toast, then strained. 
 - [[instant-pot-chana-masala]]
 - [[yellow-moong-khichdi]]
 - [[tomato-soup]]
-
+- [[whole-masoor-dal]]

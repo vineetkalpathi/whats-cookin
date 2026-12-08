@@ -12,6 +12,7 @@ used_in:
   - "[[instant-pot-chana-masala]]"
   - "[[yellow-moong-khichdi]]"
   - "[[harissa-roasted-cauliflower]]"
+  - "[[whole-masoor-dal]]"
 find_at: []
 substitutes:
   - "[[ground-cumin]]: about 1:1 by volume, but it can't be bloomed whole. Add it after the onions instead, or it scorches"
@@ -19,7 +20,7 @@ substitutes:
 tags: [seed]
 sources:
   - "[[harissa-roasted-cauliflower-our-nourishing-table]]"
-updated: 2026-11-30
+updated: 2026-12-06
 ---
 # Cumin Seeds
 
@@ -37,4 +38,4 @@ They don't have to be bloomed first: [[harissa-roasted-cauliflower]] whisks them
 - [[instant-pot-chana-masala]]
 - [[yellow-moong-khichdi]]
 - [[harissa-roasted-cauliflower]]
-
+- [[whole-masoor-dal]]

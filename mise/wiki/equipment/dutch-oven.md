@@ -17,9 +17,10 @@ used_in:
   - "[[borscht]]"
   - "[[tinis-mac-and-cheese]]"
   - "[[vegetarian-chili]]"
+  - "[[whole-masoor-dal]]"
 tags: [seed]
 sources: []
-updated: 2026-11-30
+updated: 2026-12-06
 ---
 # Dutch Oven
 
@@ -35,3 +36,4 @@ A heavy, lidded pot (usually enameled cast iron). It holds steady heat for brown
 - [[borscht]]
 - [[tinis-mac-and-cheese]]
 - [[vegetarian-chili]]
+- [[whole-masoor-dal]]
