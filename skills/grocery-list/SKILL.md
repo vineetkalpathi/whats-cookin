@@ -1,16 +1,23 @@
 ---
 name: grocery-list
 description: Builds a consolidated grocery list from one or more recipes in the kitchen wiki, summing quantities across recipes, grouping by store section, separating pantry staples, and flagging items a given store (e.g. Trader Joe's) probably doesn't carry. Use when the user picks recipes to cook and wants a shopping list, asks what to buy, or asks whether a store will have the ingredients.
-compatibility: Requires Python 3.10+ (standard library only) and the kitchen-wiki skill's scripts/kitchen_vault.py in the same skills directory.
+compatibility: Requires Python 3.10+ (standard library only) and the kitchen-wiki skill's scripts/kitchen_vault.py (resolved through symlinks, so skill folders can be linked individually).
 metadata:
   version: "0.2"
 ---
 
 # Grocery list
 
+## Paths
+
+Script paths (`scripts/...`) are relative to this skill's directory; run them by full path from
+any working directory. `<vault>` is the kitchen vault (`mise/` in the repo): use
+`$KITCHEN_VAULT` if set, else run the kitchen-wiki skill's `scripts/kitchen_vault.py`, which
+prints it. The household rules (vegetarian, etc.) are in the kitchen-wiki skill's SKILL.md.
+
 ## Steps
 
-1. **Resolve recipes.** Map what the user said to recipe slugs (`ls mise/wiki/recipes/`).
+1. **Resolve recipes.** Map what the user said to recipe slugs (`ls <vault>/wiki/recipes/`).
    If a recipe has no page, offer to ingest it first with the `kitchen-wiki` skill. The list is
    only as good as the recipe's `ingredients` lines.
 2. **Confirm servings for every recipe.** Servings are first-class, and there is no default.
@@ -21,13 +28,14 @@ metadata:
    over from a previous list unless the user says so. If a recipe has no `servings`, ask, and
    fix the recipe page with `kitchen-wiki` (`@N` is rejected for it).
 3. **Resolve the store.** Use the store the user names. Otherwise use the one they've used
-   before (check recent `mise/lists/` files), or leave it off. Store pages live in
-   `mise/wiki/stores/`.
+   before (check recent `<vault>/lists/` files), or leave it off. Store pages live in
+   `<vault>/wiki/stores/`.
 4. **Run the script:**
    ```bash
-   python3 skills/grocery-list/scripts/grocery_list.py chana-masala@8 black-bean-tacos \
+   python3 scripts/grocery_list.py chana-masala@8 black-bean-tacos \
        --store trader-joes --out lists/2026-11-14.md
    ```
+   A relative `--out` is written inside the vault, whatever the working directory.
    - `slug@8` makes 8 servings (×2 of a 4-serving recipe). Plain `slug` is as written.
      `slug:3/2` is an explicit multiplier, kept for back-compat; prefer `@N`.
    - Invalid arguments (`@0`, both `@` and `:`, unparseable numbers) and a recipe named twice

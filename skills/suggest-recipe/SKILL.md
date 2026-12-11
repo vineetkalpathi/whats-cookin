@@ -1,7 +1,7 @@
 ---
 name: suggest-recipe
 description: Suggests what to cook this week by rotating cuisines and recipes in least-recently-eaten order, deterministically, from the kitchen wiki and meal history. Also records meals that were cooked. Use when the user asks what to make or eat this week or tonight, wants a weekly recipe pick or meal rotation, or says they cooked or ate a recipe and it should be logged.
-compatibility: Requires Python 3.10+ (standard library only) and the kitchen-wiki skill's scripts/kitchen_vault.py in the same skills directory.
+compatibility: Requires Python 3.10+ (standard library only) and the kitchen-wiki skill's scripts/kitchen_vault.py (resolved through symlinks, so skill folders can be linked individually).
 metadata:
   version: "0.1"
 ---
@@ -9,7 +9,15 @@ metadata:
 # Suggest recipe
 
 Picks the week's recipe with a deterministic LRU rotation over **cuisines first, then recipes
-within the chosen cuisine**. Meal history lives in `mise/meals.md`.
+within the chosen cuisine**. Meal history lives in `<vault>/meals.md`. The household is vegetarian: meat and fish
+recipes carry `rotation: false`, so the script never picks them.
+
+## Paths
+
+Script paths (`scripts/...`) are relative to this skill's directory; run them by full path from
+any working directory. `<vault>` is the kitchen vault (`mise/` in the repo): use
+`$KITCHEN_VAULT` if set, else run the kitchen-wiki skill's `scripts/kitchen_vault.py`, which
+prints it. The household rules (vegetarian, etc.) are in the kitchen-wiki skill's SKILL.md.
 
 ## Algorithm (implemented in `scripts/suggest.py`)
 
@@ -29,10 +37,10 @@ within the chosen cuisine**. Meal history lives in `mise/meals.md`.
 ## Suggest
 
 ```bash
-python3 skills/suggest-recipe/scripts/suggest.py                 # this week's pick
-python3 skills/suggest-recipe/scripts/suggest.py --count 3       # 3 picks from 3 different cuisines
-python3 skills/suggest-recipe/scripts/suggest.py --date 2026-11-16 --exclude-cuisine italian
-python3 skills/suggest-recipe/scripts/suggest.py --json          # for further processing
+python3 scripts/suggest.py                 # this week's pick
+python3 scripts/suggest.py --count 3       # 3 picks from 3 different cuisines
+python3 scripts/suggest.py --date 2026-11-16 --exclude-cuisine italian
+python3 scripts/suggest.py --json          # for further processing
 ```
 
 When you present the result:
@@ -59,7 +67,7 @@ When you present the result:
 When the user says they cooked or ate something:
 
 ```bash
-python3 skills/suggest-recipe/scripts/log_meal.py chana-masala --date 2026-11-14 --note "doubled the ginger"
+python3 scripts/log_meal.py chana-masala --date 2026-11-14 --note "doubled the ginger"
 ```
 
 - The script rejects unknown slugs and suggests close matches. If the dish has no page yet,
@@ -70,6 +78,6 @@ python3 skills/suggest-recipe/scripts/log_meal.py chana-masala --date 2026-11-14
 
 ## Weekly automation
 
-The script is deterministic and non-interactive, so it can run on a schedule (cron, or Claude
-Code's scheduled tasks), e.g. every Sunday:
-`python3 skills/suggest-recipe/scripts/suggest.py --count 3`
+The script is deterministic and non-interactive, so it can run on a schedule (cron, or your
+agent harness's scheduled tasks), e.g. every Sunday:
+`python3 scripts/suggest.py --count 3`

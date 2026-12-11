@@ -5,10 +5,10 @@ when `capture.py` fails.
 
 ## Raw file conventions
 
-- One source = one markdown file: `mise/raw/YYYY-MM-DD-<slug>.md` (capture date + slug).
+- One source = one markdown file: `<vault>/raw/YYYY-MM-DD-<slug>.md` (capture date + slug).
 - A binary original (PDF, image) sits next to it with the **same stem**:
   `2026-11-14-grandmas-recipes.pdf`. The `.md` embeds it with `![[...]]`.
-- Images taken from a source go in `mise/raw/assets/`.
+- Images taken from a source go in `<vault>/raw/assets/`.
 - The header records provenance:
 
   | field | meaning |
@@ -26,16 +26,16 @@ when `capture.py` fails.
 
 ## Fallback order: never give up on a link
 
-Run `python3 skills/kitchen-wiki/scripts/capture.py <url> --json`, then go by the exit code:
+Run `python3 scripts/capture.py <url> --json` (path relative to the kitchen-wiki skill directory), then go by the exit code:
 
 | exit | meaning | what to do |
 |---|---|---|
 | 0 | captured | ingest `path` |
 | 2 | page has no structured recipe data (blogs, technique articles, news) | **web-fetch the page** and ask for the full article text: the recipe or technique content, with ingredient amounts and steps verbatim, and no ads or comments. Pipe that into `capture.py <url> --stdin --via web-fetch --title "<title>"` |
 | 3 | `yt-dlp` missing | tell the user once (`brew install yt-dlp`). For now, web-fetch the YouTube page for the title and description, capture with `--stdin --kind youtube --via web-fetch`, and say the transcript is missing |
-| 4 | fetch failed (403/429, timeout, login) | try a **web fetch** (it often gets through when the script can't). If that fails too, the page is probably paywalled or needs a login: **ask the user** to clip it with Web Clipper (see below) or paste the text, and add it to `mise/inbox.md` (`## Needs capture`) |
+| 4 | fetch failed (403/429, timeout, login) | try a **web fetch** (it often gets through when the script can't). If that fails too, the page is probably paywalled or needs a login: **ask the user** to clip it with Web Clipper (see below) or paste the text, and add it to `<vault>/inbox.md` (`## Needs capture`) |
 | 5 | already captured | don't re-capture; ingest the existing `path` or check the wiki's `sources/` |
-| 6 | Instagram / TikTok / Facebook | **ask the user to paste the caption** (and describe anything that's only in the video), then `capture.py <url> --stdin`. If they can't right away, add it to `mise/inbox.md` |
+| 6 | Instagram / TikTok / Facebook | **ask the user to paste the caption** (and describe anything that's only in the video), then `capture.py <url> --stdin`. If they can't right away, add it to `<vault>/inbox.md` |
 
 Rules for `--stdin` captures:
 - Pass the text **as the source gives it**: don't summarize, normalize, or fill gaps in this
@@ -59,7 +59,7 @@ that too and treat it as the authoritative ingredient list.
 **Instagram / TikTok.** Manual capture only (exit code 6). The caption usually has the recipe.
 If the recipe is only in the video, the user's notes are the source.
 
-**PDFs** (from Google Drive or anywhere): ask for the **local path** (queue it in `mise/inbox.md` if the user will provide it later) (e.g. from the Google Drive
+**PDFs** (from Google Drive or anywhere): ask for the **local path** (queue it in `<vault>/inbox.md` if the user will provide it later) (e.g. from the Google Drive
 for desktop folder). Private Drive share links need a login, so the script can't fetch them.
 `capture.py <path>` copies the PDF into `raw/` and writes a capture note with an approximate
 `pages` count.
@@ -87,12 +87,12 @@ Cooking, America's Test Kitchen), or when the user wants to save pages while bro
 Setup (the user does this once):
 1. Install the Obsidian Web Clipper browser extension.
 2. In its settings → **Templates → Import**, import both files from
-   `skills/kitchen-wiki/assets/`:
+   the kitchen-wiki skill's `assets/` folder (`skills/kitchen-wiki/assets/` in the repo):
    - `web-clipper-recipe.json`: triggers on pages with schema.org Recipe data
    - `web-clipper-article.json`: any other page (technique articles, guides)
 3. Put **Kitchen recipe** above **Kitchen article** in the template list. The first matching
    trigger wins.
-4. In the extension, set the vault to `mise`. Both templates save to `raw/`.
+4. In the extension, set the vault to the Obsidian vault (`mise` in the repo). Both templates save to `raw/`.
 
 Clipped files have `via: clipper` and the same header fields as `capture.py` files, so ingest
 treats them the same way. Two limitations to check at ingest:

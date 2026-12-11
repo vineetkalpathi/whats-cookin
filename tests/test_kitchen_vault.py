@@ -1,7 +1,9 @@
+import tempfile
 import unittest
 from fractions import Fraction as F
+from pathlib import Path
 
-from _helpers import FIXTURE_VAULT, temp_vault
+from _helpers import FIXTURE_VAULT, KW_SCRIPTS, REPO, run_script, temp_vault
 
 import kitchen_vault as kv
 
@@ -186,6 +188,33 @@ class MealsTests(unittest.TestCase):
     def test_comma_separated_links_note(self):
         with temp_vault(meals="- 2026-01-01 [[dal-tadka]], [[rice]] — note\n") as root:
             self.assertEqual(kv.load_meals(root)[0][2], "note")
+
+
+class FindVaultCLITest(unittest.TestCase):
+    """`kitchen_vault.py` prints the vault; skills run from any cwd, through symlinks."""
+
+    def test_env_var_wins(self):
+        with temp_vault() as root, tempfile.TemporaryDirectory() as cwd:
+            r = run_script(KW_SCRIPTS / "kitchen_vault.py", env={"KITCHEN_VAULT": str(root)},
+                           cwd=Path(cwd))
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(r.stdout.strip(), str(root.resolve()))
+
+    def test_symlinked_skill_from_unrelated_cwd_falls_back_to_clone(self):
+        # Mirrors ~/.hermes/skills/<name> -> <clone>/skills/<name>, run from elsewhere.
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            (tmp / "skills").mkdir()
+            for name in ("kitchen-wiki", "suggest-recipe"):
+                (tmp / "skills" / name).symlink_to(REPO / "skills" / name)
+            r = run_script(tmp / "skills" / "kitchen-wiki" / "scripts" / "kitchen_vault.py",
+                           cwd=tmp)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(r.stdout.strip(), str((REPO / "mise").resolve()))
+            # cross-skill import (suggest.py -> kitchen_vault) also resolves through the link
+            r = run_script(tmp / "skills" / "suggest-recipe" / "scripts" / "suggest.py", "--help",
+                           cwd=tmp)
+            self.assertEqual(r.returncode, 0, r.stderr)
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 ---
 name: kitchen-wiki
 description: Maintains a persistent, interlinked Obsidian wiki of recipes, ingredients, equipment, techniques, cuisines (with spice profiles), and grocery stores. Use when the user shares a link (recipe website, YouTube, Instagram), a PDF or photo, or pasted text to add, or wants to add or ingest a recipe or cooking source (article, video, cookbook, family recipe), asks a cooking question that the wiki can answer (substitutions, what to make with X, how a technique works, what defines a cuisine), wants to file an answer back into the wiki, or asks to lint or health-check the kitchen knowledge base.
-compatibility: Scripts need Python 3.10+ (standard library only). Designed for Claude Code or similar agents with file read/write access.
+compatibility: Scripts need Python 3.10+ (standard library only). Designed for agents with shell and file read/write access (Claude Code, Codex, Hermes, ...). Works from any working directory and through symlinked skill folders.
 metadata:
   pattern: llm-wiki
   version: "0.1"
@@ -14,9 +14,28 @@ and you compile them into a persistent, cross-linked wiki that gets richer with 
 and question. The user curates and asks. You do the summarizing, cross-referencing, and
 bookkeeping.
 
-- **Vault:** `mise/` at the repo root (an Obsidian vault). Override with `KITCHEN_VAULT`.
-- **Raw sources:** `mise/raw/`. Immutable. Read them and never edit them.
-- **Wiki:** `mise/wiki/`. You own it. Every page follows [the schema](references/schema.md).
+## Paths
+
+- **Skill files:** paths like `scripts/lint.py`, `references/schema.md` and `assets/` are relative
+  to this skill's directory (the folder containing this SKILL.md). Run scripts by that full
+  path; they work from any working directory. Don't assume you're at the repo root.
+- **Vault:** the Obsidian vault, written `<vault>` below (in the repo it's `mise/`). Use
+  `$KITCHEN_VAULT` if it's set; otherwise run `python3 scripts/kitchen_vault.py`, which prints
+  the absolute path the scripts use. Resolve it once per session, and read and edit wiki files
+  only under that path. Wiki-relative paths below (`wiki/index.md`, `raw/`) are inside it.
+
+## Household
+
+- **Vegetarian.** Cheese made with animal rennet is fine. Suggest only vegetarian meals. Meat
+  and fish recipes are references for making vegetarian versions (e.g. chicken shawarma informs
+  tofu shawarma): give them `rotation: false` and say in their notes what they inform.
+- Pages tagged `seed` were written from general knowledge when the wiki was set up. Prefer
+  sourced content, and revise or retag seed pages as real sources come in.
+
+## Layout
+
+- **Raw sources:** `<vault>/raw/`. Immutable. Read them and never edit them.
+- **Wiki:** `<vault>/wiki/`. You own it. Every page follows [the schema](references/schema.md).
   **Read the schema before your first edit in a session.**
 - **Templates:** `assets/templates/<type>.md`. Copy one, fill it in, and delete placeholder lines.
 - **Capture:** `scripts/capture.py` turns a link, file, or pasted text into a raw file. The
@@ -25,11 +44,11 @@ bookkeeping.
 
 ## Ground rules
 
-1. **Never modify `mise/raw/`.** If a source needs a fix, note it on its `sources/` page.
+1. **Never modify `<vault>/raw/`.** If a source needs a fix, note it on its `sources/` page.
 2. **Edges are written on both ends in the same pass** (see the edge table in the schema). Adding
    `[[garlic]]` to a recipe means adding that recipe to `garlic.used_in` too.
 3. **Unique slugs across the whole wiki.** Search before creating a page
-   (`ls mise/wiki/*/ | grep -i <name>`, and check `aliases:` too) so you don't make duplicates
+   (`ls <vault>/wiki/*/ | grep -i <name>`, and check `aliases:` too) so you don't make duplicates
    like `scallion` and `green-onion`. Pick one slug and add the others as `aliases`. The reverse
    also applies: forms bought separately (whole vs. ground spice, fresh vs. dried herb) are
    separate pages, not one page with a prep note (schema: "One ingredient page per thing you
@@ -48,7 +67,7 @@ bookkeeping.
 
 ### Ingest (a new source)
 
-**Inbox.** `mise/inbox.md` queues work that needs the user: sources that couldn't be captured
+**Inbox.** `<vault>/inbox.md` queues work that needs the user: sources that couldn't be captured
 (`## Needs capture`) and dishes the user cooks without a written recipe (`## Needs a draft`).
 At the start of an ingest, mention open items in one line. Add a dish to `## Needs a draft` when
 the user mentions one they make without a recipe. When a clip, paste, file, or draft arrives for an
@@ -56,13 +75,13 @@ entry, ingest it and check the entry off with a link to the result (`→ [[slug]
 are captured with `capture.py - --stdin --kind note`.
 
 1. **Capture first, if needed.** If the user gave a link, a file path, or pasted text, save it to
-   `mise/raw/` before anything else:
+   `<vault>/raw/` before anything else:
    ```bash
-   python3 skills/kitchen-wiki/scripts/capture.py <url-or-path> --json
+   python3 scripts/capture.py <url-or-path> --json
    ```
    **Never give up on a link.** If the script exits with an error code, follow the fallback
    order in [the capture reference](references/capture.md), and only ask the user to paste or
-   clip as the last step. When it comes to that, also add the source to `mise/inbox.md` under
+   clip as the last step. When it comes to that, also add the source to `<vault>/inbox.md` under
    `## Needs capture`, so it isn't lost if the user can't do it right away. Exit code 5 means the source is already in `raw/`: ingest that file
    (or tell the user it's already in the wiki) instead of capturing it again. If the source is
    already in `raw/` (clipped or dropped there), skip this step.
@@ -105,7 +124,7 @@ are captured with `capture.py - --stdin --kind note`.
 ### Query
 
 1. Read `wiki/index.md` and pick the relevant pages, then read those pages and follow links as
-   needed. Use `grep -ril <term> mise/wiki` for anything the index misses.
+   needed. Use `grep -ril <term> <vault>/wiki` for anything the index misses.
 2. Answer with `[[links]]` to the pages you used. Pick a format that fits: prose, a comparison
    table, a substitution matrix, a week plan.
 3. If the answer is reusable (a comparison, a "what can I make with X" analysis, a cuisine
@@ -117,8 +136,8 @@ are captured with `capture.py - --stdin --kind note`.
 ### Lint
 
 ```bash
-python3 skills/kitchen-wiki/scripts/lint.py          # human-readable
-python3 skills/kitchen-wiki/scripts/lint.py --json   # machine-readable
+python3 scripts/lint.py          # human-readable
+python3 scripts/lint.py --json   # machine-readable
 ```
 
 The script checks: frontmatter syntax, required fields, type/folder agreement, duplicate slugs,
@@ -140,7 +159,7 @@ Log the pass as `## [date] lint | <summary>`.
 
 ## Related skills
 
-- `suggest-recipe` reads `wiki/recipes/*` (`cuisine`, `rotation`) and `mise/meals.md`.
+- `suggest-recipe` reads `wiki/recipes/*` (`cuisine`, `rotation`) and `<vault>/meals.md`.
 - `grocery-list` reads recipe `ingredients`, ingredient `category` / `staple` / `availability` /
   `find_at`, and store `stocked` / `not_stocked`.
 
