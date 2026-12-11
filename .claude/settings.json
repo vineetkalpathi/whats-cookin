@@ -12,7 +12,7 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "Bash",
+        "matcher": "Read|Edit|Write|MultiEdit|Grep|Glob|Bash|Skill",
         "hooks": [
           {"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR\"/integrations/claude/mise_autosync.py pre", "timeout": 30}
         ]

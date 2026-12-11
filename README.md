@@ -63,9 +63,21 @@ their own setup; this hook does not replace required CI checks.
 
 ## Claude Code autosync of `mise/`
 
-`.claude/settings.json` turns on hooks (`integrations/claude/mise_autosync.py`) that commit and
-push the `mise/` edits Claude makes, at the end of each turn, so the Hermes server sees them. This
-is the local counterpart of the Hermes plugin, and it uses the same Git safety rules.
+`.claude/settings.json` turns on hooks (`integrations/claude/mise_autosync.py`) that pull the
+vault before a turn first uses it, and commit and push the `mise/` edits Claude makes at the end
+of each turn, so Claude and the Hermes server see each other's changes. This is the local
+counterpart of the Hermes plugin, and it uses the same Git safety rules (`Vault.pull()` and
+`Vault.sync()`).
+
+- **Pull on first touch:** before the first tool call in a turn that touches `mise/` or the
+  kitchen skills (Read/Edit/Write/Grep/Glob on those paths, a Bash command that mentions them,
+  or loading a kitchen skill), the hook fast-forwards local `main` from origin, at most once per
+  turn (tracked by the prompt id, cleared at Stop, expiring after 10 minutes). Turns that never
+  touch the vault run no Git. Fetches are throttled to one a minute. Claude is told which
+  `mise/` files changed so it re-reads them. If the pull can't fast-forward (diverged, local
+  edits would be overwritten, fetch failed, not on `main`), nothing changes and Claude gets a
+  one-line note that the vault may be stale. The pull never blocks the tool call. A Grep or
+  Glob with no path searches the repo root, which counts as a touch.
 
 - **What gets committed:** only files Claude wrote under `mise/`, with Write/Edit, or by running
   `capture.py`, `log_meal.py` or `grocery_list.py` as `python3 /full/path/script.py ...`. A file
@@ -80,7 +92,7 @@ is the local counterpart of the Hermes plugin, and it uses the same Git safety r
   If local `main` has commits of your own that aren't pushed, or `origin/main` has moved on, it
   doesn't push and shows a notice. A failed push leaves the commit in place, and it's pushed with
   the next synced edit, or by you.
-- **Turn it off:** set `MISE_AUTOSYNC=0` in your shell, or under `env` in
+- **Turn it off:** `MISE_AUTOSYNC=0` disables both the pull and the commit/push. Set it in your shell, or under `env` in
   `.claude/settings.local.json` (hook settings from different files are merged, so you can't
   remove these hooks by overriding them).
 
