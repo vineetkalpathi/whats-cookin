@@ -1,0 +1,7 @@
+name: mise-edit-hook
+version: '1.0.0'
+description: Commit confirmed Mise vault edits at the end of a successful Hermes turn.
+provides_hooks:
+  - on_tool_start
+  - post_tool_call
+  - on_session_end
