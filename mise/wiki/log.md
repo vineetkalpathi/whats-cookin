@@ -325,3 +325,7 @@ Captured with `capture.py` (JSON-LD). The raw file has the card's ingredients an
 - SKILL.md files and `references/capture.md` now give script paths relative to the skill folder (`scripts/lint.py`) and vault paths as `<vault>/...`, so the skills work from any working directory and from symlinked skill folders (e.g. `~/.hermes/skills/`). `scripts/kitchen_vault.py` now prints the resolved vault path.
 - The household rules (vegetarian, `rotation: false` for meat and fish, `seed` pages) are now also in the `## Household` section of the kitchen-wiki SKILL.md, so they apply in harnesses that don't load CLAUDE.md or AGENTS.md. Updated CLAUDE.md, the schema (vault resolution), and README (installing in other harnesses).
 - `.agents/skills` is now a symlink to `skills/` and no longer a copy that could drift.
+
+## [2026-12-10] edit | schema: Claude Code autosyncs mise/ edits
+- New Claude Code hooks (`integrations/claude/mise_autosync.py`, configured in `.claude/settings.json`) commit the `mise/` files Claude wrote at the end of each turn, as `chore(mise): autosync vault (claude)`, and fast-forward push them to origin/main. Only on local `main`. This is the local counterpart of the Hermes plugin, so both agents see the same vault.
+- The Hermes plugin's `Vault` now has a configurable commit subject, allowed subjects and identity, and returns skip reasons. Hermes behavior is unchanged. Updated CLAUDE.md, README and `integrations/hermes/README.md`.
