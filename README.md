@@ -43,6 +43,24 @@ still find the clone's `mise/` through the symlinks. The household rules are in
 
 **Web Clipper (optional):** for paywalled or logged-in sites, import the templates in `skills/kitchen-wiki/assets/web-clipper-*.json` into Obsidian Web Clipper. Setup is in [`references/capture.md`](skills/kitchen-wiki/references/capture.md).
 
+## Local commit checks
+
+Enable the tracked Git hook once per clone (check `git config --show-origin --get core.hooksPath`
+first if you already use hooks, so you don't replace them unintentionally):
+
+```sh
+git config --local core.hooksPath .githooks
+```
+
+The hook runs Mise lint for changes under `mise/` and the full `unittest` suite for changes under
+`skills/`, `scripts/`, `integrations/`, `tests/`, or `.githooks/`. It runs both for mixed commits,
+checks the proposed commit rather than unstaged edits, and blocks the commit on failure. Lint
+findings that don't cause a nonzero exit are advisory. This applies to manual commits and any
+harness using Git in the configured clone, including the Hermes Mise autosync plugin.
+
+This local hook does not run on push or on a retry of an already-created commit. New clones need
+their own setup; this hook does not replace required CI checks.
+
 ## Roadmap
 - Pantry and fridge inventory from photos, receipts, and user input, so grocery lists skip items on hand
 - Search tooling (e.g. `qmd`) once the wiki outgrows `index.md`
