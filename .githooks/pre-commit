@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""Validate the proposed commit, including Git's temporary index for --only."""
+
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+
+
+TEST_PATHS = (b"skills/", b"scripts/", b"integrations/", b"tests/", b".githooks/")
+
+
+def git(*args, env=None):
+    return subprocess.check_output(["git", *args], env=env)
+
+
+def main():
+    # Use the index Git supplied to this hook, not necessarily .git/index.
+    changed = git("diff", "--cached", "--no-renames", "--name-only", "-z").split(b"\0")
+    lint = any(path.startswith(b"mise/") for path in changed)
+    tests = any(path.startswith(TEST_PATHS) for path in changed)
+    if not (lint or tests):
+        return 0
+
+    tree = git("write-tree").decode().strip()
+    check_env = os.environ.copy()
+    for key in git("rev-parse", "--local-env-vars").decode().splitlines():
+        check_env.pop(key, None)
+    check_env.pop("KITCHEN_VAULT", None)
+
+    with tempfile.TemporaryDirectory(prefix="whats-cookin-check-") as tmp:
+        snapshot = Path(tmp).resolve() / "snapshot"
+        snapshot.mkdir()
+        # Populate a separate index so the checks never read unstaged or untracked edits.
+        snapshot_env = dict(os.environ, GIT_INDEX_FILE=str(snapshot.parent / "index"))
+        git("read-tree", tree, env=snapshot_env)
+        # Raw source hashes must not depend on the clone's automatic newline conversion.
+        git("-c", "core.autocrlf=false", f"--work-tree={snapshot}", "checkout-index", "--all",
+            f"--prefix={snapshot}/", env=snapshot_env)
+
+        checks = []
+        if lint:
+            checks.append(("Mise lint", ["skills/kitchen-wiki/scripts/lint.py", "--vault", "mise"]))
+        if tests:
+            checks.append(("unit tests", ["-m", "unittest", "discover", "-s", "tests"]))
+        failed = False
+        for name, args in checks:
+            print(f"pre-commit: running {name} on the proposed commit", file=sys.stderr, flush=True)
+            result = subprocess.run([sys.executable, "-B", *args], cwd=snapshot, env=check_env)
+            if result.returncode:
+                print(f"pre-commit: {name} failed; commit blocked", file=sys.stderr)
+                failed = True
+        return int(failed)
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except (OSError, subprocess.CalledProcessError) as exc:
+        sys.exit(f"pre-commit: could not validate the proposed commit: {exc}")
