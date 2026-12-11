@@ -20,7 +20,7 @@ class MiseHookTest(unittest.TestCase):
     def setUp(self):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
-        root = Path(temp.name)
+        root = Path(temp.name).resolve()  # macOS: /var -> /private/var; the hook rejects symlinked paths
         self.remote = root / 'remote.git'
         self.repo = root / 'work'
         subprocess.run(['git', 'init', '-q', '--bare', '--initial-branch=main', self.remote], check=True)
