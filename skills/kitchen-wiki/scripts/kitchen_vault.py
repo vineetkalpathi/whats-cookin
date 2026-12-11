@@ -532,3 +532,17 @@ def load_meals(vault: Path) -> list[tuple[str, str, str]]:
         for slug in slugs:
             out.append((date, slug, note))
     return out
+
+
+# --------------------------------------------------------------------------
+# CLI: print the vault path, so the agent edits the same vault the scripts use
+# --------------------------------------------------------------------------
+
+if __name__ == "__main__":
+    import argparse
+
+    _ap = argparse.ArgumentParser(
+        description="Print the absolute path of the kitchen vault "
+                    "(--vault, else $KITCHEN_VAULT, else cwd search, else this clone's mise/).")
+    _ap.add_argument("--vault")
+    print(find_vault(_ap.parse_args().vault))

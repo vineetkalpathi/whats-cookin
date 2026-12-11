@@ -5,6 +5,10 @@ if you change a field name here, change the scripts too.
 
 ## Vault layout
 
+The vault is `mise/` in the repo. Skills write it as `<vault>`, and scripts resolve it with
+`--vault`, then `KITCHEN_VAULT`, then a search from the working directory up, then the clone's
+`mise/`. Run `scripts/kitchen_vault.py` to print the resolved path.
+
 ```
 mise/                      ← open this folder as the Obsidian vault
 ├── raw/                   immutable sources: YYYY-MM-DD-<slug>.md (+ same-stem PDF/image); never edit

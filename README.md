@@ -30,6 +30,17 @@ Full spec: [`skills/kitchen-wiki/references/schema.md`](skills/kitchen-wiki/refe
 
 All scripts use only the Python 3.10+ standard library. Optional: `yt-dlp` for YouTube transcripts (`brew install yt-dlp`).
 
+**Other harnesses (e.g. Hermes on a server):** clone the repo and symlink each skill folder
+into the harness's skills directory, pointing at `skills/<name>` in the clone:
+```sh
+for s in kitchen-wiki suggest-recipe grocery-list; do
+  ln -s ~/whats-cookin/skills/$s ~/.hermes/skills/$s
+done
+```
+Set `KITCHEN_VAULT=~/whats-cookin/mise` in the harness's environment. Without it, the scripts
+still find the clone's `mise/` through the symlinks. The household rules are in
+`skills/kitchen-wiki/SKILL.md`, so they apply even where `AGENTS.md` isn't loaded.
+
 **Web Clipper (optional):** for paywalled or logged-in sites, import the templates in `skills/kitchen-wiki/assets/web-clipper-*.json` into Obsidian Web Clipper. Setup is in [`references/capture.md`](skills/kitchen-wiki/references/capture.md).
 
 ## Roadmap
