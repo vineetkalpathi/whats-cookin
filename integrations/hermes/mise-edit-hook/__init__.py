@@ -22,6 +22,11 @@ WRITERS = {
 
 
 class Vault:
+    # Overridable by other harnesses (integrations/claude/mise_autosync.py subclasses this).
+    subject = SUBJECT                      # subject for new autosync commits
+    subjects = (SUBJECT,)                  # subjects allowed in unpushed local commits
+    identity = ('vineet (mise autosync)', '42815017+vineetkalpathi@users.noreply.github.com')
+
     def __init__(self, repo, remote=REMOTE):
         self.repo = Path(repo).resolve()
         self.remote = remote
@@ -30,8 +35,8 @@ class Vault:
         env = dict(os.environ, GIT_TERMINAL_PROMPT='0',
                    GIT_SSH_COMMAND='ssh -o BatchMode=yes -o ConnectTimeout=8')
         for name in ('AUTHOR', 'COMMITTER'):
-            env[f'GIT_{name}_NAME'] = 'vineet (mise autosync)'
-            env[f'GIT_{name}_EMAIL'] = '42815017+vineetkalpathi@users.noreply.github.com'
+            if self.identity:
+                env[f'GIT_{name}_NAME'], env[f'GIT_{name}_EMAIL'] = self.identity
         return subprocess.run(['git', '-C', str(self.repo), '--literal-pathspecs', *args],
                               input=data, capture_output=True, check=True, timeout=25, env=env).stdout
 
@@ -93,7 +98,7 @@ class Vault:
         rows = self.git('rev-list', '--parents', f'{base}..{tip}').decode().splitlines()
         for row in rows:
             sha, *parents = row.split()
-            if len(parents) != 1 or self.git('show', '-s', '--format=%s', sha).strip() != SUBJECT.encode():
+            if len(parents) != 1 or self.git('show', '-s', '--format=%s', sha).strip().decode() not in self.subjects:
                 raise RuntimeError('local branch contains a non-autosync commit')
             paths = self.git('diff-tree', '--no-commit-id', '--name-only', '--no-renames',
                              '-r', '-z', parents[0], sha).split(b'\0')[:-1]
@@ -105,10 +110,11 @@ class Vault:
         return self.git('rev-parse', '--verify', ref).strip().decode('ascii')
 
     def sync(self, writes):
+        """Commit and push observed writes. Returns a skip reason, or None if it ran to the end."""
         if not writes:
-            return
+            return 'nothing to sync'
         if self.git('symbolic-ref', 'HEAD').strip() != MAIN.encode():
-            return
+            return 'not on main'
         if self.git('remote', 'get-url', '--push', '--all', 'origin').splitlines() != [os.fsencode(self.remote)]:
             raise RuntimeError('origin does not match the configured push destination')
         gitdir = Path(os.fsdecode(self.git('rev-parse', '--absolute-git-dir').rstrip(b'\n')))
@@ -117,9 +123,9 @@ class Vault:
             for marker in ('MERGE_HEAD', 'CHERRY_PICK_HEAD', 'REVERT_HEAD', 'rebase-merge',
                            'rebase-apply', 'sequencer', 'BISECT_START', 'index.lock'):
                 if (gitdir / marker).exists():
-                    return
+                    return 'a Git operation is in progress'
             if self.git('ls-files', '--unmerged', '-z'):
-                return
+                return 'unmerged files'
             base, tip = self.rev(TRACKING), self.rev(MAIN)
             self.check_outgoing(base, tip)
             dirty = self.dirty()
@@ -128,16 +134,16 @@ class Vault:
             new = [p for p in selected if dirty[p] == b'??']
             if selected:
                 if self.git('symbolic-ref', 'HEAD').strip() != MAIN.encode() or self.rev(MAIN) != tip:
-                    return
+                    return 'main moved during sync'
                 if new:
                     self.git('add', '--intent-to-add', '--pathspec-from-file=-', '--pathspec-file-nul',
                              data=b''.join(os.fsencode(p) + b'\0' for p in new))
-                self.git('commit', '--only', '-m', SUBJECT, '--pathspec-from-file=-', '--pathspec-file-nul',
+                self.git('commit', '--only', '-m', self.subject, '--pathspec-from-file=-', '--pathspec-file-nul',
                          data=b''.join(os.fsencode(p) + b'\0' for p in selected))
                 tip = self.rev(MAIN)
                 LOG.info('Mise autosync committed %s (%d files)', tip[:12], len(selected))
             if not self.check_outgoing(base, tip):
-                return
+                return 'nothing to commit or push'
             live = self.git('ls-remote', '--exit-code', self.remote, MAIN).split(b'\t', 1)[0].decode('ascii')
             self.git('merge-base', '--is-ancestor', live, tip)
             if self.check_outgoing(live, tip):

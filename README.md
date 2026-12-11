@@ -61,6 +61,29 @@ harness using Git in the configured clone, including the Hermes Mise autosync pl
 This local hook does not run on push or on a retry of an already-created commit. New clones need
 their own setup; this hook does not replace required CI checks.
 
+## Claude Code autosync of `mise/`
+
+`.claude/settings.json` turns on hooks (`integrations/claude/mise_autosync.py`) that commit and
+push the `mise/` edits Claude makes, at the end of each turn, so the Hermes server sees them. This
+is the local counterpart of the Hermes plugin, and it uses the same Git safety rules.
+
+- **What gets committed:** only files Claude wrote under `mise/`, with Write/Edit, or by running
+  `capture.py`, `log_meal.py` or `grocery_list.py` as `python3 /full/path/script.py ...`. A file
+  is skipped if it changed again after Claude wrote it. Edits from Obsidian or other apps,
+  files outside `mise/`, and anything you staged yourself are never committed.
+- **When:** only on local `main`, and not during a merge, rebase, cherry-pick or bisect. Records
+  are kept per session in `.git/claude-mise-autosync/`, so edits made on another branch are
+  retried once you're back on `main`.
+- **Checks:** the commit goes through the pre-commit gate (enable it as above). If lint fails,
+  Claude is asked once to fix it before finishing the turn.
+- **Push:** fast-forward only, to the pinned GitHub remote. It never forces, rebases or merges.
+  If local `main` has commits of your own that aren't pushed, or `origin/main` has moved on, it
+  doesn't push and shows a notice. A failed push leaves the commit in place, and it's pushed with
+  the next synced edit, or by you.
+- **Turn it off:** set `MISE_AUTOSYNC=0` in your shell, or under `env` in
+  `.claude/settings.local.json` (hook settings from different files are merged, so you can't
+  remove these hooks by overriding them).
+
 ## Roadmap
 - Pantry and fridge inventory from photos, receipts, and user input, so grocery lists skip items on hand
 - Search tooling (e.g. `qmd`) once the wiki outgrows `index.md`
